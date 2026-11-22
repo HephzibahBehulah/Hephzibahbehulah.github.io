@@ -3,21 +3,23 @@ import {publicServiceWorker} from './public-sw.mjs';
 import {assetCacheHeaders} from './cache-policy.mjs';
 import {adminSecurity,privateHeaders} from './admin-security.mjs';
 const ROOT='hephzibahbehulah.com';
-const ADMIN='admin.'+ROOT;
 const PUBLIC=new Map([['engineering.'+ROOT,'engineering'],['cyber.'+ROOT,'cyber']]);
-const PRIVATE=new Set([ADMIN]);
+import {isAdminHostname,previewAdminHostname} from './preview-admin-host.mjs';
 const WORKERS_DEV='hephzibahbehulah-github-io.hephzibah-behulah.workers.dev';
 const MAIN=new Set([ROOT,'www.'+ROOT]);
 const reply=(status,message)=>new Response(message,{status,headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store','x-content-type-options':'nosniff'}});
 
-export function resolveRoute(url){
+export function resolveRoute(url,env){
   const host=url.hostname.toLowerCase(),path=url.pathname;
+  const preview=previewAdminHostname(env);
+  if(preview!==undefined&&host!==preview)return {kind:'reject',status:404};
   if(host==='www.'+ROOT)return {kind:'redirect',privateHost:false,location:'https://'+ROOT+path};
   if(host===WORKERS_DEV)return {kind:'redirect',privateHost:false,location:'https://'+ROOT+path};
-  if(!PUBLIC.has(host)&&!PRIVATE.has(host)&&!MAIN.has(host))return {kind:'reject',status:404};
+  if(!PUBLIC.has(host)&&!isAdminHostname(host,env)&&!MAIN.has(host))return {kind:'reject',status:404};
   let decoded;try{decoded=decodeURIComponent(path);}catch{return {kind:'reject',status:400};}
   if(decoded.includes('\\')||decoded.split('/').some(x=>x==='..'||x==='.')||decoded.includes('\0')||decoded.startsWith('/_apps/'))return {kind:'reject',status:404};
-  const privateHost=PRIVATE.has(host);
+  const privateHost=isAdminHostname(host,env);
+  if(!privateHost&&(decoded==='/_hb/admin-cinema'||decoded.startsWith('/_hb/admin-cinema/')))return {kind:'reject',status:404};
   if(!privateHost&&(decoded.startsWith('/api/admin/')||['/admin','/admin/','/admin.html','/admin-tools.html','/api/automation/demo'].includes(decoded)))return {kind:'reject',status:404};
   if(!privateHost&&path.startsWith('/api/member/'))return {kind:'member',privateHost:false};
   if(!privateHost&&['/account','/account/','/account.html'].includes(path))return {kind:'account',privateHost:false};
@@ -45,7 +47,7 @@ export function resolveRoute(url){
 
 export function createPlatform({legacy,verifyAdmin,cyberAI,accountAdmin,memberAuth=publicAuth}){
   const handler={async fetch(request,env,ctx){
-    const url=new URL(request.url),route=resolveRoute(url);
+    const url=new URL(request.url),route=resolveRoute(url,env);
     const releaseMeta=!route.privateHost?'<script src="/_hb/release-update.js" defer></script>':'';
     if(route.kind==='reject'||route.kind==='retired'&&!route.privateHost)return reply(route.status,'Not found');
     if(route.kind==='status'){
@@ -87,7 +89,7 @@ export function createPlatform({legacy,verifyAdmin,cyberAI,accountAdmin,memberAu
       // Asset HTML handling is disabled so application mounts keep their own
       // routing. Explicitly resolve the original main-domain landing file.
       let legacyRequest=request;
-      if(url.hostname!==ADMIN&&url.pathname==='/'&&['GET','HEAD'].includes(request.method)){
+      if(!route.privateHost&&url.pathname==='/'&&['GET','HEAD'].includes(request.method)){
         const landing=new URL(request.url);landing.pathname='/index.html';
         legacyRequest=new Request(landing,request);
       }
@@ -115,7 +117,7 @@ export function createPlatform({legacy,verifyAdmin,cyberAI,accountAdmin,memberAu
     return result;
   }};
   return {async fetch(request,env,ctx){
-    const privateHost=new URL(request.url).hostname===ADMIN;
+    const privateHost=isAdminHostname(new URL(request.url).hostname,env);
     const id=privateHost?crypto.randomUUID():null;
     try{const response=await handler.fetch(request,env,ctx);return privateHost?privateHeaders(response,id):response;}
     catch(error){if(!privateHost)throw error;console.error('HB_ADMIN_REQUEST_FAILED',{requestId:id});return privateHeaders(reply(503,'Private service unavailable. Reference '+id),id);}
