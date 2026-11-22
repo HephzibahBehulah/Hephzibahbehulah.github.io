@@ -1,7 +1,7 @@
 // AdigunSPs only. No shared/VoltPro account gateway or privileged key is used.
 export const ADIGUNSPS_URL='https://fqcbfnktdvqojyezxeis.supabase.co';
 const KEY='sb_publishable_kUwuugYcMSOUVfSicQE1TQ_2j_B6P8o';
-export function createAdigunSPsAdminClient({fetcher=fetch,now=Date.now}={}){
+export function createAdigunSPsAdminClient({fetcher=fetch,now=Date.now,accountEndpoint=null}={}){
  let token=null,user=null,expiresAt=0;
  async function send(path,{method='GET',body,authenticated=false}={}){
   if(authenticated&&(!token||now()>=expiresAt))throw Error('Sign in to AdigunSPs again.');
@@ -11,8 +11,30 @@ export function createAdigunSPsAdminClient({fetcher=fetch,now=Date.now}={}){
   return data;
  }
  async function signOut(){const previous=token;token=null;user=null;expiresAt=0;if(previous)await fetcher(ADIGUNSPS_URL+'/auth/v1/logout?scope=local',{method:'POST',credentials:'omit',cache:'no-store',headers:{apikey:KEY,authorization:'Bearer '+previous},signal:AbortSignal.timeout(10000)}).catch(()=>{});}
+ async function productAccount(payload){
+  if(!accountEndpoint)throw Error('AdigunSPs email verification is unavailable.');
+  const response=await fetcher(accountEndpoint,{method:'POST',credentials:'include',cache:'no-store',
+    redirect:'error',signal:AbortSignal.timeout(15000),headers:{'content-type':'application/json'},body:JSON.stringify(payload)});
+  const result=await response.json().catch(()=>null);
+  if(!response.ok||!result)throw Error(response.status===429?'Wait before requesting another code.':'AdigunSPs account verification failed.');
+  return result;
+ }
  return {
+  async beginSignIn(email,password){
+   await signOut();
+   const result=await productAccount({step:'begin',mode:'sign-in',email:String(email).trim(),password});
+   if(result.step!=='verify')throw Error('AdigunSPs did not send an email code.');
+  },
+  async verifySignIn(code){
+   const result=await productAccount({step:'verify',code:String(code).trim()});
+   const data=result.session;
+   if(result.step!=='signed-in'||!data?.access_token||!data.user?.id||data.user.role!=='admin'||
+      !Number.isFinite(data.expires_in)||data.expires_in<=0)throw Error('A verified AdigunSPs administrator session is required.');
+   token=data.access_token;user=data.user;expiresAt=now()+data.expires_in*1000;
+   return {id:user.id,email:user.email};
+  },
   async signIn(email,password){
+   if(accountEndpoint)throw Error('Enter the emailed verification code to sign in.');
    await signOut();
    const data=await send('/auth/v1/token?grant_type=password',{method:'POST',body:{email:String(email).trim(),password}});
    if(!data?.access_token||!data.user?.id||!Number.isFinite(data.expires_in)||data.expires_in<=0)throw Error('AdigunSPs sign-in response was incomplete.');

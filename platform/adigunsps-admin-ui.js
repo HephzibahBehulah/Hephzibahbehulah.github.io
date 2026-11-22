@@ -8,10 +8,25 @@ const translations={
 export function adminCopy(language){return translations[language]||translations.en;}
 const make=(tag,text)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=String(text);return node;};
 const button=(text,action)=>{const node=make('button',text);node.type='button';node.onclick=action;return node;};
+const productAccountEndpoints={
+ 'admin.hephzibahbehulah.com':'https://adigunsps.hephzibahbehulah.com/api/account',
+ 'adigun-control-rebrand-hephzibahbehulah-github-io.hephzibah-behulah.workers.dev':
+   'https://adigunsps-account-preview.hephzibah-behulah.workers.dev/api/account'
+};
+const emailCodeCopy={
+ en:['Email code','Verify code','Enter the code we emailed you.'],
+ de:['E-Mail-Code','Code prüfen','Geben Sie den zugesandten Code ein.'],
+ yo:['Kóòdù ímeèlì','Ṣàyẹ̀wò kóòdù','Tẹ kóòdù tá a fi ránṣẹ́ sí ímeèlì rẹ.'],
+ pcm:['Email code','Check code','Put di code we send go your email.']
+};
 export function openAdigunSPsAdmin(){
- if(location.hostname!=='admin.hephzibahbehulah.com')return;
+ const accountEndpoint=document.querySelector('meta[name=hb-adigunsps-account][content=verified]')
+  ? productAccountEndpoints[location.hostname] : null;
+ if(location.hostname!=='admin.hephzibahbehulah.com'&&!accountEndpoint)return;
  const existing=document.querySelector('#hb-adigunsps-admin');if(existing){existing.focus();return;}
- const copy=adminCopy(document.documentElement.lang.split('-')[0]),client=createAdigunSPsAdminClient();
+ const language=document.documentElement.lang.split('-')[0];
+ const copy=adminCopy(language),codeCopy=emailCodeCopy[language]||emailCodeCopy.en;
+ const client=createAdigunSPsAdminClient({accountEndpoint});
  const dialog=make('dialog'),style=make('style'),head=make('header'),status=make('p'),body=make('div');let active=true,revision=0,currentUser=null;
  dialog.id='hb-adigunsps-admin';dialog.className='hb-platform-dialog';dialog.setAttribute('aria-label',copy.title);dialog.setAttribute('translate','no');status.setAttribute('role','status');
  style.textContent='#hb-adigunsps-admin{width:min(94vw,72rem);max-height:90dvh;overflow:auto}#hb-adigunsps-admin header,#hb-adigunsps-admin .actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}#hb-adigunsps-admin header h2{flex:1}#hb-adigunsps-admin label{display:grid;gap:6px;margin:12px 0;min-width:0}#hb-adigunsps-admin input,#hb-adigunsps-admin textarea{max-width:100%;box-sizing:border-box}#hb-adigunsps-admin details{padding:12px;border:1px solid currentColor;margin:12px 0}#hb-adigunsps-admin table{border-collapse:collapse;width:100%}#hb-adigunsps-admin th,#hb-adigunsps-admin td{padding:8px;text-align:left;overflow-wrap:anywhere}';
@@ -21,7 +36,18 @@ export function openAdigunSPsAdmin(){
  function showLogin(){
   revision++;currentUser=null;body.replaceChildren();const form=make('form'),email=field(copy.email,'email'),password=field(copy.password,'password'),submit=make('button',copy.signIn);
   email.input.autocomplete='username';password.input.autocomplete='current-password';submit.type='submit';form.append(email.wrap,password.wrap,submit);body.append(form);
-  form.onsubmit=async event=>{event.preventDefault();if(!form.reportValidity())return;submit.disabled=true;status.textContent=copy.loading;const credential=password.input.value;password.input.value='';try{const user=await client.signIn(email.input.value,credential);if(!active){void client.signOut();return;}currentUser=user;await loadReviews();}catch(error){if(active)status.textContent=error.message||copy.error;}finally{submit.disabled=false;}};
+  form.onsubmit=async event=>{event.preventDefault();if(!form.reportValidity())return;submit.disabled=true;status.textContent=copy.loading;const credential=password.input.value;password.input.value='';try{if(accountEndpoint){await client.beginSignIn(email.input.value,credential);if(active)showCode();return;}const user=await client.signIn(email.input.value,credential);if(!active){void client.signOut();return;}currentUser=user;await loadReviews();}catch(error){if(active)status.textContent=error.message||copy.error;}finally{submit.disabled=false;}};
+ }
+ function showCode(){
+  body.replaceChildren();status.textContent=codeCopy[2];
+  const form=make('form'),code=field(codeCopy[0],'text'),submit=make('button',codeCopy[1]);
+  code.input.autocomplete='one-time-code';code.input.inputMode='numeric';code.input.pattern='[0-9]{6,10}';
+  code.input.maxLength=10;submit.type='submit';form.append(code.wrap,submit,button(copy.signIn,showLogin));body.append(form);code.input.focus();
+  form.onsubmit=async event=>{
+   event.preventDefault();if(!form.reportValidity())return;submit.disabled=true;status.textContent=copy.loading;
+   try{const user=await client.verifySignIn(code.input.value);if(!active){void client.signOut();return;}currentUser=user;await loadReviews();}
+   catch(error){if(active)status.textContent=error.message||copy.error;}finally{submit.disabled=false;}
+  };
  }
  function snapshot(values){const wrap=make('div'),table=make('table'),heading=make('tr');wrap.style.overflow='auto';heading.append(make('th',copy.tag),make('th',copy.value));table.append(heading);for(const [tag,value]of Object.entries(values||{})){const row=make('tr');row.append(make('td',tag),make('td',value));table.append(row);}wrap.append(table);return wrap;}
  function confirmDecision(row,decision){

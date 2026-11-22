@@ -42,3 +42,19 @@ test('four-language panel copy and product separation stay intact',()=>{
  const build=fs.readFileSync(new URL('./build.mjs',import.meta.url),'utf8');assert.ok(build.includes('adigunsps-admin-client.mjs'));
  const platform=fs.readFileSync(new URL('./platform.js',import.meta.url),'utf8');assert.ok(platform.includes("import('/_hb/adigunsps-admin-ui.js')"));
 });
+
+test('verified Admin endpoint waits for an email code and uses only the returned product session',async()=>{
+ const endpoint='https://adigunsps.hephzibahbehulah.com/api/account';
+ const calls=[],responses=[{step:'verify'},{step:'signed-in',session:{access_token:'test-verified',expires_in:3600,user:{id:'reviewer',email:'reviewer@example.test',role:'admin'}}},[]];
+ const client=createAdigunSPsAdminClient({accountEndpoint:endpoint,fetcher:async(url,options)=>{
+  calls.push({url,options});return Response.json(responses.shift());
+ }});
+ await assert.rejects(client.signIn('reviewer@example.test','test password'),/email/);
+ await client.beginSignIn('reviewer@example.test','test password');
+ await assert.rejects(client.listReviews(),/again/);
+ assert.equal((await client.verifySignIn('123456')).id,'reviewer');
+ await client.listReviews();
+ assert.equal(calls[0].url,endpoint);
+ assert.equal(calls[1].options.credentials,'include');
+ assert.equal(calls[2].options.headers.authorization,'Bearer test-verified');
+});
