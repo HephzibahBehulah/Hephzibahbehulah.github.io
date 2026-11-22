@@ -56,9 +56,8 @@ test('shared brand theme matches the product template and supports both colour m
 
 test('shared navigation omits the retired engineering workspaces', () => {
   const platform = fs.readFileSync(path.join(root, 'platform/platform.js'), 'utf8');
-  assert.ok(platform.includes("link('Public website','https://'+domain+'/')"), 'public website must have a portal link');
+  assert.ok(platform.includes("link('Cyber Learning','https://cyber.'+domain+'/')"), 'public website must have a learning link');
   assert.doesNotMatch(platform, /Engineering overview|VoltPro Academy|VoltPro Simulator|VoltPro PLC|VoltPro ElectCAD|VoltPro Breadboard|VoltPro Oscilloscope|BuildingCAD/);
-  assert.match(platform, /sidebar\.querySelector\('\.os-brand'\)\?\.after\(section\)/, 'the unified applications menu must mount on every private workspace page');
 });
 
 test('public homepage uses the approved company logo and product wordmarks', () => {

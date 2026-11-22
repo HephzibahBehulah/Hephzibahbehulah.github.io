@@ -30,7 +30,6 @@ jobs:
           node --check platform/sitewide-theme.mjs
           node --check platform/router.mjs
           node --check platform/cyber-ai.mjs
-          node --check platform/admin-security.mjs
           node --check packages/shared-i18n/language-system.js
       - name: Verify preservation of the original platform
         run: node platform/preflight.mjs

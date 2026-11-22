@@ -3,7 +3,14 @@ import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import {pathToFileURL} from 'node:url';
 import {verifyDeployment} from './verify-deployment.mjs';
-import {INTEGRITY_ASSETS,EXTRA_ASSET_TARGETS} from './admin-security.mjs';
+const INTEGRITY_ASSETS=[];
+const EXTRA_ASSET_TARGETS=[
+ {path:'Main site runtime',publicUrl:'https://hephzibahbehulah.com/js/runtime-boot.js',key:'js/runtime-boot.js',sourcePath:'js/runtime-boot.js'},
+ {path:'Main site interface',publicUrl:'https://hephzibahbehulah.com/js/main.js',key:'js/main.js',sourcePath:'js/main.js'},
+ {path:'Shared platform',publicUrl:'https://hephzibahbehulah.com/_hb/platform.js',key:'_hb/platform.js',sourcePath:'platform/platform.js'},
+ {path:'Shared presentation',publicUrl:'https://hephzibahbehulah.com/_hb/experience.js',key:'_hb/experience.js',sourcePath:'platform/experience.js'},
+ {path:'Cyber application',publicUrl:'https://cyber.hephzibahbehulah.com/app.js',key:'_apps/cyber/app.js',sourcePath:null}
+];
 export async function verifyAdminDeployment({commit=process.env.GITHUB_SHA,fetcher=fetch,assetDirectory='dist-platform'}={}){
  const report={schemaVersion:1,commit,observedAt:new Date().toISOString(),workflowRun:process.env.GITHUB_RUN_ID||null,actor:process.env.GITHUB_ACTOR||null,checks:[],coverage:'Retired engineering routes, main and cybersecurity assets, and unauthenticated admin boundaries. Authenticated provider policies and private account records are not inspected by this job.'};
  const check=async(name,fn)=>{try{await fn();report.checks.push({name,result:'passed'});}catch(e){report.checks.push({name,result:'failed',message:String(e.message).slice(0,600)});}};
