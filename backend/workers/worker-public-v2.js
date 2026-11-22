@@ -1,3 +1,4 @@
+import {Buffer} from 'node:buffer';
 import legacy from "./worker-v2.js";
 import publicSI from "../../platform/public-ai.mjs";
 
@@ -34,13 +35,13 @@ function preflight(origin) {
 }
 
 async function publicTranscribe(request, env) {
-  if (!env.OPENAI_API_KEY) return json({ok:false,error:"Voice transcription is not configured."},503);
+  if (!env.AI?.run) return json({ok:false,error:"Voice transcription is not configured."},503);
   const type = String(request.headers.get("content-type") || "").toLowerCase();
   if (!type.startsWith("multipart/form-data")) return json({ok:false,error:"Invalid audio upload."},400);
   let form;
   try { form = await request.formData(); } catch { return json({ok:false,error:"Invalid audio upload."},400); }
   const audio = form.get("audio");
-  if (!(audio instanceof File)) return json({ok:false,error:"No audio file was supplied."},400);
+  if (!(audio instanceof File) || !audio.size) return json({ok:false,error:"No audio file was supplied."},400);
   if (!String(audio.type || "").toLowerCase().startsWith("audio/")) return json({ok:false,error:"Only audio uploads are accepted."},415);
   if (audio.size > 25 * 1024 * 1024) return json({ok:false,error:"Audio is larger than 25 MB."},413);
 
@@ -53,22 +54,13 @@ async function publicTranscribe(request, env) {
     }
   } catch {}
 
-  const upstream = new FormData();
-  upstream.append("file", audio, audio.name || "adigun-audio.webm");
-  upstream.append("model", env.OPENAI_TRANSCRIBE_MODEL || "gpt-4o-mini-transcribe");
-  upstream.append("response_format", "json");
-
+  const model = "@cf/openai/whisper-large-v3-turbo";
   try {
-    const r = await fetch("https://api.openai.com/v1/audio/transcriptions", {
-      method:"POST",
-      headers:{authorization:"Bearer " + env.OPENAI_API_KEY},
-      body:upstream
-    });
-    const d = await r.json().catch(()=>({}));
-    if (!r.ok) return json({ok:false,error:d?.error?.message || "Voice transcription failed."},502);
-    return json({ok:true,text:String(d?.text || "").trim(),model:env.OPENAI_TRANSCRIBE_MODEL || "gpt-4o-mini-transcribe"});
+    const result = await env.AI.run(model,{audio:Buffer.from(await audio.arrayBuffer()).toString("base64")});
+    if (typeof result?.text !== "string") return json({ok:false,error:"Voice transcription is temporarily unavailable."},503);
+    return json({ok:true,text:result.text.trim(),model});
   } catch {
-    return json({ok:false,error:"Voice transcription service is temporarily unavailable."},502);
+    return json({ok:false,error:"Voice transcription is temporarily unavailable."},503);
   }
 }
 

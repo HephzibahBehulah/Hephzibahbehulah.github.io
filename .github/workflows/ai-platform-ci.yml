@@ -22,7 +22,7 @@ jobs:
           node --check backend/workers/worker-v2.js
           node --check backend/workers/worker-public-v2.js
           grep -q 'api/transcribe' backend/workers/worker-public-v2.js
-          grep -q 'audio/transcriptions' backend/workers/worker-public-v2.js
+          grep -q 'whisper-large-v3-turbo' backend/workers/worker-public-v2.js
           node --check apps/terminal/adigun-renderer.js
 
       - name: Validate ADIGUN Cyber OS
