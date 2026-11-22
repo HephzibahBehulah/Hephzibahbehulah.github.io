@@ -5,7 +5,6 @@
     "deployCommand": "node platform/cloudflare-build-deploy.mjs",
     "deployScript": "platform/cloudflare-build-deploy.mjs",
     "workerDeploymentOwner": "GitHub Actions",
-    "cloudflareBuildsRole": "validation-only",
-    "containerImageOwner": "GitHub Actions"
+    "cloudflareBuildsRole": "validation-only"
   }
 }

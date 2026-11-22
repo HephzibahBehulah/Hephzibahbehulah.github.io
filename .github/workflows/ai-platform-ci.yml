@@ -20,9 +20,9 @@ jobs:
           node --check packages/shared-ui/js/ai-lab.js
           node --check apps/terminal/adigun-agent.js
           node --check backend/workers/worker-v2.js
-          node --check backend/workers/worker-openai.js
-          grep -q 'api/transcribe' backend/workers/worker-openai.js
-          grep -q 'audio/transcriptions' backend/workers/worker-openai.js
+          node --check backend/workers/worker-public-v2.js
+          grep -q 'api/transcribe' backend/workers/worker-public-v2.js
+          grep -q 'audio/transcriptions' backend/workers/worker-public-v2.js
           node --check apps/terminal/adigun-renderer.js
 
       - name: Validate ADIGUN Cyber OS
@@ -66,15 +66,9 @@ jobs:
       - name: Validate Cloudflare Sandbox execution plane
         run: |
           test -f package.json
-          grep -q '"@cloudflare/sandbox": "1.0.3"' package.json
           grep -q 'class_name.*Sandbox' wrangler.jsonc
           grep -q 'durable_objects' wrangler.jsonc
           grep -q 'new_sqlite_classes' wrangler.jsonc
-          grep -q '/api/admin/sandbox' backend/workers/worker-openai.js
-          grep -q 'SANDBOX_COMMANDS' backend/workers/worker-openai.js
-          grep -q 'sandbox.exec' backend/workers/worker-openai.js
-          grep -q 'import { DurableObject } from "cloudflare:workers"' backend/workers/worker-openai.js
-          grep -q 'enableInternet:false' backend/workers/worker-openai.js
 
       - name: Validate secure execution lab
         run: |
@@ -85,7 +79,6 @@ jobs:
 
       - name: Validate ADIGUN production surfaces
         run: |
-          test -f backend/workers/worker-openai.js
           test -f apps/terminal/adigun-agent.js
           test -f packages/shared-ui/js/ai-lab.js
           test -f apps/terminal/adigun-renderer.js
@@ -99,4 +92,4 @@ jobs:
           grep -q 'language-system.js' apps/public/index.html
           grep -q 'mobile-system.css' apps/public/index.html
           ! grep -q 'I do not have a local answer for that yet' packages/shared-ui/js/ai-lab.js
-          ! grep -q 'ADIGUN_AGENT_KEY' apps/terminal/adigun-agent.js backend/workers/worker-openai.js
+          ! grep -q 'ADIGUN_AGENT_KEY' apps/terminal/adigun-agent.js backend/workers/worker-public-v2.js

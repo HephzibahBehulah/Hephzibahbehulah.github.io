@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "hephzibahbehulah-github-io",
+  "name": "hephzibahbehulah-public",
   "account_id": "4ba25f0c9e0b7bf55d54d129acd63251",
   "main": "backend/workers/worker-platform.mjs",
   "compatibility_date": "2026-09-25",
@@ -29,14 +29,6 @@
         "limit": 30,
         "period": 60
       }
-    },
-    {
-      "name": "ADMIN_AI_LIMITER",
-      "namespace_id": "9002",
-      "simple": {
-        "limit": 120,
-        "period": 60
-      }
     }
   ],
   "routes": [
@@ -60,48 +52,12 @@
   "secrets": {
     "required": [
       "OPENAI_API_KEY",
-      "ADIGUN_ADMIN_EMAIL",
-      "ADIGUN_ACCESS_TEAM_DOMAIN",
-      "ADIGUN_ACCESS_AUD",
-      "GITHUB_TOKEN",
       "HB_PUBLIC_SESSION_KEY"
     ]
   },
   "compatibility_flags": [
     "nodejs_compat"
   ],
-  "containers": [
-    {
-      "class_name": "Sandbox",
-      "name": "adigun-private-sandbox-v1",
-      "scheduling_policy": "durable_object",
-      "images": {
-        "sandbox": {
-          "dockerfile": "./Dockerfile"
-        }
-      }
-    }
-  ],
-  "durable_objects": {
-    "bindings": [
-      {
-        "class_name": "Sandbox",
-        "name": "Sandbox"
-      }
-    ]
-  },
-  "migrations": [
-    {
-      "new_sqlite_classes": [
-        "Sandbox"
-      ],
-      "tag": "adigun-sandbox-v1"
-    }
-  ],
-  "vars": {
-    "SANDBOX_LOG_LEVEL": "info",
-    "SANDBOX_LOG_FORMAT": "json"
-  },
-  "workers_dev": true,
+  "workers_dev": false,
   "preview_urls": false
 }

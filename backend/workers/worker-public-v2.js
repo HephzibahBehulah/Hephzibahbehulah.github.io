@@ -1,7 +1,5 @@
-import legacy, { Sandbox } from "./worker-openai.js";
+import legacy from "./worker-v2.js";
 import publicSI from "../../platform/public-ai.mjs";
-
-export { Sandbox };
 
 const PUBLIC_HOSTS = new Set(["hephzibahbehulah.com", "www.hephzibahbehulah.com"]);
 
@@ -88,6 +86,12 @@ export default {
       return publicTranscribe(request, env);
     }
 
+    if (url.pathname === "/cyber-os" || url.pathname === "/cyber-os/") {
+      return Response.redirect("https://cyber.hephzibahbehulah.com/", 302);
+    }
+    if (url.pathname === "/api/knowledge/ingest" || url.pathname.startsWith("/cyber-os/")) {
+      return json({ok:false,error:"Route not found."}, 404);
+    }
     return legacy.fetch(request, env, ctx);
   }
 };
