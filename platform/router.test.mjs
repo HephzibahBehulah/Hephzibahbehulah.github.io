@@ -78,3 +78,14 @@ test('removed engineering surfaces return genuine 404 responses for GET and HEAD
  }
 });
 test('private engineering surfaces require Access and then return 404',async()=>{const worker=createPlatform({verifyAdmin:async()=>({ok:false})});assert.equal((await worker.fetch(new Request('https://admin.'+root+'/engineering/tools'),{})).status,401);const authorized=createPlatform({verifyAdmin:async()=>({ok:true})});assert.equal((await authorized.fetch(new Request('https://admin.'+root+'/engineering/tools'),{})).status,404);});
+
+test('public website and public chat never require a member session',async()=>{
+ const worker=platformFactory({
+  memberAuth:{gate:async()=>{throw Error('Public website must not call the membership gate');}},
+  legacy:{fetch:async request=>new Response(new URL(request.url).pathname)},
+ });
+ for(const [path,method] of [['/','GET'],['/about','GET'],['/api/chat','POST']]){
+  const response=await worker.fetch(new Request('https://'+root+path,{method}),{});
+  assert.equal(response.status,200,path);
+ }
+});

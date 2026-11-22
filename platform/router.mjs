@@ -75,7 +75,7 @@ export function createPlatform({legacy,verifyAdmin,cyberAI,accountAdmin,memberAu
     let visit;
     const isPage=route.kind==='app'&&route.path.endsWith('.html')||route.kind==='legacy'&&!/\.[a-z0-9]+$/i.test(url.pathname)||route.kind==='legacy'&&url.pathname.endsWith('.html');
     const publicStatusPage=url.hostname==='engineering.'+ROOT&&url.pathname==='/status';
-    if(!route.privateHost&&!publicStatusPage&&(isPage||url.pathname.startsWith('/api/'))){
+    if(!route.privateHost&&url.hostname!==ROOT&&!publicStatusPage&&(isPage||url.pathname.startsWith('/api/'))){
       try{visit=await memberAuth.gate(request,env);}catch{return reply(503,'Public account sessions are temporarily unavailable. Please retry.');}
       if(!visit.allowed){if(url.pathname.startsWith('/api/'))return Response.json({error:'Sign in to continue',account:'https://'+ROOT+'/account'},{status:401,headers:{'cache-control':'no-store'}});const target=new URL('https://'+ROOT+'/account');target.searchParams.set('next',url.href);return Response.redirect(target,302);}
     }
