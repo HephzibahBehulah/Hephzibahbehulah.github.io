@@ -39,6 +39,12 @@ function copy(from,to,{main=false,cyberApp=false}={}){
 copy(root,destination,{main:true});
 copy(path.join(root,'apps/public'),destination);
 copy(path.join(root,'apps/admin'),destination);
+if(process.env.HB_ADIGUNSPS_ACCOUNT_VERIFIED==='true'){
+ const privateAdmin=path.join(destination,'admin.html');
+ const html=fs.readFileSync(privateAdmin,'utf8');
+ if(!/<\/head>/i.test(html))throw Error('Missing private Admin HTML head for AdigunSPs account rollout.');
+ fs.writeFileSync(privateAdmin,html.replace(/<\/head>/i,'<meta name="hb-adigunsps-account" content="verified"></head>'));
+}
 if(fs.existsSync(adminCinemaMedia)){
  for(const file of fs.readdirSync(adminCinemaMedia).filter(name=>name.endsWith('-film.mp4'))){
   const output=path.join(destination,'_hb/admin-cinema/media',file);
