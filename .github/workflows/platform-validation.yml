@@ -76,6 +76,7 @@ jobs:
               ADIGUN_ACCESS_AUD: 'e93d32e6a40a8cac69bc75fbe1e708341a670e14a6cceef130ad6acf12157853',
             },
             ai: config.ai,
+            ai_search_namespaces: [{ binding: 'AI_SEARCH', namespace: 'adigun-control-rebrand' }],
             ratelimits: config.ratelimits.map((limit, index) => ({...limit, namespace_id: String(9420 + index)})),
             durable_objects: config.durable_objects,
             containers: [{ class_name: 'Sandbox', image: './Dockerfile', max_instances: 1, instance_type: 'basic' }],
