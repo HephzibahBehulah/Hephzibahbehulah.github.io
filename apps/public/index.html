@@ -232,7 +232,23 @@ html[data-hb-theme="light"] .grid-estimates dd { color:#125d71; }
  <meter id="grid-loss-meter" min="0" max="100" value="100"></meter>
 </div>
 <p class="grid-assumptions">Illustrative model with a fixed 0.95 power factor and 5 Ω resistance per phase. Line loss scales with current squared.</p><div class="video-actions"><button class="button primary" type="button" data-product-link="AdigunPowerLab">Explore POWERGRID</button></div></article></div></section>
-<section class="section" id="campaigns"><div class="section-head"><div><h2>Explore the products at work</h2></div><p>Explore products from across the company and continue into each product’s own workspace.</p></div><div id="productShowcase" class="campaign-showroom showroom" role="region" aria-label="Product campaign films"></div></section>
+<section class="section" id="campaigns"><div class="section-head"><div><h2>Explore the products at work</h2></div><p>Watch a product demo and explore the tools you can use in its workspace.</p></div>
+<div class="campaign-layout">
+  <div id="productShowcase" class="campaign-showroom showroom" role="region" aria-label="Product campaign films"></div>
+  <article class="campaign-product" aria-labelledby="campaign-product-name">
+    <div class="campaign-product-summary">
+      <p id="campaign-product-brand"></p>
+      <h3 id="campaign-product-name"></h3>
+      <p id="campaign-product-description"></p>
+    </div>
+    <div id="campaign-lesson"></div>
+    <div id="campaign-capabilities"></div>
+    <div class="campaign-product-actions">
+      <a class="button primary" id="campaign-open-workspace" target="_blank" rel="noopener noreferrer" hidden>Open workspace ↗</a>
+      <button class="button" type="button" id="campaign-open-details">Product details</button>
+    </div>
+  </article>
+</div></section>
 <section class="section" id="products" tabindex="-1"><div class="section-head"><div><h2>Find the right place to begin.</h2></div><p>Search by product, subject or task to find the experience that fits what you want to do.</p></div><div class="toolbar"><label class="search"><input id="search" type="search" placeholder="Search products, topics, or workflows…" aria-label="Search products"></label><div class="chips" id="filters"></div></div><div class="division-video-controls"><button type="button" class="button" id="productPlayback">Pause product previews</button></div><div class="product-grid" id="productGrid"></div><div id="empty" class="empty">No products match this search. Try another word or division.</div></section>
 
 <section class="section profile-map-section" id="experiences">
@@ -262,6 +278,7 @@ html[data-hb-theme="light"] .grid-estimates dd { color:#125d71; }
 <script src="/assets/company-bookmarks.js"></script>
 <script src="assets/phase0-public-catalog.js"></script>
 <script src="assets/phase0-showroom.js"></script>
+<script src="assets/product-lessons.js"></script>
 <script>
 const {divisions,products}=window.HB_PHASE0_CATALOG;
 const {mount:mountShowroom,pathFor,describe}=window.HBShowroom;
@@ -277,8 +294,70 @@ const ecosystemStage=document.getElementById('ecosystemShowroom');
 const ecosystemShowroom=mountShowroom(ecosystemStage,['Company Ecosystem'],{active:false});
 const campaignStage=document.getElementById('productShowcase');
 const powergridStage=document.getElementById('powergridShowroom');
-const campaignShowroom=mountShowroom(campaignStage,products.map(p=>p.name),{
-  active:false,onExplore:name=>openProduct(products.find(p=>p.name===name))
+const campaignDetails=document.getElementById('campaign-open-details');
+const campaignWorkspace=document.getElementById('campaign-open-workspace');
+const campaignProducts=new Map(products.map(product=>[product.name,product]));
+let featuredCampaignProduct;
+function showCampaignProduct(name){
+  const product=campaignProducts.get(name);
+  if(!product)return;
+  const brand=divisions.find(division=>division.id===product.division);
+  featuredCampaignProduct=product;
+  document.querySelector('.campaign-product').style.setProperty('--campaign-accent',brand?.color||'#89bfdf');
+  document.getElementById('campaign-product-brand').textContent=brand?.name||product.division;
+  document.getElementById('campaign-product-name').textContent=name;
+  document.getElementById('campaign-product-description').textContent=product.desc||(product.teaser?'Product preview.':'');
+  const lesson=document.getElementById('campaign-lesson');
+  lesson.replaceChildren();
+  const exercise=window.HBProductLessons?.[name];
+  if(exercise){
+    const [question, choices, answer, explanation]=exercise;
+    const field=document.createElement('fieldset');
+    const prompt=document.createElement('legend');prompt.textContent=question;
+    const feedback=document.createElement('p');feedback.className='lesson-feedback';
+    feedback.setAttribute('role','status');
+    field.append(prompt);
+    choices.forEach((choice,index)=>{
+      const button=document.createElement('button');
+      button.className='button lesson-choice';button.type='button';button.textContent=choice;
+      button.addEventListener('click',()=>{
+        campaignShowroom.pause();
+        field.querySelectorAll('button').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+        feedback.textContent=(index===answer?'Correct. ':'Not quite. ')+explanation;
+      });
+      button.setAttribute('aria-pressed','false');
+      field.append(button);
+    });
+    lesson.append(field,feedback);
+  }
+  const capabilities=document.getElementById('campaign-capabilities');
+  const features=(product.highlights||[]).slice(0,3);
+  capabilities.replaceChildren();
+  if(features.length){
+    const heading=document.createElement('h4');heading.textContent='Tools and workflows';
+    const list=document.createElement('ul');
+    for(const feature of features){
+      const item=document.createElement('li');
+      const detail=document.createElement('details');
+      const summary=document.createElement('summary');summary.textContent=feature.title;
+      const text=document.createElement('p');text.textContent=feature.detail;
+      detail.addEventListener('toggle',()=>{if(detail.open)campaignShowroom.pause();});
+      detail.append(summary,text);item.append(detail);list.append(item);
+    }
+    capabilities.append(heading,list);
+  }
+  const url=product.workspaceUrl||product.url||'';
+  if(!product.teaser&&/^https:\/\//i.test(url)){
+    campaignWorkspace.href=url;campaignWorkspace.hidden=false;
+  }else{
+    campaignWorkspace.removeAttribute('href');campaignWorkspace.hidden=true;
+  }
+}
+const campaignShowroom=mountShowroom(campaignStage,[...campaignProducts.keys()],{
+  active:false,onSpotChange:showCampaignProduct
+});
+campaignDetails.addEventListener('click',()=>{
+  if(featuredCampaignProduct)openProduct(featuredCampaignProduct);
 });
 const powergridShowroom=mountShowroom(powergridStage,['AdigunPowerLab'],{active:false});
 const fieldSpots={engineering:'Field Engineering',web:'Field Web',data:'Field Data',cyber:'Field Cyber',osint:'Field Osint',ai:'Field Ai',learning:'Field Learning'};

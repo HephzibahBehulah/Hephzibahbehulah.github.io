@@ -137,3 +137,29 @@
 .showroom-icon:focus-visible, .showroom-progress:focus-visible { outline:2px solid var(--accent,#57d7ef); outline-offset:2px; }
 .showroom-progress { flex:1 1 4.5rem; min-width:3rem; max-width:100%; accent-color:var(--accent,#57d7ef); }
 .showroom-time { font-variant-numeric:tabular-nums; font-size:.75rem; }
+
+/* Keep the reel and product information in the same visual frame. */
+.campaign-layout { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(18rem,1fr); gap:1rem; align-items:start; }
+.campaign-layout>.campaign-showroom { width:100%; max-width:none; margin:0; }
+.campaign-product { --campaign-accent:#89bfdf; min-width:0; padding:clamp(1rem,2vw,1.5rem); border:1px solid #36536b; border-top:3px solid var(--campaign-accent); border-radius:16px; background:#102033; color:#edf5fd; }
+.campaign-product :is(select,summary,a,button):focus-visible { outline:2px solid var(--campaign-accent); outline-offset:3px; }
+.campaign-product-summary h3 { margin:.25rem 0; font-size:clamp(1.35rem,2.5vw,2rem); overflow-wrap:anywhere; }
+.campaign-product-summary p { margin:.35rem 0; line-height:1.55; }
+#campaign-product-brand { color:var(--campaign-accent); font-size:.85rem; font-weight:700; }
+#campaign-capabilities h4 { margin:.85rem 0 .3rem; }
+#campaign-capabilities ul { list-style:none; padding:0; margin:0; }
+#campaign-capabilities li { border-bottom:1px solid #34516a; }
+#campaign-capabilities summary { padding:.5rem 0; cursor:pointer; }
+#campaign-capabilities p { margin:0 0 .6rem; color:#ccdcec; }
+.campaign-product-actions { display:flex; flex-wrap:wrap; gap:.55rem; margin-top:1rem; }
+.campaign-product-actions [hidden] { display:none; }
+html[data-hb-theme="light"] .campaign-product { background:#f1f7fb; color:#1a3149; }
+html[data-hb-theme="light"] :is(#campaign-product-brand,#campaign-capabilities p) { color:#315471; }
+@media(max-width:820px){ .campaign-layout { grid-template-columns:minmax(0,1fr); } }
+
+#campaign-lesson fieldset { margin:.85rem 0 0; padding:.6rem .7rem .7rem; min-width:0; border:1px solid #526e86; border-radius:.55rem; display:grid; gap:.45rem; }
+#campaign-lesson legend { max-width:100%; padding:0 .3rem; font-weight:700; }
+#campaign-lesson .lesson-choice { text-align:left; justify-content:flex-start; white-space:normal; }
+#campaign-lesson .lesson-choice[aria-pressed="true"] { border-color:var(--campaign-accent); box-shadow:inset 3px 0 var(--campaign-accent); }
+.lesson-feedback { margin:.5rem 0 0; line-height:1.45; }
+.lesson-feedback:empty { display:none; }
