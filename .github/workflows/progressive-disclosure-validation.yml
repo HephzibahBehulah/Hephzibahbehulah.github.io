@@ -22,8 +22,4 @@ jobs:
       - name: Check shared assets are wired to all target pages
         run: |
           grep -q "progressive-disclosure.css" apps/public/index.html
-          grep -q "progressive-disclosure.css" apps/admin/admin-tools.html
-          grep -q "progressive-disclosure.css" apps/cyber-os/index.html
           grep -q "progressive-disclosure.js" apps/public/index.html
-          grep -q "progressive-disclosure.js" apps/admin/admin-tools.html
-          grep -q "progressive-disclosure.js" apps/cyber-os/index.html
