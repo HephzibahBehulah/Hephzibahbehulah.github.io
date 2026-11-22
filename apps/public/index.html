@@ -241,6 +241,7 @@ html[data-hb-theme="light"] .grid-estimates dd { color:#125d71; }
       <h3 id="campaign-product-name"></h3>
       <p id="campaign-product-description"></p>
     </div>
+    <div id="campaign-lesson"></div>
     <div id="campaign-capabilities"></div>
     <div class="campaign-product-actions">
       <a class="button primary" id="campaign-open-workspace" target="_blank" rel="noopener noreferrer" hidden>Open workspace ↗</a>
@@ -277,6 +278,7 @@ html[data-hb-theme="light"] .grid-estimates dd { color:#125d71; }
 <script src="/assets/company-bookmarks.js"></script>
 <script src="assets/phase0-public-catalog.js"></script>
 <script src="assets/phase0-showroom.js"></script>
+<script src="assets/product-lessons.js"></script>
 <script>
 const {divisions,products}=window.HB_PHASE0_CATALOG;
 const {mount:mountShowroom,pathFor,describe}=window.HBShowroom;
@@ -305,6 +307,29 @@ function showCampaignProduct(name){
   document.getElementById('campaign-product-brand').textContent=brand?.name||product.division;
   document.getElementById('campaign-product-name').textContent=name;
   document.getElementById('campaign-product-description').textContent=product.desc||(product.teaser?'Product preview.':'');
+  const lesson=document.getElementById('campaign-lesson');
+  lesson.replaceChildren();
+  const exercise=window.HBProductLessons?.[name];
+  if(exercise){
+    const [question, choices, answer, explanation]=exercise;
+    const field=document.createElement('fieldset');
+    const prompt=document.createElement('legend');prompt.textContent=question;
+    const feedback=document.createElement('p');feedback.className='lesson-feedback';
+    feedback.setAttribute('role','status');
+    field.append(prompt);
+    choices.forEach((choice,index)=>{
+      const button=document.createElement('button');
+      button.className='button lesson-choice';button.type='button';button.textContent=choice;
+      button.addEventListener('click',()=>{
+        campaignShowroom.pause();
+        field.querySelectorAll('button').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+        feedback.textContent=(index===answer?'Correct. ':'Not quite. ')+explanation;
+      });
+      button.setAttribute('aria-pressed','false');
+      field.append(button);
+    });
+    lesson.append(field,feedback);
+  }
   const capabilities=document.getElementById('campaign-capabilities');
   const features=(product.highlights||[]).slice(0,3);
   capabilities.replaceChildren();
