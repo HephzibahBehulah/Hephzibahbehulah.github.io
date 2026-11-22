@@ -1,5 +1,5 @@
 (() => {
-  const pathFor = name => '/assets/showroom/' + name.toLowerCase().replace(/\s+/g, '-');
+  const pathFor = name => 'assets/showroom/' + name.toLowerCase().replace(/\s+/g, '-');
   const hooks = {
     'Company Opening': ['Faith. Innovation. Intelligence. Leadership.', 'Glaube. Innovation. Intelligenz. Führung.', 'Ìgbàgbọ́. Ìmúdàgbàsókè. Ọgbọ́n. Aṣáájú.', 'Faith. New ideas. Wisdom. Leadership.'],
     'Profile Film': ['From engineering to software, data, and security.', 'Von Technik zu Software, Daten und Sicherheit.', 'Láti iṣẹ́ ẹ̀rọ sí sọ́fítíwè, dátà àti ààbò.', 'From engineering reach software, data and security.'],

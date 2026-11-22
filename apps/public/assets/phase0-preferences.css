@@ -1,0 +1,84 @@
+.header .header-tools {
+  gap: 7px;
+  padding: 0;
+  justify-self: end;
+}
+
+.header .site-language,
+.header .site-theme {
+  min-height: 38px;
+  border: 1px solid #38536e;
+  border-radius: 6px;
+  background: #10243a;
+  color: #eef5fc;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.header .site-language { padding: 0 6px; }
+.header .site-theme { min-width: 38px; font-size: 18px; }
+.header .site-language:focus-visible,
+.header .site-theme:focus-visible { outline: 2px solid #22d3ee; outline-offset: 2px; }
+.mobile-panel .site-preferences { display: flex; gap: 7px; padding: 4px 10px; }
+.mobile-panel .site-language { flex: 1; }
+
+@media (min-width: 1201px) {
+  .header .header-main {
+    grid-template-columns: minmax(100px, 136px) max-content minmax(0, 1fr) max-content;
+  }
+  .header .nav { gap: clamp(7px, .75vw, 13px); }
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f1f5f9;
+  --surface: #fff;
+  --surface2: #e7eff7;
+  --line: #c2d2e1;
+  --text: #122439;
+  --muted: #435a71;
+  --cyan: #08758a;
+  --gold: #876006;
+}
+
+[data-theme="light"] body {
+  background: radial-gradient(ellipse at 50% 0%, #e0eefa, transparent 45%), var(--bg);
+}
+
+[data-theme="light"] .header {
+  background: #f7fbfff5;
+  border-color: var(--line);
+}
+
+[data-theme="light"] :is(.header .nav, .header .mobile-panel a, .hero-cinematic .hero-copy > p,
+  .product p, .storyboard p, .ecosystem-intro p, .profile-hub p, .mock-hero p, .mock-section p,
+  .footer, .footer strong, .mock-footer nav :is(a, button)) {
+  color: var(--muted);
+}
+
+[data-theme="light"] .hero-cinematic h1 em { color: #876006; }
+
+[data-theme="light"] :is(.header .division-chip, .header .mobile-menu summary, .header .site-language,
+  .header .site-theme, .header .mobile-panel, .division, .product, .storyboard,
+  .showcase-copy, .search input, .chip, .modal, .landing-preview, .mock-header, .mock-hero,
+  .mock-product-card, .mock-highlight, .profile-hub, .section:not(#ecosystem) .button,
+  .hero-copy .button:not(.primary), .ecosystem-tree, .ecosystem-root, .ecosystem-branch,
+  .ecosystem-branch-title, .ecosystem-leaf, .ecosystem-controls button) {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--line);
+}
+
+[data-theme="light"] :is(.chip.active, .section:not(#ecosystem) .button.primary, .hero-copy .button.primary) {
+  background: #08758a;
+  color: white;
+  border-color: #08758a;
+}
+
+[data-theme="light"] :is(.hero-copy .button:hover, .header .nav a:hover, .header .nav a:focus-visible,
+  .mock-header nav :is(a, button), .mock-crumb, .product a, .modal a, .modal .x) {
+  color: var(--text);
+}
+
+[data-theme="light"] .hero-copy .button.primary:hover { color: white; }

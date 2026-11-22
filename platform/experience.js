@@ -1,5 +1,5 @@
 /* Shared presentation only: original sections, IDs and tool handlers remain intact. */
-(()=>{'use strict';
+(()=>{'use strict';if(document.documentElement.hasAttribute('data-hb-company-shell'))return;
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;};
 const clean=text=>String(text||'').replace(/^[^\p{L}\p{N}]+/u,'').trim().toLowerCase();
 const sectionNames=new Map([['linux terminal','ADIGUN TERMINAL'],['admin ai','ADIGUN SI'],['admin si','ADIGUN SI'],['public ai','ADIGUN AI']]);
