@@ -63,12 +63,8 @@ jobs:
           python --version
           python -m py_compile ml-service/app.py
 
-      - name: Validate Cloudflare Sandbox execution plane
-        run: |
-          test -f package.json
-          grep -q 'class_name.*Sandbox' wrangler.jsonc
-          grep -q 'durable_objects' wrangler.jsonc
-          grep -q 'new_sqlite_classes' wrangler.jsonc
+      - name: Verify the public Worker has no Admin Sandbox binding
+        run: node platform/check-deployment-contract.mjs
 
       - name: Validate secure execution lab
         run: |
