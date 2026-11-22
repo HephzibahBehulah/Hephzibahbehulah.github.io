@@ -8,6 +8,7 @@ import {publishArchives} from './app-archives.mjs';
 import {copySharedAssets} from './release-assets.mjs';
 import {stampRelease} from './release-stamp.mjs';
 import {generateSeo} from './seo.mjs';
+import {approvedProducts} from './approved-products.mjs';
 import {injectSitewideTheme} from './sitewide-theme.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -37,6 +38,8 @@ function copy(from,to,{main=false,cyberApp=false,excludeSourceLibrary=false}={})
 }
 copy(root,destination,{main:true});
 copy(path.join(root,'apps/public'),destination);
+const approvals=JSON.parse(fs.readFileSync(path.join(root,'platform/approved-products.json'),'utf8'));
+fs.writeFileSync(path.join(destination,'assets/approved-products.json'),JSON.stringify({products:approvedProducts(approvals)}));
 copy(path.join(root,'packages/shared-data/data'),path.join(destination,'data'),{excludeSourceLibrary:true});
 copySharedAssets(root,destination);
 copy(cyber,path.join(destination,'_apps/cyber'),{cyberApp:true});
