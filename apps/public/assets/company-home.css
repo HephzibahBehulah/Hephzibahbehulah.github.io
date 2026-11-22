@@ -1,0 +1,31 @@
+
+.hb-company-home {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 68px);
+  padding: clamp(22px, 4vw, 64px);
+  background: radial-gradient(ellipse at 82% 38%, #163955, transparent 68%), #0d1523;
+  color: #f5f8fd;
+  border: 1px solid #28435a;
+  border-radius: 20px;
+}
+.hb-company-home h1 {
+  margin: 0 0 .35em;
+  color: inherit;
+  font: 800 clamp(2.4rem, 4.3vw, 5rem) / 1.02 Inter, sans-serif;
+  letter-spacing: -.063em;
+}
+.hb-company-home h1 em { color: #ffd36b; font: .97em/1.05 Georgia, serif; letter-spacing: -.045em; }
+.hb-company-home p { max-width: 40ch; color: #bfcee0; font: 1rem/1.65 Inter, sans-serif; }
+.hb-company-home-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.hb-company-home-actions a { padding: 11px 15px; border: 1px solid #5b819f; border-radius: 8px; color: #e8f2ff; }
+.hb-company-home-actions a:first-child { background: #27d5eb; border-color: #27d5eb; color: #07121f; font-weight: 700; }
+.hb-company-home .showroom { min-width: 0; }
+.hb-company-products { padding: clamp(18px, 3vw, 34px); }
+.hb-company-products h2 { margin-block: 0 14px; }
+#company-products-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 14px; }
+#company-products-list h3 { margin: 0; font-size: 1rem; }
+#company-products-list ul { margin: .55rem 0; padding-inline-start: 1.15rem; line-height: 1.6; }
+#company-products-list a { text-decoration: underline; }
+@media (max-width: 950px) { .hb-company-home { grid-template-columns: minmax(0, 1fr); } }
