@@ -49,10 +49,6 @@
       "custom_domain": true
     },
     {
-      "pattern": "admin.hephzibahbehulah.com",
-      "custom_domain": true
-    },
-    {
       "pattern": "engineering.hephzibahbehulah.com",
       "custom_domain": true
     },

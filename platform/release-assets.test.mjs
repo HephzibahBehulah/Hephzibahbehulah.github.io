@@ -32,8 +32,8 @@ test('release copies shared JavaScript, CSS, and favicon into the output',()=>{
  assert.equal(fs.readFileSync(path.join(output,'js','ai-lab.js'),'utf8'),'globalThis.aiLab=true;');
  assert.equal(fs.readFileSync(path.join(output,'js','language-system.js'),'utf8'),'globalThis.language=true;');
  assert.equal(fs.readFileSync(path.join(output,'js','adigun-agent.js'),'utf8'),'globalThis.agent=true;');
- assert.equal(fs.readFileSync(path.join(output,'js','adigun-github-knowledge.js'),'utf8'),'globalThis.adminKnowledge=true;');
- assert.equal(fs.readFileSync(path.join(output,'js','adigun-sidebar.js'),'utf8'),'globalThis.adminSidebar=true;');
+ assert.equal(fs.existsSync(path.join(output,'js','adigun-github-knowledge.js')),false);
+ assert.equal(fs.existsSync(path.join(output,'js','adigun-sidebar.js')),false);
  assert.deepEqual(fs.readFileSync(path.join(output,'favicon.ico')),Buffer.from([0,0,1,0,0,0]));
  fs.rmSync(root,{recursive:true,force:true});
 });

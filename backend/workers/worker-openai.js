@@ -1730,7 +1730,7 @@ export default {
     // Keep the legacy public entry point usable, but send it to the private
     // ADIGUN Control workspace. Never serve Cyber OS HTML or assets publicly.
     if (!isAdminHost && (url.pathname === "/cyber-os" || url.pathname === "/cyber-os/" || url.pathname === "/cyber-os/index.html")) {
-      return Response.redirect("https://admin.hephzibahbehulah.com/admin/cyber-os/", 302);
+      return Response.redirect("https://cyber.hephzibahbehulah.com/", 302);
     }
     if (!isAdminHost && (url.pathname === "/cyber-os" || url.pathname.startsWith("/cyber-os/"))) {
       return new Response("Not found", { status: 404, headers: {"cache-control":"no-store"} });
