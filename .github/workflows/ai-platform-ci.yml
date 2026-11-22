@@ -20,11 +20,9 @@ jobs:
           node --check packages/shared-ui/js/ai-lab.js
           node --check apps/terminal/adigun-agent.js
           node --check backend/workers/worker-v2.js
-          node --check backend/workers/worker-openai.js
-          grep -q 'api/transcribe' backend/workers/worker-openai.js
-          grep -q 'audio/transcriptions' backend/workers/worker-openai.js
-          node --check apps/terminal/adigun-admin.js
-          node --check apps/terminal/adigun-private-operator.js
+          node --check backend/workers/worker-public-v2.js
+          grep -q 'api/transcribe' backend/workers/worker-public-v2.js
+          grep -q 'whisper-large-v3-turbo' backend/workers/worker-public-v2.js
           node --check apps/terminal/adigun-renderer.js
 
       - name: Validate ADIGUN Cyber OS
@@ -40,11 +38,7 @@ jobs:
           node --check cyber-os/catalog-loader.js
           node --check cyber-os/cybersecurity-tools-academy.js
           grep -q "progressive-disclosure.css" apps/public/index.html
-          grep -q "progressive-disclosure.css" apps/admin/admin-tools.html
-          grep -q "progressive-disclosure.css" apps/cyber-os/index.html
           grep -q "progressive-disclosure.js" apps/public/index.html
-          grep -q "progressive-disclosure.js" apps/admin/admin-tools.html
-          grep -q "progressive-disclosure.js" apps/cyber-os/index.html
           node --check cyber-os/encyclopedia-engine.js
           node -e "const d=JSON.parse(require('fs').readFileSync('cyber-os/data/generated/cybersecurity-tools.json','utf8')); if(!Array.isArray(d.records)||d.records.length!==d.count||!d.records.every(x=>x.name&&x.purpose&&x.safeUse&&/^https:/.test(x.sourceUrl))) process.exit(1)"
           node --check cyber-os/knowledge-graph-engine.js
@@ -60,7 +54,6 @@ jobs:
           JSON.parse(require('fs').readFileSync('cyber-os/data/catalog-manifest.json','utf8'))
           JSON.parse(require('fs').readFileSync('cyber-os/data/source-manifest.json','utf8'))
           JSON.parse(require('fs').readFileSync('cyber-os/data/relationships.json','utf8'))"
-          test -f apps/cyber-os/index.html
           test -f cyber-os/cyber-os.css
           test -f cyber-os/PHASES.md
           test -f cyber-os/data/README.md
@@ -70,18 +63,8 @@ jobs:
           python --version
           python -m py_compile ml-service/app.py
 
-      - name: Validate Cloudflare Sandbox execution plane
-        run: |
-          test -f package.json
-          grep -q '"@cloudflare/sandbox": "1.0.3"' package.json
-          grep -q 'class_name.*Sandbox' wrangler.jsonc
-          grep -q 'durable_objects' wrangler.jsonc
-          grep -q 'new_sqlite_classes' wrangler.jsonc
-          grep -q '/api/admin/sandbox' backend/workers/worker-openai.js
-          grep -q 'SANDBOX_COMMANDS' backend/workers/worker-openai.js
-          grep -q 'sandbox.exec' backend/workers/worker-openai.js
-          grep -q 'import { DurableObject } from "cloudflare:workers"' backend/workers/worker-openai.js
-          grep -q 'enableInternet:false' backend/workers/worker-openai.js
+      - name: Verify the public Worker has no Admin Sandbox binding
+        run: node platform/check-deployment-contract.mjs
 
       - name: Validate secure execution lab
         run: |
@@ -92,10 +75,8 @@ jobs:
 
       - name: Validate ADIGUN production surfaces
         run: |
-          test -f backend/workers/worker-openai.js
           test -f apps/terminal/adigun-agent.js
           test -f packages/shared-ui/js/ai-lab.js
-          test -f apps/terminal/adigun-admin.js
           test -f apps/terminal/adigun-renderer.js
           test -f apps/public/ai-agent.html
           test -f packages/shared-ui/css/mobile-system.css
@@ -104,12 +85,7 @@ jobs:
           test -f packages/shared-data/data/translations/de.json
           test -f packages/shared-data/data/translations/yo.json
           test -f packages/shared-data/data/translations/pid.json
-          grep -q 'id="adminMessages"' apps/admin/admin.html
-          grep -q 'hb-bot-chat.css' apps/admin/admin.html
-          grep -q 'hb-bot-chat.js' apps/admin/admin.html
-          grep -q 'Cybersecurity Tools Academy' apps/cyber-os/index.html
-          grep -q 'cybersecurity-tools-academy.js' apps/cyber-os/index.html
           grep -q 'language-system.js' apps/public/index.html
           grep -q 'mobile-system.css' apps/public/index.html
           ! grep -q 'I do not have a local answer for that yet' packages/shared-ui/js/ai-lab.js
-          ! grep -q 'ADIGUN_AGENT_KEY' apps/terminal/adigun-agent.js backend/workers/worker-openai.js
+          ! grep -q 'ADIGUN_AGENT_KEY' apps/terminal/adigun-agent.js backend/workers/worker-public-v2.js

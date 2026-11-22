@@ -20,35 +20,24 @@ verifyMainAssets(root);
 for(const file of [path.join(cyber,'data.json'),path.join(cyber,'runtime/pyodide.asm.wasm')])if(!fs.existsSync(file))throw Error('Required cybersecurity build asset is missing: '+file);
 if(fs.existsSync(destination))throw Error('Use a fresh output directory; refusing to overwrite an existing build.');
 const extensions=new Set(['.html','.css','.js','.mjs','.json','.csv','.svg','.png','.jpg','.jpeg','.webp','.ico','.woff','.woff2','.ttf','.webmanifest','.wasm','.zip','.py','.txt']);
-const adminCinemaMedia=path.join(root,'apps/admin/_hb/admin-cinema/media');
-function copy(from,to,{main=false,cyberApp=false}={}){
+function copy(from,to,{main=false,cyberApp=false,excludeSourceLibrary=false}={}){
  for(const entry of fs.readdirSync(from,{withFileTypes:true})){
+  if(excludeSourceLibrary&&entry.name==='source-library.json')continue;
   if(entry.name.startsWith('.')||main&&['node_modules','dist-platform','platform-source','platform','tests','scripts','server','apps','packages','docs','backend','deployment','production-inventory','ml-service','pentest-script','work'].includes(entry.name))continue;
   if(!main&&['node_modules','.git','.github','server','apps','tests','scripts','docs'].includes(entry.name))continue;
   if(main&&['js','css'].includes(entry.name))continue;
   if(main&&entry.name==='favicon.ico')continue;
   const src=path.join(from,entry.name),resolvedSource=path.resolve(src),dst=path.join(to,entry.name);
   if(resolvedSource===destination||resolvedSource.startsWith(destination+path.sep))continue;
-  if(entry.isDirectory()){copy(src,dst,{main,cyberApp});continue;}
+  if(entry.isDirectory()){copy(src,dst,{main,cyberApp,excludeSourceLibrary});continue;}
   const extension=path.extname(entry.name);
-  const isAdminFilm=path.dirname(resolvedSource)===adminCinemaMedia&&['.mp4','.webm'].includes(extension);
-  if(!extensions.has(extension)&&!isAdminFilm||main&&/^worker.*\.[cm]?js$/.test(entry.name)||!cyberApp&&['.py','.zip'].includes(extension))continue;
+  if(!extensions.has(extension)||main&&/^worker.*\.[cm]?js$/.test(entry.name)||!cyberApp&&['.py','.zip'].includes(extension))continue;
   fs.mkdirSync(path.dirname(dst),{recursive:true});fs.copyFileSync(src,dst);
  }
 }
 copy(root,destination,{main:true});
 copy(path.join(root,'apps/public'),destination);
-copy(path.join(root,'apps/admin'),destination);
-if(fs.existsSync(adminCinemaMedia)){
- for(const file of fs.readdirSync(adminCinemaMedia).filter(name=>name.endsWith('-film.mp4'))){
-  const output=path.join(destination,'_hb/admin-cinema/media',file);
-  if(!fs.existsSync(output)||fs.statSync(output).size!==fs.statSync(path.join(adminCinemaMedia,file)).size){
-   throw Error('Admin cinema asset omitted from release: '+file);
-  }
- }
-}
-copy(path.join(root,'apps/cyber-os'),path.join(destination,'cyber-os'));
-copy(path.join(root,'packages/shared-data/data'),path.join(destination,'data'));
+copy(path.join(root,'packages/shared-data/data'),path.join(destination,'data'),{excludeSourceLibrary:true});
 copySharedAssets(root,destination);
 copy(cyber,path.join(destination,'_apps/cyber'),{cyberApp:true});
 
@@ -57,7 +46,7 @@ const shared=path.join(destination,'_hb');fs.mkdirSync(shared,{recursive:true});
 let commitHash=process.env.GITHUB_SHA||'';
 if(!/^[a-f0-9]{40}$/i.test(commitHash))try{commitHash=execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();}catch{commitHash='Unknown';}
 fs.writeFileSync(path.join(shared,'status-build.json'),JSON.stringify({version:repositoryPackage.version||'Unknown',commitHash,buildTimestamp:new Date().toISOString()},null,2)+'\n');
-for(const file of ['platform.css','platform.js','release-update.js','admin-security-ui.js','admin-accounts-ui.js','adigunsps-admin-ui.js','adigunsps-admin-client.mjs','account.html','account-page.js','member.js','member.css','experience.js','experience.css'])fs.copyFileSync(path.join(root,'platform',file),path.join(shared,file));
+for(const file of ['platform.css','platform.js','release-update.js','account.html','account-page.js','member.js','member.css','experience.js','experience.css'])fs.copyFileSync(path.join(root,'platform',file),path.join(shared,file));
 for(const file of ['account-config.js','account-client.js'])fs.copyFileSync(path.join(root,'platform',file),path.join(shared,file));
 for(const file of ['hb-logo.svg','hephzibah-behulah-official.jpg'])fs.copyFileSync(path.join(root,'packages/shared-ui/assets',file),path.join(shared,file));
 fs.copyFileSync(path.join(root,'packages/shared-ui/css/sitewide-osint-theme.css'),path.join(shared,'sitewide-osint-theme.css'));

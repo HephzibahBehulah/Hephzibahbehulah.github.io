@@ -7,7 +7,7 @@ const env=(run,limit=async()=>({success:true}))=>({AI:{run},API_LIMITER:{limit}}
 
 test('public SI streams through Workers AI with a public-only system prompt',async()=>{
  let calls=0;
- const response=await si.fetch(request({messages:[{role:'user',content:'Explain Ohm law'}],language:'de'}),env(async(model,options)=>{calls++;assert.equal(model,'@cf/meta/llama-3.3-70b-instruct');assert.equal(options.stream,true);assert.match(options.messages[0].content,/public assistant/);assert.match(options.messages[0].content,/German/);return new ReadableStream({start(c){c.enqueue(new TextEncoder().encode('data: {"response":"Antwort"}\n\n'));c.close();}});}));
+ const response=await si.fetch(request({messages:[{role:'user',content:'Explain Ohm law'}],language:'de'}),env(async(model,options)=>{calls++;assert.equal(model,'@cf/zai-org/glm-4.7-flash');assert.equal(options.stream,true);assert.match(options.messages[0].content,/public assistant/);assert.match(options.messages[0].content,/German/);return new ReadableStream({start(c){c.enqueue(new TextEncoder().encode('data: {"response":"Antwort"}\n\n'));c.close();}});}));
  assert.equal(response.status,200);assert.match(response.headers.get('content-type'),/text\/event-stream/);assert.match(await response.text(),/Antwort/);assert.equal(calls,1);
 });
 
