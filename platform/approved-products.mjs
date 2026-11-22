@@ -1,0 +1,19 @@
+const divisions = new Set(['Elektroniker', 'Trading', 'AI', 'Evangelist', 'Politics']);
+
+export function approvedProducts(document) {
+  if (document?.version !== 1 || !Array.isArray(document.products) || document.products.length > 100) return [];
+  const names = new Set();
+  return document.products.flatMap(entry => {
+    if (entry?.status !== 'published' || !divisions.has(entry.division)) return [];
+    const repository = /^HephzibahBehulahHQ\/([a-z][a-z0-9-]{0,62})$/i.exec(entry.repository ?? '');
+    const name = typeof entry.name === 'string' ? entry.name.trim() : '';
+    const desc = typeof entry.description === 'string' ? entry.description.trim() : '';
+    if (!repository || !name || name.length > 80 || !desc || desc.length > 350) return [];
+    const slug = repository[1].toLowerCase();
+    if (['admin','admin-preview','www','engineering','cyber'].includes(slug) || names.has(name.toLowerCase())) return [];
+    const url = 'https://' + slug + '.hephzibahbehulah.com/';
+    if (entry.url !== url) return [];
+    names.add(name.toLowerCase());
+    return [{name, desc, division:entry.division, url, approvedListing:true}];
+  });
+}
