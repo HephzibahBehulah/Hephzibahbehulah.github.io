@@ -579,5 +579,4 @@ setPrompt();
 print('HB TERMINAL · browser command engine','ok');
 print('Type HELP to begin. Try: list · selftest · cidr 192.168.1.0/24 · hash hello · quiz start · game start');
 print('Security mode: authorised learning only.','warn');
-input.focus();
 })();
