@@ -20,6 +20,7 @@ verifyMainAssets(root);
 for(const file of [path.join(cyber,'data.json'),path.join(cyber,'runtime/pyodide.asm.wasm')])if(!fs.existsSync(file))throw Error('Required cybersecurity build asset is missing: '+file);
 if(fs.existsSync(destination))throw Error('Use a fresh output directory; refusing to overwrite an existing build.');
 const extensions=new Set(['.html','.css','.js','.mjs','.json','.csv','.svg','.png','.jpg','.jpeg','.webp','.ico','.woff','.woff2','.ttf','.webmanifest','.wasm','.zip','.py','.txt']);
+const adminCinemaMedia=path.join(root,'apps/admin/_hb/admin-cinema/media');
 function copy(from,to,{main=false,cyberApp=false}={}){
  for(const entry of fs.readdirSync(from,{withFileTypes:true})){
   if(entry.name.startsWith('.')||main&&['node_modules','dist-platform','platform-source','platform','tests','scripts','server','apps','packages','docs','backend','deployment','production-inventory','ml-service','pentest-script','work'].includes(entry.name))continue;
@@ -29,13 +30,23 @@ function copy(from,to,{main=false,cyberApp=false}={}){
   const src=path.join(from,entry.name),resolvedSource=path.resolve(src),dst=path.join(to,entry.name);
   if(resolvedSource===destination||resolvedSource.startsWith(destination+path.sep))continue;
   if(entry.isDirectory()){copy(src,dst,{main,cyberApp});continue;}
-  if(!extensions.has(path.extname(entry.name))||main&&/^worker.*\.[cm]?js$/.test(entry.name)||!cyberApp&&['.py','.zip'].includes(path.extname(entry.name)))continue;
+  const extension=path.extname(entry.name);
+  const isAdminFilm=path.dirname(resolvedSource)===adminCinemaMedia&&['.mp4','.webm'].includes(extension);
+  if(!extensions.has(extension)&&!isAdminFilm||main&&/^worker.*\.[cm]?js$/.test(entry.name)||!cyberApp&&['.py','.zip'].includes(extension))continue;
   fs.mkdirSync(path.dirname(dst),{recursive:true});fs.copyFileSync(src,dst);
  }
 }
 copy(root,destination,{main:true});
 copy(path.join(root,'apps/public'),destination);
 copy(path.join(root,'apps/admin'),destination);
+if(fs.existsSync(adminCinemaMedia)){
+ for(const file of fs.readdirSync(adminCinemaMedia).filter(name=>name.endsWith('-film.mp4'))){
+  const output=path.join(destination,'_hb/admin-cinema/media',file);
+  if(!fs.existsSync(output)||fs.statSync(output).size!==fs.statSync(path.join(adminCinemaMedia,file)).size){
+   throw Error('Admin cinema asset omitted from release: '+file);
+  }
+ }
+}
 copy(path.join(root,'apps/cyber-os'),path.join(destination,'cyber-os'));
 copy(path.join(root,'packages/shared-data/data'),path.join(destination,'data'));
 copySharedAssets(root,destination);
