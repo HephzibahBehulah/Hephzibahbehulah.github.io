@@ -31,6 +31,19 @@ html[data-hb-theme="light"] :is(.grid-route span,.grid-assumptions,.grid-estimat
 html[data-hb-theme="light"] .grid-estimates dd { color:#125d71; }
 @media(max-width:460px){.grid-route li,.grid-estimates dl>div{padding:.45rem}}
 
+
+.profile-hub-copy>h3 { font-size:clamp(1.75rem,3.1vw,3rem); line-height:1.12; }
+.profile-hub-copy .profile-actions { margin-top:1.1rem; }
+.profile-workflow { margin-top:1rem; padding-top:1rem; border-top:1px solid #38546d; }
+.profile-workflow h4 { margin:0 0 .25rem; font-size:1.12rem; }
+.profile-workflow>p { margin:0 0 .7rem; }
+.profile-workflow details { border-bottom:1px solid #38546d; }
+.profile-workflow summary { cursor:pointer; padding:.55rem .15rem; font-weight:650; }
+.profile-workflow details[open] { border-bottom-color:var(--cyan,#53d6e7); }
+.profile-workflow details p { margin:.1rem 0 .45rem; }
+.profile-workflow details a { display:inline-block; margin:0 0 .65rem; }
+.profile-workflow :is(a,summary):focus-visible { outline:2px solid var(--cyan,#53d6e7); outline-offset:3px; }
+
 </style>
 <style>
 .modal{max-width:1000px;max-height:92vh;overflow:auto}.preview-tools{display:flex;gap:8px;justify-content:flex-end;margin:12px 0}.preview-tools .active{border-color:var(--cyan);color:var(--cyan)}.landing-preview{--accent:var(--cyan);border:1px solid #29415b;border-radius:15px;overflow:hidden;background:#081522}.landing-preview.mobile{max-width:390px;margin:0 auto}.mock-header{height:48px;padding:0 15px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #29415b;background:#0b1b2a;font-size:10px;color:#d5e5f4}.mock-header strong{color:var(--accent);letter-spacing:.08em}.mock-crumb{padding:11px 19px;color:#91a7bd;font-size:10px}.mock-hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;padding:23px 20px 25px;background:radial-gradient(ellipse at 85% 30%,color-mix(in srgb,var(--accent) 17%,transparent),transparent 48%),#0a1928}.landing-preview.mobile .mock-hero{grid-template-columns:1fr}.landing-preview.mobile .mock-header span{display:none}.mock-hero h3{font-size:clamp(22px,3vw,34px);line-height:1.08;margin:8px 0}.mock-hero p{font-size:12px;color:#b5c6d8}.mock-kicker{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:750}.mock-media{height:184px;border:1px solid color-mix(in srgb,var(--accent) 40%,#29415b);border-radius:12px;overflow:hidden;background:#071321;display:flex;flex-direction:column}.mock-media img{width:100%;height:calc(100% - 25px);min-height:0;object-fit:cover}.mock-media .media-caption{padding:4px 8px;color:#aabbd0;font-size:8px;line-height:1.25;max-height:31px;overflow:auto}.mock-media .pending{flex:1;padding:18px;text-align:center;font-size:11px;color:#aabbd0;overflow:auto}.mock-media .pending b{display:block;color:#f0d477;margin-bottom:8px}.mock-cta{display:inline-flex;padding:8px 12px;border-radius:8px;background:var(--accent);color:#06111d;font-size:11px;font-weight:750}.mock-sections{padding:12px 20px 18px}.landing-preview.mobile .mock-sections{padding:12px 16px}.mock-section{padding:0 0 0 12px;border:0;border-left:2px solid color-mix(in srgb,var(--accent) 70%,transparent);background:none}.mock-section p{max-width:76ch;font-size:11px;color:#b3c4d7;margin:0}.mock-footer{padding:12px 20px;border-top:1px solid #213750;color:#8ea3ba;font-size:9px;display:flex;justify-content:space-between;gap:10px}
@@ -254,7 +267,30 @@ html[data-hb-theme="light"] .grid-estimates dd { color:#125d71; }
 <section class="section profile-map-section" id="experiences">
 <div class="section-head"><div><h2>People, ideas and learning tools.</h2></div><p>Meet the engineering journey behind the company and explore the connected fields it grows through.</p></div>
 <div class="profile-hub">
-<div class="profile-hub-copy"><p class="profile-eyebrow">HEPHZIBAH BEHULAH · ENGINEERING, SOFTWARE, DATA & SECURITY</p><h3>Building technology from the physical layer upward.</h3><p>An electronics and electrical engineering professional developing a practical path through automation, software, data analytics and cybersecurity. This portfolio brings together projects, experiments, learning and systems thinking.</p><div class="profile-actions"><a class="button primary" href="/profile-tools.html#tree" target="_blank" rel="noopener noreferrer">Explore the Intelligence Tree ↗</a><a class="button" href="/profile-tools.html#profile-hub">View public projects ↗</a></div></div>
+<div class="profile-hub-copy"><h3>From machine to measurement</h3><p>Follow an example pump-monitoring project through electrical engineering, software, data analysis and security.</p><section class="profile-workflow" aria-labelledby="profile-workflow-title">
+  <h4 id="profile-workflow-title">Trace a pump-monitoring project</h4>
+  <p>Follow one example from a physical machine to a reading someone can act on.</p>
+  <details name="profile-workflow" open>
+    <summary>Engineering · Choose what to measure</summary>
+    <p>Start with the question: is the pump moving enough water? Measure flow and pressure so you can compare delivery with the system’s operating conditions.</p>
+    <a href="#creative">Try an engineering model ↗</a>
+  </details>
+  <details name="profile-workflow">
+    <summary>Software · Record the readings</summary>
+    <p>Give each sample a timestamp, a sensor ID, and a unit. Flag missing readings so they don’t look like zero flow.</p>
+    <a href="/profile-tools.html#tree">Explore software and automation ↗</a>
+  </details>
+  <details name="profile-workflow">
+    <summary>Data · Explain a change</summary>
+    <p>Compare readings taken under similar conditions. A drop in flow is a signal to investigate. Pressure and recent maintenance can help narrow down the cause.</p>
+    <a href="/profile-tools.html#profile-hub">Browse the public projects ↗</a>
+  </details>
+  <details name="profile-workflow">
+    <summary>Security · Make the readings trustworthy</summary>
+    <p>Keep the monitoring dashboard read-only and record who changes sensor settings. That gives the team evidence when a reading changes unexpectedly.</p>
+    <a href="/profile-tools.html#tree">Explore security and verification ↗</a>
+  </details>
+</section><div class="profile-actions"><a class="button primary" href="/profile-tools.html#tree" target="_blank" rel="noopener noreferrer">Explore the Intelligence Tree ↗</a><a class="button" href="/profile-tools.html#profile-hub">View public projects ↗</a></div></div>
 <div class="showroom profile-showroom" id="profileShowroom" role="region" aria-label="Portfolio film"></div>
 </div>
 <div class="profile-protocol" aria-label="Build process"><strong>OBSERVE</strong><i>→</i><strong>RESEARCH</strong><i>→</i><strong>BUILD</strong><i>→</i><strong>TEST</strong><i>→</i><strong>DOCUMENT</strong><i>→</i><strong>SECURE</strong></div>
