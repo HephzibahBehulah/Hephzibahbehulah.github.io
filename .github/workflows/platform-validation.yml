@@ -83,9 +83,6 @@ jobs:
           };
           fs.writeFileSync('wrangler.admin-preview.jsonc', JSON.stringify(config));
           NODE
-          if ! npx wrangler ai-search namespace get adigun-control-rebrand --json >/dev/null 2>&1; then
-            npx wrangler ai-search namespace create adigun-control-rebrand --description "Isolated Adigun Control preview"
-          fi
           npx wrangler preview --name adigun-control-rebrand --config wrangler.admin-preview.jsonc
 
       - name: Deploy integrated Worker and assets to Cloudflare
