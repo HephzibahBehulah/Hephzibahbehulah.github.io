@@ -17,6 +17,7 @@ test('release copies shared JavaScript, CSS, and favicon into the output',()=>{
  fs.mkdirSync(path.join(root,'apps/admin'),{recursive:true});
  fs.mkdirSync(output);
  fs.writeFileSync(path.join(root,'js','nested','app.js'),'export {};');
+ fs.writeFileSync(path.join(root,'js','technical-workbench.js'),'globalThis.privateWorkbench=true;');
  fs.writeFileSync(path.join(root,'packages/shared-ui/css','site.css'),'body{}');
  fs.writeFileSync(path.join(root,'packages/shared-ui/assets','logo.svg'),'<svg/>');
  fs.writeFileSync(path.join(root,'packages/shared-ui/js','ai-lab.js'),'globalThis.aiLab=true;');
@@ -27,6 +28,7 @@ test('release copies shared JavaScript, CSS, and favicon into the output',()=>{
  fs.writeFileSync(path.join(root,'favicon.ico'),Buffer.from([0,0,1,0,0,0]));
  copySharedAssets(root,output);
  assert.equal(fs.readFileSync(path.join(output,'js','nested','app.js'),'utf8'),'export {};');
+ assert.equal(fs.existsSync(path.join(output,'js','technical-workbench.js')),false);
  assert.equal(fs.readFileSync(path.join(output,'css','site.css'),'utf8'),'body{}');
  assert.equal(fs.readFileSync(path.join(output,'assets','logo.svg'),'utf8'),'<svg/>');
  assert.equal(fs.readFileSync(path.join(output,'js','ai-lab.js'),'utf8'),'globalThis.aiLab=true;');

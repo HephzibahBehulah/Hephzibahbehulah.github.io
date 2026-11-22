@@ -20,15 +20,16 @@ verifyMainAssets(root);
 for(const file of [path.join(cyber,'data.json'),path.join(cyber,'runtime/pyodide.asm.wasm')])if(!fs.existsSync(file))throw Error('Required cybersecurity build asset is missing: '+file);
 if(fs.existsSync(destination))throw Error('Use a fresh output directory; refusing to overwrite an existing build.');
 const extensions=new Set(['.html','.css','.js','.mjs','.json','.csv','.svg','.png','.jpg','.jpeg','.webp','.ico','.woff','.woff2','.ttf','.webmanifest','.wasm','.zip','.py','.txt']);
-function copy(from,to,{main=false,cyberApp=false}={}){
+function copy(from,to,{main=false,cyberApp=false,excludeSourceLibrary=false}={}){
  for(const entry of fs.readdirSync(from,{withFileTypes:true})){
+  if(excludeSourceLibrary&&entry.name==='source-library.json')continue;
   if(entry.name.startsWith('.')||main&&['node_modules','dist-platform','platform-source','platform','tests','scripts','server','apps','packages','docs','backend','deployment','production-inventory','ml-service','pentest-script','work'].includes(entry.name))continue;
   if(!main&&['node_modules','.git','.github','server','apps','tests','scripts','docs'].includes(entry.name))continue;
   if(main&&['js','css'].includes(entry.name))continue;
   if(main&&entry.name==='favicon.ico')continue;
   const src=path.join(from,entry.name),resolvedSource=path.resolve(src),dst=path.join(to,entry.name);
   if(resolvedSource===destination||resolvedSource.startsWith(destination+path.sep))continue;
-  if(entry.isDirectory()){copy(src,dst,{main,cyberApp});continue;}
+  if(entry.isDirectory()){copy(src,dst,{main,cyberApp,excludeSourceLibrary});continue;}
   const extension=path.extname(entry.name);
   if(!extensions.has(extension)||main&&/^worker.*\.[cm]?js$/.test(entry.name)||!cyberApp&&['.py','.zip'].includes(extension))continue;
   fs.mkdirSync(path.dirname(dst),{recursive:true});fs.copyFileSync(src,dst);
@@ -36,7 +37,7 @@ function copy(from,to,{main=false,cyberApp=false}={}){
 }
 copy(root,destination,{main:true});
 copy(path.join(root,'apps/public'),destination);
-copy(path.join(root,'packages/shared-data/data'),path.join(destination,'data'));
+copy(path.join(root,'packages/shared-data/data'),path.join(destination,'data'),{excludeSourceLibrary:true});
 copySharedAssets(root,destination);
 copy(cyber,path.join(destination,'_apps/cyber'),{cyberApp:true});
 

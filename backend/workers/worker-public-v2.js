@@ -1,6 +1,7 @@
 import legacy from "./worker-v2.js";
 import publicSI from "../../platform/public-ai.mjs";
 
+const LEGACY_PRIVATE_PAGES = new Set(["/portfolio.html", "/resources.html"]);
 const PUBLIC_HOSTS = new Set(["hephzibahbehulah.com", "www.hephzibahbehulah.com"]);
 
 function json(body, status = 200, origin = "") {
@@ -89,7 +90,7 @@ export default {
     if (url.pathname === "/cyber-os" || url.pathname === "/cyber-os/") {
       return Response.redirect("https://cyber.hephzibahbehulah.com/", 302);
     }
-    if (url.pathname === "/api/knowledge/ingest" || url.pathname.startsWith("/cyber-os/")) {
+    if (LEGACY_PRIVATE_PAGES.has(url.pathname) || url.pathname === "/api/knowledge/ingest" || url.pathname.startsWith("/cyber-os/")) {
       return json({ok:false,error:"Route not found."}, 404);
     }
     return legacy.fetch(request, env, ctx);
