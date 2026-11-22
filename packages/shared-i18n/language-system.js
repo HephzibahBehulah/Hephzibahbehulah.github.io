@@ -4,7 +4,7 @@
 */
 (function(){
   'use strict';
-  if(window.__HB_LANGUAGE_SYSTEM_LOADED__) return;
+  if(document.documentElement.hasAttribute?.('data-hb-company-shell') || window.__HB_LANGUAGE_SYSTEM_LOADED__) return;
   window.__HB_LANGUAGE_SYSTEM_LOADED__=true;
 
   const SUPPORTED = { en:'English', de:'Deutsch', yo:'Yorùbá', pid:'Nigerian Pidgin' };

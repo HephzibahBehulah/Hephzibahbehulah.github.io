@@ -61,7 +61,10 @@ test('shared navigation omits the retired engineering workspaces', () => {
 });
 
 test('public homepage uses the approved company logo and product wordmarks', () => {
-  const pages = ['apps/public/index.html'];
+  const home = fs.readFileSync(path.join(root, 'apps/public/index.html'), 'utf8');
+  assert.match(home, /assets\/corporate\/hephzibah-behulah-mark\.png/);
+  assert.match(home, /id="homeShowroom"/);
+  const pages = ['apps/public/profile-tools.html'];
   for (const file of pages) {
     const html = fs.readFileSync(path.join(root, file), 'utf8');
     assert.match(html, /src="\/_hb\/hephzibah-behulah-official\.jpg"/i, file);

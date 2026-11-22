@@ -1,4 +1,4 @@
-(()=>{'use strict';if(document.querySelector('.hb-platform-bar'))return;
+(()=>{'use strict';if(document.documentElement.hasAttribute('data-hb-company-shell')||document.querySelector('.hb-platform-bar'))return;
 const domain='hephzibahbehulah.com',isCyber=location.hostname==='cyber.'+domain||location.pathname.startsWith('/cyber/');
 const productName=isCyber?'ADIGUN Cyber OS':'Intelligence Portfolio';
 const make=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
