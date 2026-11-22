@@ -69,7 +69,12 @@ jobs:
           }
           config.routes = [];
           config.previews = {
-            vars: { ...config.vars, HB_PREVIEW_ADMIN_HOST: 'adigun-control-rebrand-hephzibahbehulah-github-io.hephzibah-behulah.workers.dev' },
+            vars: {
+              ...config.vars,
+              HB_PREVIEW_ADMIN_HOST: 'adigun-control-rebrand-hephzibahbehulah-github-io.hephzibah-behulah.workers.dev',
+              ADIGUN_ACCESS_TEAM_DOMAIN: 'https://wispy-salad-ae7d.cloudflareaccess.com',
+              ADIGUN_ACCESS_AUD: 'e93d32e6a40a8cac69bc75fbe1e708341a670e14a6cceef130ad6acf12157853',
+            },
             ai: config.ai,
             ratelimits: config.ratelimits.map((limit, index) => ({...limit, namespace_id: String(9420 + index)})),
             durable_objects: config.durable_objects,
