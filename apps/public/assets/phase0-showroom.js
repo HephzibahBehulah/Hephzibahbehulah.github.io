@@ -79,7 +79,7 @@
     document.dispatchEvent(new CustomEvent('hb:showroom-sound', {detail:soundEnabled}));
   }
 
-  function mount(root, names, { active = true, onExplore, walkthrough = false, manualSelection = false } = {}) {
+  function mount(root, names, { active = true, onExplore, onSpotChange, walkthrough = false, manualSelection = false } = {}) {
     let index = 0;
     let shouldPlay = !window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
     let isActive = active;
@@ -272,6 +272,7 @@
         explore.textContent = label;
         explore.setAttribute('aria-label', opening ? label : 'Explore ' + title);
       }
+      onSpotChange?.(title);
       if (announce) status.textContent = title;
       syncPlayback();
     }
@@ -303,6 +304,10 @@
     select(0);
 
     return {
+      pause() {
+        shouldPlay = false;
+        syncPlayback();
+      },
       replay() {
         video.currentTime = 0;
         shouldPlay = true;
