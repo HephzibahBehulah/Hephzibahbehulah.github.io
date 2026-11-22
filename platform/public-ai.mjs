@@ -1,4 +1,4 @@
-const MODEL='@cf/meta/llama-3.3-70b-instruct';
+const MODEL='@cf/zai-org/glm-4.7-flash';
 const LANGUAGES={en:'English',de:'German',yo:'Yoruba',pid:'Nigerian Pidgin English'};
 const SYSTEM='You are SI, the public assistant for the Hephzibah Behulah website. Answer questions, explain concepts, perform calculations, and guide visitors around the public platform. Never claim access to private data, administrator APIs, accounts, repositories, or logs. Do not pretend to have performed an action or verified live information. Be clear about assumptions and uncertainty. Keep answers useful and concise.';
 const json=(body,status=200)=>new Response(JSON.stringify(body),{status,headers:{'content-type':'application/json; charset=utf-8','cache-control':'no-store','x-content-type-options':'nosniff'}});
