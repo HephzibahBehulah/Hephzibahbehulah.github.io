@@ -68,14 +68,15 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const originHost = url.hostname.toLowerCase();
+    const servingPublicSite = PUBLIC_HOSTS.has(originHost) || originHost === env.HB_PUBLIC_PREVIEW_HOST;
 
-    if (url.pathname === "/api/chat" && request.method === "POST" && PUBLIC_HOSTS.has(originHost)) return publicSI.fetch(request, env);
+    if (url.pathname === "/api/chat" && request.method === "POST" && servingPublicSite) return publicSI.fetch(request, env);
 
-    if (url.pathname === "/api/transcribe" && request.method === "OPTIONS" && PUBLIC_HOSTS.has(originHost)) {
+    if (url.pathname === "/api/transcribe" && request.method === "OPTIONS" && servingPublicSite) {
       return preflight(originHost);
     }
 
-    if (url.pathname === "/api/transcribe" && request.method === "POST" && PUBLIC_HOSTS.has(originHost)) {
+    if (url.pathname === "/api/transcribe" && request.method === "POST" && servingPublicSite) {
       return publicTranscribe(request, env);
     }
 

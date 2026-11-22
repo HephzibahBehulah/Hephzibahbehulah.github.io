@@ -6,7 +6,7 @@ const answerOf=result=>String(result?.response||result?.choices?.[0]?.message?.c
 
 export default {async fetch(request,env){
  const url=new URL(request.url);
- if(url.hostname.toLowerCase()!=='hephzibahbehulah.com')return json({ok:false,error:'This assistant is only available on the public website.'},404);
+ if(url.hostname.toLowerCase()!=='hephzibahbehulah.com'&&url.hostname!==env.HB_PUBLIC_PREVIEW_HOST)return json({ok:false,error:'This assistant is only available on the public website.'},404);
  if(request.method!=='POST')return json({ok:false,error:'Method not allowed.'},405);
  const origin=request.headers.get('origin');
  if(origin&&origin!==url.origin)return json({ok:false,error:'Origin not allowed.'},403);

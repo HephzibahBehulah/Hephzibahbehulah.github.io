@@ -89,3 +89,18 @@ test('public website and public chat never require a member session',async()=>{
   assert.equal(response.status,200,path);
  }
 });
+
+test('standalone public preview works only when configured and rejects private and member routes',async()=>{
+ const host='hephzibahbehulah-public.hephzibah-behulah.workers.dev';
+ const env={HB_PUBLIC_PREVIEW_HOST:host};
+ const worker=platformFactory({
+  legacy:{fetch:async()=>new Response('Public preview')},
+  memberAuth:{gate:async()=>{throw Error('Preview must not issue member cookies');}},
+ });
+ const request=path=>new Request('https://'+host+path);
+ assert.equal((await worker.fetch(request('/'),{})).status,404);
+ assert.equal((await worker.fetch(request('/'),env)).status,200);
+ for(const path of ['/api/member/session','/api/admin/accounts','/_hb/admin-cinema/knowledge-library.json']){
+  assert.equal((await worker.fetch(request(path),env)).status,404,path);
+ }
+});

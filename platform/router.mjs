@@ -10,11 +10,12 @@ const WORKERS_DEV='hephzibahbehulah-github-io.hephzibah-behulah.workers.dev';
 const MAIN=new Set([ROOT,'www.'+ROOT]);
 const reply=(status,message)=>new Response(message,{status,headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store','x-content-type-options':'nosniff'}});
 
-export function resolveRoute(url){
+export function resolveRoute(url,previewHost){
   const host=url.hostname.toLowerCase(),path=url.pathname;
+  const mainHost=MAIN.has(host)||host===previewHost;
   if(host==='www.'+ROOT)return {kind:'redirect',privateHost:false,location:'https://'+ROOT+path};
   if(host===WORKERS_DEV)return {kind:'redirect',privateHost:false,location:'https://'+ROOT+path};
-  if(!PUBLIC.has(host)&&!PRIVATE.has(host)&&!MAIN.has(host))return {kind:'reject',status:404};
+  if(!PUBLIC.has(host)&&!PRIVATE.has(host)&&!mainHost)return {kind:'reject',status:404};
   let decoded;try{decoded=decodeURIComponent(path);}catch{return {kind:'reject',status:400};}
   if(decoded.includes('\\')||decoded.split('/').some(x=>x==='..'||x==='.')||decoded.includes('\0')||decoded.startsWith('/_apps/'))return {kind:'reject',status:404};
   const privateHost=PRIVATE.has(host);
@@ -29,8 +30,8 @@ export function resolveRoute(url){
   if(privateHost&&['/and','/and/'].includes(path))return {kind:'app',privateHost:true,app:'admin',prefix:'',base:'/',path:'/admin.html'};
   if(privateHost&&['/api/admin/security','/api/admin/security/session'].includes(path))return {kind:'admin-security',privateHost:true};
   if(privateHost&&['/api/admin/accounts','/api/admin/accounts/events','/api/admin/accounts/operations'].includes(path))return {kind:'admin-accounts',privateHost:true};
-  if(!privateHost&&path.startsWith('/api/')&&!MAIN.has(host))return {kind:'reject',status:404};
-  if(MAIN.has(host))return {kind:'legacy',privateHost:false};
+  if(!privateHost&&path.startsWith('/api/')&&!mainHost)return {kind:'reject',status:404};
+  if(mainHost)return {kind:'legacy',privateHost:false};
   let app=PUBLIC.get(host),prefix='';
   if(privateHost){
     for(const name of ['engineering','cyber'])if(path==='/'+name||path.startsWith('/'+name+'/')){app=name;prefix='/'+name;break;}
@@ -46,7 +47,9 @@ export function resolveRoute(url){
 
 export function createPlatform({legacy,verifyAdmin,cyberAI,accountAdmin,memberAuth=publicAuth}){
   const handler={async fetch(request,env,ctx){
-    const url=new URL(request.url),route=resolveRoute(url);
+    const url=new URL(request.url),route=resolveRoute(url,env?.HB_PUBLIC_PREVIEW_HOST);
+    const preview=url.hostname===env?.HB_PUBLIC_PREVIEW_HOST;
+    if(preview&&route.kind==='member')return reply(404,'Not found');
     const releaseMeta=!route.privateHost?'<script src="/_hb/release-update.js" defer></script>':'';
     if(route.kind==='reject'||route.kind==='retired'&&!route.privateHost)return reply(route.status,'Not found');
     if(route.kind==='status'){
@@ -75,7 +78,7 @@ export function createPlatform({legacy,verifyAdmin,cyberAI,accountAdmin,memberAu
     let visit;
     const isPage=route.kind==='app'&&route.path.endsWith('.html')||route.kind==='legacy'&&!/\.[a-z0-9]+$/i.test(url.pathname)||route.kind==='legacy'&&url.pathname.endsWith('.html');
     const publicStatusPage=url.hostname==='engineering.'+ROOT&&url.pathname==='/status';
-    if(!route.privateHost&&url.hostname!==ROOT&&!publicStatusPage&&(isPage||url.pathname.startsWith('/api/'))){
+    if(!route.privateHost&&url.hostname!==ROOT&&!preview&&!publicStatusPage&&(isPage||url.pathname.startsWith('/api/'))){
       try{visit=await memberAuth.gate(request,env);}catch{return reply(503,'Public account sessions are temporarily unavailable. Please retry.');}
       if(!visit.allowed){if(url.pathname.startsWith('/api/'))return Response.json({error:'Sign in to continue',account:'https://'+ROOT+'/account'},{status:401,headers:{'cache-control':'no-store'}});const target=new URL('https://'+ROOT+'/account');target.searchParams.set('next',url.href);return Response.redirect(target,302);}
     }
@@ -88,7 +91,7 @@ export function createPlatform({legacy,verifyAdmin,cyberAI,accountAdmin,memberAu
       // Asset HTML handling is disabled so application mounts keep their own
       // routing. Explicitly resolve the original main-domain landing file.
       let legacyRequest=request;
-      if(url.hostname!==ADMIN&&url.pathname==='/'&&['GET','HEAD'].includes(request.method)){
+      if(!route.privateHost&&url.pathname==='/'&&['GET','HEAD'].includes(request.method)){
         const landing=new URL(request.url);landing.pathname='/index.html';
         legacyRequest=new Request(landing,request);
       }
