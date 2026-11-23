@@ -4,6 +4,14 @@ import {resolveRoute,createPlatform as platformFactory} from './router.mjs';
 const createPlatform=options=>platformFactory({...options,memberAuth:{gate:async()=>({allowed:true})}});
 import cyberAI from './cyber-ai.mjs';
 const root='hephzibahbehulah.com';
+test('Cyber Learning product account endpoint is scoped to its hostname and opt-in',async()=>{
+  const platform=platformFactory({legacy:{fetch:async()=>new Response('public')}});
+  const request=host=>new Request('https://'+host+'/api/account');
+  assert.equal((await platform.fetch(request('cyber.'+root),{})).status,404);
+  const enabled={HB_CYBER_PRODUCT_ACCOUNTS:'true'};
+  assert.equal((await platform.fetch(request('cyber.'+root),enabled)).status,403);
+  assert.equal(await (await platform.fetch(request(root),enabled)).text(),'public');
+});
 for(const [host,app]of [['engineering','engineering'],['cyber','cyber']]){
  test(host+' root resolves only its application',()=>{const route=resolveRoute(new URL('https://'+host+'.'+root+'/'));if(app==='engineering')assert.equal(route.kind,'retired');else assert.equal(route.path,'/_apps/'+app+'/index.html');});
  test(host+' cannot reach admin APIs',()=>assert.equal(resolveRoute(new URL('https://'+host+'.'+root+'/api/admin/agent')).status,404));

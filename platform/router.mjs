@@ -1,6 +1,7 @@
 import {publicAuth} from './public-auth.mjs';
 import {publicServiceWorker} from './public-sw.mjs';
 import {assetCacheHeaders} from './cache-policy.mjs';
+import cyberLearningAccount from './cyber-learning-account.mjs';
 const ROOT='hephzibahbehulah.com';
 const PUBLIC=new Map([['engineering.'+ROOT,'engineering'],['cyber.'+ROOT,'cyber']]);
 const WORKERS_DEV='hephzibahbehulah-github-io.hephzibah-behulah.workers.dev';
@@ -37,6 +38,17 @@ export function createPlatform({legacy,cyberAI,memberAuth=publicAuth}){
   const handler={async fetch(request,env,ctx){
     const url=new URL(request.url),route=resolveRoute(url,env?.HB_PUBLIC_PREVIEW_HOST);
     const preview=url.hostname===env?.HB_PUBLIC_PREVIEW_HOST;
+    const productAccounts=env?.HB_CYBER_PRODUCT_ACCOUNTS==='true' && url.hostname==='cyber.'+ROOT;
+    if(url.pathname==='/api/account'&&productAccounts){
+      return cyberLearningAccount.fetch(request,{
+        SUPABASE_URL:env.HB_CYBER_SUPABASE_URL,
+        SUPABASE_PUBLISHABLE_KEY:env.HB_CYBER_SUPABASE_PUBLISHABLE_KEY,
+        ACCOUNT_SECRET:env.HB_CYBER_ACCOUNT_SECRET,
+        ACCOUNT_RPC_PROOF:env.HB_CYBER_ACCOUNT_RPC_PROOF,
+        ACCOUNT_LIMITER:env.API_LIMITER,
+        PRODUCT_ACCOUNT_PREFIX:env.HB_CYBER_ACCOUNT_PREFIX,
+      });
+    }
     if(preview&&route.kind==='member')return reply(404,'Not found');
     const releaseMeta='<script src="/_hb/release-update.js" defer></script>';
     if(route.kind==='reject'||route.kind==='retired')return reply(route.status,'Not found');
@@ -58,7 +70,7 @@ export function createPlatform({legacy,cyberAI,memberAuth=publicAuth}){
     let visit;
     const isPage=route.kind==='app'&&route.path.endsWith('.html')||route.kind==='legacy'&&!/\.[a-z0-9]+$/i.test(url.pathname)||route.kind==='legacy'&&url.pathname.endsWith('.html');
     const publicStatusPage=url.hostname==='engineering.'+ROOT&&url.pathname==='/status';
-    if(url.hostname!==ROOT&&!preview&&!publicStatusPage&&(isPage||url.pathname.startsWith('/api/'))){
+    if(url.hostname!==ROOT&&!preview&&!publicStatusPage&&!(productAccounts&&isPage)&&(isPage||url.pathname.startsWith('/api/'))){
       try{visit=await memberAuth.gate(request,env);}catch{return reply(503,'Public account sessions are temporarily unavailable. Please retry.');}
       if(!visit.allowed){if(url.pathname.startsWith('/api/'))return Response.json({error:'Sign in to continue',account:'https://'+ROOT+'/account'},{status:401,headers:{'cache-control':'no-store'}});const target=new URL('https://'+ROOT+'/account');target.searchParams.set('next',url.href);return Response.redirect(target,302);}
     }
@@ -88,7 +100,8 @@ export function createPlatform({legacy,cyberAI,memberAuth=publicAuth}){
     let result=new Response(response.body,{status:response.status,headers});
     if(route.kind==='app'&&response.ok&&headers.get('content-type')?.includes('text/html')&&typeof HTMLRewriter!=='undefined'){
       const base=route.base,embedded=url.searchParams.get('vp_embed')==='1';
-      const globalScripts=embedded?'':'<link rel="stylesheet" href="/_hb/member.css">'+(!publicStatusPage?'<script src="/_hb/member.js" defer></script>':'')+'<script src="/_hb/platform.js" defer></script><link rel="stylesheet" href="/_hb/experience.css"><script src="/_hb/experience.js" defer></script>'+(!route.privateHost?'<script src="/_hb/language-system.js?v=20261024-1" defer></script>':'');
+      const globalScripts=embedded?'':'<link rel="stylesheet" href="/_hb/member.css">'+(!publicStatusPage&&!productAccounts?'<script src="/_hb/member.js" defer></script>':'')+'<script src="/_hb/platform.js" defer></script><link rel="stylesheet" href="/_hb/experience.css"><script src="/_hb/experience.js" defer></script>'+(!route.privateHost?'<script src="/_hb/language-system.js?v=20261024-1" defer></script>':'');
+      if(productAccounts)result=new HTMLRewriter().on('body',{element(el){el.append('<link rel="stylesheet" href="/_hb/cyber-learning-account.css"><script type="module" src="/_hb/cyber-learning-account-ui.mjs"></script>',{html:true});}}).transform(result);
       result=new HTMLRewriter().on('head',{element(el){el.prepend(releaseMeta+'<base href="'+base+'"><link rel="stylesheet" href="/_hb/platform.css">'+globalScripts,{html:true});}}).transform(result);
     }
     return result;
