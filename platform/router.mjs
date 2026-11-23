@@ -3,6 +3,7 @@ import {publicServiceWorker} from './public-sw.mjs';
 import {assetCacheHeaders} from './cache-policy.mjs';
 import cyberLearningAccount from './cyber-learning-account.mjs';
 const ROOT='hephzibahbehulah.com';
+const CYBER_HOST='cyber.'+ROOT;
 const PUBLIC=new Map([['engineering.'+ROOT,'engineering'],['cyber.'+ROOT,'cyber']]);
 const WORKERS_DEV='hephzibahbehulah-github-io.hephzibah-behulah.workers.dev';
 const MAIN=new Set([ROOT,'www.'+ROOT]);
@@ -36,9 +37,16 @@ export function resolveRoute(url,previewHost){
 
 export function createPlatform({legacy,cyberAI,memberAuth=publicAuth}){
   const handler={async fetch(request,env,ctx){
-    const url=new URL(request.url),route=resolveRoute(url,env?.HB_PUBLIC_PREVIEW_HOST);
+    const url=new URL(request.url);
+    const cyberPreview=Boolean(env?.HB_CYBER_PREVIEW_HOST)&&
+      url.hostname===env.HB_CYBER_PREVIEW_HOST&&url.hostname!==CYBER_HOST&&
+      url.hostname!==env?.HB_PUBLIC_PREVIEW_HOST&&!MAIN.has(url.hostname)&&!PUBLIC.has(url.hostname);
+    const routeUrl=new URL(url);
+    if(cyberPreview)routeUrl.hostname=CYBER_HOST;
+    const route=resolveRoute(routeUrl,env?.HB_PUBLIC_PREVIEW_HOST);
     const preview=url.hostname===env?.HB_PUBLIC_PREVIEW_HOST;
-    const productAccounts=env?.HB_CYBER_PRODUCT_ACCOUNTS==='true' && url.hostname==='cyber.'+ROOT;
+    const productAccounts=cyberPreview||
+      (env?.HB_CYBER_PRODUCT_ACCOUNTS==='true'&&url.hostname===CYBER_HOST);
     if(url.pathname==='/api/account'&&productAccounts){
       return cyberLearningAccount.fetch(request,{
         SUPABASE_URL:env.HB_CYBER_SUPABASE_URL,
@@ -46,9 +54,10 @@ export function createPlatform({legacy,cyberAI,memberAuth=publicAuth}){
         ACCOUNT_SECRET:env.HB_CYBER_ACCOUNT_SECRET,
         ACCOUNT_RPC_PROOF:env.HB_CYBER_ACCOUNT_RPC_PROOF,
         ACCOUNT_LIMITER:env.API_LIMITER,
-        PRODUCT_ACCOUNT_PREFIX:env.HB_CYBER_ACCOUNT_PREFIX,
+        PRODUCT_ACCOUNT_PREFIX:cyberPreview?'hbcyberlearning_preview':'hbcyberlearning',
       });
     }
+    if(cyberPreview&&!['app','shared','status','redirect'].includes(route.kind))return reply(404,'Not found');
     if(preview&&route.kind==='member')return reply(404,'Not found');
     const releaseMeta='<script src="/_hb/release-update.js" defer></script>';
     if(route.kind==='reject'||route.kind==='retired')return reply(route.status,'Not found');

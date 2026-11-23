@@ -4,6 +4,17 @@ import {resolveRoute,createPlatform as platformFactory} from './router.mjs';
 const createPlatform=options=>platformFactory({...options,memberAuth:{gate:async()=>({allowed:true})}});
 import cyberAI from './cyber-ai.mjs';
 const root='hephzibahbehulah.com';
+test('Cyber Learning preview resolves only its own account and static surfaces',async()=>{
+  const host='cyber-preview.example.test';
+  const platform=platformFactory({legacy:{fetch:async()=>new Response('public')}});
+  const env={HB_CYBER_PREVIEW_HOST:host,ASSETS:{fetch:async(request)=>new Response(new URL(request.url).pathname)}};
+  const get=(path)=>platform.fetch(new Request('https://'+host+path),env);
+  assert.equal(await (await get('/')).text(),'/_apps/cyber/index.html');
+  assert.equal((await get('/api/account')).status,403);
+  for(const path of ['/api/member/session','/api/cyber/chat','/admin','/account'])assert.equal((await get(path)).status,404,path);
+  assert.equal((await platform.fetch(new Request('https://'+root+'/api/account'),
+    {...env,HB_CYBER_PREVIEW_HOST:root})).status,200);
+});
 test('Cyber Learning product account endpoint is scoped to its hostname and opt-in',async()=>{
   const platform=platformFactory({legacy:{fetch:async()=>new Response('public')}});
   const request=host=>new Request('https://'+host+'/api/account');
