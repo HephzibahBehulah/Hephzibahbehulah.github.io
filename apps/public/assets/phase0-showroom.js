@@ -38,6 +38,7 @@
   };
   const previews = new Set(['AdigunOscilloscope', 'AdigunMachineLearning', 'Trading', 'Politics', 'Company Ecosystem']);
   const ultraHD = new Set(['AdigunCabinLighting', 'AdigunSimulator', 'AdigunTokenCalculator']);
+  const webmFirst = new Set(['AdigunCabinLighting']);
   const languageIndex = () => Math.max(0, ['en', 'de', 'yo', 'pcm'].indexOf(document.documentElement.lang));
   const describe = name => hooks[name]?.[languageIndex()] || name;
   let soundEnabled = false;
@@ -263,7 +264,9 @@
       const title = names[index];
       const path = pathFor(title);
       video.poster = path + '.jpg';
-      video.src = path + (extended ? highResolution ? '-4k.mp4' : '-demo.mp4' : '-film.mp4');
+      video.src = path + (extended
+        ? highResolution ? '-4k.mp4' : '-demo.mp4'
+        : webmFirst.has(title) ? '.webm' : '-film.mp4');
       caption.textContent = describe(title);
       video.setAttribute('aria-label', title + ' showroom spot');
       if (explore) {
@@ -287,8 +290,9 @@
         quality.click();
         return;
       }
-      const fallback = pathFor(names[index]) + '.webm';
-      if (video.getAttribute('src') !== fallback) {
+      const currentSource = video.getAttribute('src') || '';
+      const fallback = pathFor(names[index]) + (currentSource.endsWith('.webm') ? '-film.mp4' : '.webm');
+      if (currentSource !== fallback) {
         video.src = fallback;
         syncPlayback();
         return;
