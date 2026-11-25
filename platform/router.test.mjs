@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {resolveRoute,createPlatform as platformFactory} from './router.mjs';
 const createPlatform=options=>platformFactory({...options,memberAuth:{gate:async()=>({allowed:true})}});
 import cyberAI from './cyber-ai.mjs';
+import publicAI from './public-ai.mjs';
 const root='hephzibahbehulah.com';
 for(const [host,app]of [['engineering','engineering'],['cyber','cyber']]){
  test(host+' root resolves only its application',()=>{const route=resolveRoute(new URL('https://'+host+'.'+root+'/'));if(app==='engineering')assert.equal(route.kind,'retired');else assert.equal(route.path,'/_apps/'+app+'/index.html');});
@@ -11,6 +12,16 @@ for(const [host,app]of [['engineering','engineering'],['cyber','cyber']]){
 }
 test('old account links lead to the central account page and preserve their intended destination',async()=>{const worker=createPlatform({});const r=await worker.fetch(new Request('https://engineering.'+root+'/account.html?next=/'));assert.equal(r.status,302);const target=new URL(r.headers.get('location'));assert.equal(target.origin,'https://'+root);assert.equal(target.pathname,'/account');assert.equal(target.searchParams.get('next'),'https://engineering.'+root+'/');});
 test('unknown host cannot obtain any application',()=>assert.equal(resolveRoute(new URL('https://example.com/')).status,404));
+test('global public chat resolves only on the global host',()=>{
+ assert.equal(resolveRoute(new URL('https://'+root+'/api/chat')).kind,'public-ai');
+ assert.equal(resolveRoute(new URL('https://adiguncabinlighting.'+root+'/api/chat')).status,404);
+});
+test('global Adigun Bot reaches its public AI handler without a member session',async()=>{
+ let called=false;
+ const worker=platformFactory({memberAuth:{gate:async()=>{throw Error('Public bot must not require a member session');}},publicAIService:{fetch:async request=>{called=true;assert.equal(new URL(request.url).pathname,'/api/chat');return new Response('bot-ready');}}});
+ const response=await worker.fetch(new Request('https://'+root+'/api/chat',{method:'POST'}),{});
+ assert.equal(response.status,200);assert.equal(await response.text(),'bot-ready');assert.equal(called,true);
+});
 test('encoded path traversal is rejected',()=>assert.equal(resolveRoute(new URL('https://cyber.'+root+'/%2e%2e%2fadmin.html')).status,404));
 test('malformed percent escapes are rejected',()=>assert.equal(resolveRoute(new URL('https://cyber.'+root+'/%zz')).status,400));
 test('public static requests do not call private authentication',async()=>{let touched=false;const worker=createPlatform({verifyAdmin:async()=>{touched=true;},legacy:{}});const r=await worker.fetch(new Request('https://cyber.'+root+'/style.css'),{ASSETS:{fetch:async r=>new Response(new URL(r.url).pathname)}});assert.equal(await r.text(),'/_apps/cyber/style.css');assert.equal(touched,false);});
@@ -60,6 +71,7 @@ test('removed engineering surfaces return genuine 404 responses for GET and HEAD
 test('public website and public chat never require a member session',async()=>{
  const worker=platformFactory({
   memberAuth:{gate:async()=>{throw Error('Public website must not call the membership gate');}},
+  publicAIService:{fetch:async()=>new Response('bot-ready')},
   legacy:{fetch:async request=>new Response(new URL(request.url).pathname)},
  });
  for(const [path,method] of [['/','GET'],['/about','GET'],['/api/chat','POST']]){

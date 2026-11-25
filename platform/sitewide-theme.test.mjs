@@ -54,6 +54,15 @@ test('shared brand theme matches the product template and supports both colour m
   assert.match(chrome, /--accent:#2563eb/);
 });
 
+test('public account status distinguishes active, signed-out and unverified states', () => {
+  const preferences = fs.readFileSync(path.join(root, 'apps/public/assets/phase0-preferences.js'), 'utf8');
+  const styles = fs.readFileSync(path.join(root, 'apps/public/assets/phase0-preferences.css'), 'utf8');
+  assert.match(preferences, /link\.dataset\.accountState = !verified \? 'unknown' : authenticated \? 'active' : 'signed-out'/);
+  assert.match(preferences, /'Account status unavailable'/);
+  assert.match(styles, /\.account-indicator\[data-authenticated="true"\] i \{ background: #3ddc97/);
+  assert.match(styles, /\.account-indicator\[data-account-state="unknown"\] i \{ background: #f2b84b/);
+});
+
 test('shared navigation omits the retired engineering workspaces', () => {
   const platform = fs.readFileSync(path.join(root, 'platform/platform.js'), 'utf8');
   assert.ok(platform.includes("link('Cyber Learning','https://cyber.'+domain+'/')"), 'public website must have a learning link');

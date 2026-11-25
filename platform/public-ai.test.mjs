@@ -11,6 +11,12 @@ test('public SI streams through Workers AI with a public-only system prompt',asy
  assert.equal(response.status,200);assert.match(response.headers.get('content-type'),/text\/event-stream/);assert.match(await response.text(),/Antwort/);assert.equal(calls,1);
 });
 
+test('public Adigun Bot respects the global Nigerian Pidgin language code',async()=>{
+ let prompt='';
+ const response=await si.fetch(request({messages:[{role:'user',content:'Explain this page'}],language:'pcm'}),env(async(model,options)=>{prompt=options.messages[0].content;return new ReadableStream({start(c){c.enqueue(new TextEncoder().encode('data: {"response":"E dey work"}\\n\\n'));c.close();}});}));
+ assert.equal(response.status,200);assert.match(prompt,/Adigun Bot/);assert.match(prompt,/Nigerian Pidgin English/);
+});
+
 test('public SI falls back to non-streaming Workers AI when streaming setup fails',async()=>{
  let calls=0;
  const response=await si.fetch(request({messages:[{role:'user',content:'2+2?'}]}),env(async(model,options)=>{calls++;if(options.stream)throw Error('stream unavailable');return {response:'4'};}));

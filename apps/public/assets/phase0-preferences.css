@@ -16,12 +16,30 @@
   cursor: pointer;
 }
 
+.header .account-indicator {
+  position: relative;
+  display: inline-grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid #38536e;
+  border-radius: 6px;
+  color: #eef5fc;
+  background: #10243a;
+}
+.header .account-indicator svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.header .account-indicator i { position: absolute; right: 4px; bottom: 4px; width: 8px; height: 8px; border: 1px solid #0b1220; border-radius: 50%; background: #8290a0; }
+.header .account-indicator[data-authenticated="true"] i { background: #3ddc97; box-shadow: 0 0 8px #3ddc97aa; }
+.header .account-indicator[data-account-state="unknown"] i { background: #f2b84b; box-shadow: 0 0 8px #f2b84b88; }
+.header .account-indicator:focus-visible { outline: 2px solid #22d3ee; outline-offset: 2px; }
+
 .header .site-language { padding: 0 6px; }
 .header .site-theme { min-width: 38px; font-size: 18px; }
 .header .site-language:focus-visible,
 .header .site-theme:focus-visible { outline: 2px solid #22d3ee; outline-offset: 2px; }
 .mobile-panel .site-preferences { display: flex; gap: 7px; padding: 4px 10px; }
 .mobile-panel .site-language { flex: 1; }
+.mobile-panel .account-indicator { width: 38px; margin: 4px 10px; }
 
 @media (min-width: 1201px) {
   .header .header-main {

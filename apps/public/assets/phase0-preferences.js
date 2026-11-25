@@ -1,6 +1,9 @@
 (() => {
   const languages = ['en', 'de', 'yo', 'pcm'];
   const translations = {
+    'Open your account': ['Ihr Konto öffnen', 'Ṣí àkáǹtì rẹ', 'Open your account'],
+    'Sign in or create an account': ['Anmelden oder Konto erstellen', 'Wọlé tàbí dá àkáǹtì sílẹ̀', 'Sign in or make account'],
+    'Account status unavailable': ['Kontostatus nicht verfügbar', 'A kò rí ipò àkáǹtì', 'Account status no dey available'],
     'Overview': ['Übersicht', 'Àkótán', 'Overview'],
     'Brands': ['Marken', 'Àwọn àmì ọjà', 'Brands'],
     'Logs': ['Protokolle', 'Àkọsílẹ̀ ìṣẹ̀lẹ̀', 'Logs'],
@@ -179,6 +182,37 @@
     rememberPreference('hb-colour-theme', theme);
     applyTheme();
   });
+
+  const accountIndicators = document.querySelectorAll('[data-account-indicator]');
+  let accountCheck = null;
+  let accountCheckedAt = 0;
+  const syncAccountIndicators = async () => {
+    if (accountCheck) return accountCheck;
+    if (Date.now() - accountCheckedAt < 15000) return;
+    accountCheck = (async () => {
+    let authenticated = false;
+    let verified = false;
+    try {
+      const response = await fetch('/api/member/session', { credentials: 'same-origin', cache: 'no-store', signal: AbortSignal.timeout(8000) });
+      if (response.ok) {
+        authenticated = Boolean((await response.json()).authenticated);
+        verified = true;
+      }
+    } catch {}
+    for (const link of accountIndicators) {
+      link.dataset.authenticated = String(authenticated && verified);
+      link.dataset.accountState = !verified ? 'unknown' : authenticated ? 'active' : 'signed-out';
+      const label = translate(verified ? authenticated ? 'Open your account' : 'Sign in or create an account' : 'Account status unavailable');
+      link.setAttribute('aria-label', label);
+      link.title = label;
+    }
+    accountCheckedAt = Date.now();
+    })();
+    try { await accountCheck; } finally { accountCheck = null; }
+  };
+  if (accountIndicators.length) syncAccountIndicators();
+  window.addEventListener('focus', syncAccountIndicators);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) syncAccountIndicators(); });
   applyLanguage();
   new MutationObserver(records => {
     if (language === 'en') return;
