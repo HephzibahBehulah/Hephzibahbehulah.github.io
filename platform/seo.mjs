@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const MAIN='https://hephzibahbehulah.com';
+const DOMAIN='hephzibahbehulah.com';
 const APP_HOSTS={cyber:'https://cyber.hephzibahbehulah.com'};
 const escape=value=>String(value).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const text=value=>String(value).replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&(?:nbsp|amp|quot|#39|lt|gt);/g,' ').replace(/\s+/g,' ').trim();
@@ -54,11 +55,12 @@ export function generateSeo(destination){
  }}
  walk(destination);
  const unique=[...new Set(urls)].sort();
+ const productUrls=readProductUrls(destination);
  const writeSitemap=(dir,origin,items)=>{
   fs.writeFileSync(path.join(dir,'robots.txt'),`User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /account\nDisallow: /member\nDisallow: /api/\nDisallow: /_hb/\nSitemap: ${origin}/sitemap.xml\n`);
   fs.writeFileSync(path.join(dir,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${items.map(url=>`<url><loc>${escape(url)}</loc></url>`).join('')}</urlset>\n`);
  };
- writeSitemap(destination,MAIN,unique.filter(url=>url.startsWith(MAIN+'/')));
+ writeSitemap(destination,MAIN,[...new Set([...unique.filter(url=>url.startsWith(MAIN+'/')),...productUrls])].sort());
  for(const [app,origin]of Object.entries(APP_HOSTS)){
   const dir=path.join(destination,'_apps',app);
   if(fs.existsSync(dir))writeSitemap(dir,origin,unique.filter(url=>url.startsWith(origin+'/')));
@@ -66,4 +68,36 @@ export function generateSeo(destination){
  return unique;
 }
 
+function readProductUrls(destination){
+ const urls=[];
+ const catalog=path.join(destination,'assets/phase0-public-catalog.js');
+ if(fs.existsSync(catalog)){
+  const source=fs.readFileSync(catalog,'utf8');
+  const match=source.match(/(?:window\.)?HB_PHASE0_CATALOG\s*=\s*([\s\S]*?)\s*;?\s*$/);
+  if(match){
+   try{
+    const document=JSON.parse(match[1].replace(/;\s*$/,''));
+    for(const product of Array.isArray(document.products)?document.products:[])if(product?.teaser!==true)urls.push(product?.url);
+   }catch(error){throw new Error('Could not parse the public product catalog for sitemap generation: '+error.message);}
+  }else throw new Error('The public product catalog has an unrecognized format.');
+ }
+ const approvals=path.join(destination,'assets/approved-products.json');
+ if(fs.existsSync(approvals)){
+  try{const document=JSON.parse(fs.readFileSync(approvals,'utf8'));for(const product of Array.isArray(document.products)?document.products:[])urls.push(product?.url);}
+  catch(error){throw new Error('Could not parse the approved product catalog for sitemap generation: '+error.message);}
+ }
+ const excluded=new Set(['admin','admin-preview','engineering']);
+ return [...new Set(urls.flatMap(value=>{
+  if(typeof value!=='string'||!value.trim())return [];
+  try{
+   const url=new URL(value);
+   const host=url.hostname.toLowerCase();
+   if(url.protocol!=='https:'||!host.endsWith('.'+DOMAIN)||excluded.has(host.slice(0,-1-DOMAIN.length)))return [];
+   url.hash='';url.search='';
+   return [url.toString()];
+  }catch{return [];}
+ }))].sort();
+}
+
 export {publicUrl};
+
