@@ -1,6 +1,7 @@
 import {publicAuth} from './public-auth.mjs';
 import {publicServiceWorker} from './public-sw.mjs';
 import {assetCacheHeaders} from './cache-policy.mjs';
+import publicAI from './public-ai.mjs';
 const ROOT='hephzibahbehulah.com';
 const PUBLIC=new Map([['engineering.'+ROOT,'engineering'],['cyber.'+ROOT,'cyber']]);
 const WORKERS_DEV='hephzibahbehulah-github-io.hephzibah-behulah.workers.dev';
@@ -18,6 +19,7 @@ export function resolveRoute(url,previewHost){
   if((decoded==='/_hb/admin-cinema'||decoded.startsWith('/_hb/admin-cinema/')))return {kind:'reject',status:404};
   if((decoded.startsWith('/api/admin/')||['/admin','/admin/','/admin.html','/admin-tools.html','/api/automation/demo'].includes(decoded)))return {kind:'reject',status:404};
   if(path.startsWith('/api/member/'))return {kind:'member',privateHost:false};
+  if(path==='/api/chat'&&mainHost)return {kind:'public-ai',privateHost:false};
   if(['/account','/account/','/account.html'].includes(path))return {kind:'account',privateHost:false};
   if(['/_hb/admin-accounts-ui.js','/_hb/admin-security-ui.js','/_hb/adigunsps-admin-ui.js','/_hb/adigunsps-admin-client.mjs'].includes(decoded))return {kind:'reject',status:404};
   if(path.startsWith('/_hb/')&&path!=='/_hb/release.json')return {kind:'shared',privateHost:false,path};
@@ -33,7 +35,7 @@ export function resolveRoute(url,previewHost){
   return {kind:'app',privateHost:false,app,prefix:'',base:asset.slice(0,asset.lastIndexOf('/')+1),path:'/_apps/'+app+asset};
 }
 
-export function createPlatform({legacy,cyberAI,memberAuth=publicAuth}){
+export function createPlatform({legacy,cyberAI,publicAIService=publicAI,memberAuth=publicAuth}){
   const handler={async fetch(request,env,ctx){
     const url=new URL(request.url),route=resolveRoute(url,env?.HB_PUBLIC_PREVIEW_HOST);
     const preview=url.hostname===env?.HB_PUBLIC_PREVIEW_HOST;
@@ -49,6 +51,7 @@ export function createPlatform({legacy,cyberAI,memberAuth=publicAuth}){
     }
     if(['GET','HEAD'].includes(request.method)&&/\/(?:sw|service-worker|serviceworker)\.js$/.test(url.pathname))return new Response(request.method==='HEAD'?null:publicServiceWorker,{headers:{'content-type':'text/javascript; charset=utf-8','cache-control':'no-store'}});
     if(route.kind==='member')return memberAuth.endpoint(request,env);
+    if(route.kind==='public-ai')return publicAIService.fetch(request,env,ctx);
     if(route.kind==='account'){
       if(url.hostname!==ROOT){const target=new URL('https://'+ROOT+'/account');let destination=new URL(url.searchParams.get('next')||'/',url.origin);if(destination.origin!==url.origin)destination=new URL(url.origin+'/');target.searchParams.set('next',destination.href);return Response.redirect(target,302);}
       const asset=new URL(request.url);asset.pathname='/_hb/account.html';return env.ASSETS.fetch(new Request(asset,{method:request.method,headers:request.headers})).then(response=>new Response(response.body,{status:response.status,headers:assetCacheHeaders(response)}));
