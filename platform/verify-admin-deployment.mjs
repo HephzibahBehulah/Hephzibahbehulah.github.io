@@ -27,5 +27,5 @@ export async function verifyAdminDeployment({commit=process.env.GITHUB_SHA,fetch
  report.result=report.checks.every(c=>c.result==='passed')?'passed':'failed';return report;
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
- const report=await verifyAdminDeployment();fs.mkdirSync('work',{recursive:true});fs.writeFileSync('work/production-security-report.json',JSON.stringify(report,null,2));console.log('Production security report: '+report.result+' ('+report.checks.length+' checks)');if(report.result!=='passed')process.exitCode=1;
+ const report=await verifyAdminDeployment();fs.mkdirSync('work',{recursive:true});fs.writeFileSync('work/production-security-report.json',JSON.stringify(report,null,2));console.log('Production security report: '+report.result+' ('+report.checks.length+' checks)');if(report.result!=='passed'){const failures=report.checks.filter(item=>item.result==='failed');console.error('Failed production checks:');console.error(JSON.stringify(failures,null,2));process.exitCode=1;}
 }
