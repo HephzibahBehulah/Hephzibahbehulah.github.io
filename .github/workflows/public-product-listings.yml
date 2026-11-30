@@ -1,0 +1,66 @@
+name: Reconcile public product listings
+on:
+  repository_dispatch:
+    types: [public-product-deployed]
+  workflow_dispatch:
+    inputs:
+      repository:
+        description: Product repository to check, or leave blank to discover products
+        type: string
+  schedule:
+    - cron: '23 */6 * * *'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: public-product-listings
+  cancel-in-progress: false
+
+jobs:
+  reconcile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Discover live public listings
+        env:
+          PRODUCT_DISCOVERY_TOKEN: ${{ secrets.PRODUCT_DISCOVERY_TOKEN }}
+          PRODUCT_REPOSITORY: ${{ github.event.client_payload.repository || inputs.repository }}
+        run: node platform/reconcile-product-listings.mjs "$PRODUCT_REPOSITORY"
+      - name: Save and deploy the catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! git diff --quiet -- platform/approved-products.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- platform/approved-products.json
+            git commit -m 'Update published product catalog'
+            git push origin HEAD:main
+          fi
+          verify_catalog() {
+            node --input-type=module -e '
+            import fs from "node:fs";
+            import {approvedProducts} from "./platform/approved-products.mjs";
+            const expected = approvedProducts(JSON.parse(fs.readFileSync("platform/approved-products.json", "utf8")));
+            const response = await fetch("https://hephzibahbehulah.com/assets/approved-products.json", {cache: "no-store", signal: AbortSignal.timeout(12000)});
+            const live = response.ok ? await response.json() : {};
+            if (JSON.stringify(expected) !== JSON.stringify(live.products)) process.exitCode = 3;
+            '
+          }
+          if verify_catalog; then exit 0; fi
+          gh workflow run platform-validation.yml --ref main
+          for attempt in {1..30}; do
+            sleep 20
+            if verify_catalog; then exit 0; fi
+          done
+          echo 'The live catalog did not converge after the release was requested.' >&2
+          exit 1
