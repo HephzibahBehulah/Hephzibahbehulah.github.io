@@ -25,6 +25,11 @@ matching page title is discovered automatically. The listing uses the page
 title, meta description when present, and the brand inferred from the product
 name. Private, preview, and staging domains are excluded.
 
+For separate discovery access, set the GitHub Actions secret
+`CLOUDFLARE_PRODUCT_DISCOVERY_TOKEN` once. Scope it to the Cloudflare account's
+Workers metadata and Pages read permissions and the company zone's Zone and
+DNS read permissions. The deployment workflow keeps using its existing token.
+
 Products can optionally serve `/.well-known/hb-product.json` with `status`,
 `name`, `description`, and `division` to supply an explicit listing or mark a
 product as a draft. The `public-product-deployed` repository dispatch remains
