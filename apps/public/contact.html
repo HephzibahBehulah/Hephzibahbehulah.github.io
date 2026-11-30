@@ -10,8 +10,34 @@
 <style>
 .page-copy{max-width:1080px;margin:0 auto}.page-copy h1{font-size:clamp(2rem,5vw,3.5rem);margin:.35em 0}.page-copy h2{margin-top:0}.page-lead{font-size:1.15rem;line-height:1.7;color:#cbd5e1;max-width:760px}.page-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:24px 0}.page-card{border:1px solid #22d3ee44;border-radius:14px;padding:20px;background:linear-gradient(145deg,#0b1220,#10182a);color:#e2e8f0}.page-card a,.page-copy a{color:#67e8f9}.page-card p{line-height:1.6;color:#bac8d8}.page-form{display:grid;gap:14px;max-width:680px}.page-form label{display:grid;gap:6px;font-weight:600}.page-form input,.page-form textarea{font:inherit;color:#f8fafc;background:#080e19;border:1px solid #475569;border-radius:8px;padding:12px}.page-form button{justify-self:start;border:1px solid #22d3ee;background:#0e7490;color:white;border-radius:8px;padding:11px 18px;font:inherit;font-weight:700;cursor:pointer}.page-note{padding:14px;border-left:3px solid #22d3ee;background:#0b1220;color:#cbd5e1}.page-nav{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}.page-nav a{color:#a5f3fc;text-decoration:none}.page-copy footer{margin-top:48px}
 </style>
-</head>
+<link rel="stylesheet" href="/assets/cinematic-public.css"><script src="/assets/cinematic-public.js" defer></script></head>
 <body class="osint-redesign">
+<header class="cinema-header">
+  <div class="cinema-header-inner">
+    <div class="brand"><a class="brand-home" href="/" aria-label="Hephzibah Behulah home"><img class="identity-mark" src="assets/corporate/hephzibah-behulah-mark.png" width="250" height="162" alt=""><span class="identity-wordmark">Hephzibah<span>Behulah</span></span></a></div>
+    <button class="cinema-menu-toggle" type="button" aria-expanded="false" aria-controls="public-menu" hidden>Menu</button>
+    <div id="public-menu" class="cinema-menu">
+      <nav aria-label="Main navigation">
+        <details class="cinema-brands">
+          <summary>Brands</summary>
+          <div class="cinema-brand-links">
+            <a href="/brands.html">All five brands</a>
+            <a href="/brand-elektroniker.html">Elektroniker</a>
+            <a href="/brand-trading.html">Trading</a>
+            <a href="/brand-ai.html">AI</a>
+            <a href="/brand-evangelist.html">Evangelist</a>
+            <a href="/brand-politics.html">Politics</a>
+          </div>
+        </details>
+        <a href="/products.html">Products</a>
+        <a href="/films.html">Films &amp; Stories</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html" aria-current="page">Contact</a>
+      </nav>
+      <div class="cinema-utilities"><select class="site-language" data-site-language aria-label="Language"><option value="en" lang="en">English</option><option value="de" lang="de">Deutsch</option><option value="yo" lang="yo">Yorùbá</option><option value="pcm" lang="pcm">Nigerian Pidgin</option></select><a class="account-indicator" data-account-indicator href="/account" aria-label="Open account" title="Open account"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0M12 13a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/></svg><i data-account-dot aria-hidden="true"></i></a><button class="site-theme" data-site-theme type="button" aria-label="Switch to light theme">☀</button></div>
+    </div>
+  </div>
+</header>
 <div class="os-shell">
 <aside class="os-sidebar"><div class="os-brand">HB <span>/ intelligence portfolio</span></div>
 <div class="os-side-label">Explore</div><nav class="os-nav" aria-label="Main navigation">

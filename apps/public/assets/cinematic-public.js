@@ -1,0 +1,54 @@
+(() => {
+  const films = [...document.querySelectorAll('.cinema-feature video')];
+  for (const film of films) {
+    film.addEventListener('play', () => {
+      for (const other of films) if (other !== film) other.pause();
+    });
+  }
+  if (films.length) {
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) for (const film of films) film.pause();
+    });
+  }
+
+  const menu = document.getElementById('public-menu');
+  const menuToggle = document.querySelector('.cinema-menu-toggle');
+  if (!menu || !menuToggle) return;
+
+  const mobile = matchMedia('(max-width: 970px)');
+  const brands = menu.querySelector('.cinema-brands');
+
+  function setMenu(open) {
+    menuToggle.setAttribute('aria-expanded', String(open));
+    menu.toggleAttribute('data-collapsed', mobile.matches && !open);
+    if (!open) brands.open = false;
+  }
+
+  function setLayout() {
+    menuToggle.hidden = !mobile.matches;
+    setMenu(false);
+  }
+
+  menuToggle.addEventListener('click', () => {
+    setMenu(menuToggle.getAttribute('aria-expanded') !== 'true');
+  });
+
+  menu.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    if (brands.open) {
+      brands.open = false;
+      brands.querySelector('summary').focus();
+    } else if (mobile.matches) {
+      setMenu(false);
+      menuToggle.focus();
+    }
+  });
+
+  menu.addEventListener('click', event => {
+    if (!event.target.closest('a')) return;
+    setMenu(false);
+  });
+
+  mobile.addEventListener('change', setLayout);
+  setLayout();
+})();
