@@ -1,4 +1,37 @@
 {
   "version": 1,
-  "products": []
+  "products": [
+    {
+      "repository": "HephzibahBehulahHQ/AdigunDrawSheet",
+      "name": "AdigunDrawSheet",
+      "description": "Map systems, workflows, and decisions in Diagram Studio.",
+      "division": "Elektroniker",
+      "status": "published",
+      "url": "https://adigundrawsheet.hephzibahbehulah.com/"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/AdigunIoT",
+      "name": "AdigunIoT",
+      "description": "Explore the AdigunIoT workspace for connected devices and Internet of Things projects.",
+      "division": "Elektroniker",
+      "status": "published",
+      "url": "https://adiguniot.hephzibahbehulah.com/"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/AdigunMultiEditor",
+      "name": "AdigunMultiEditor",
+      "description": "Open the AdigunMultiEditor editing workspace.",
+      "division": "AI",
+      "status": "published",
+      "url": "https://adigunmultieditor.hephzibahbehulah.com/"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/AdigunOscilloscope",
+      "name": "AdigunOscilloscope",
+      "description": "Explore signals and waveforms in the browser-based oscilloscope workspace.",
+      "division": "Elektroniker",
+      "status": "published",
+      "url": "https://adigunoscilloscope.hephzibahbehulah.com/"
+    }
+  ]
 }

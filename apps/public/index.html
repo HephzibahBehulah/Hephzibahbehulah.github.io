@@ -657,10 +657,13 @@ if(typeof render==='function'){
  render();
  fetch('/assets/approved-products.json').then(response=>response.ok?response.json():null).then(data=>{
   if(!Array.isArray(data?.products))return;
-  const existing=new Set(products.map(product=>product.name.toLowerCase().replace(/[^a-z0-9]/g,'')));
-  const additions=data.products.filter(product=>!existing.has(product.name.toLowerCase().replace(/[^a-z0-9]/g,'')));
-  if(!additions.length)return;
-  products.push(...additions);
+  const key=name=>name.toLowerCase().replace(/[^a-z0-9]/g,'');
+  for(const product of data.products){
+   if(!product?.approvedListing||typeof product.name!=='string')continue;
+   const index=products.findIndex(existing=>key(existing.name)===key(product.name));
+   if(index<0)products.push(product);
+   else if(products[index].teaser)products[index]=product;
+  }
   renderEcosystemTree();
   render();
  }).catch(()=>{});

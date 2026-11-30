@@ -7,6 +7,7 @@
   const status = document.querySelector('#catalog-results');
   const filter = form?.elements.brand;
   const search = form?.elements.q;
+  let products = catalog.products;
 
   if (filter) {
     for (const division of catalog.divisions) filter.add(new Option(division.name, division.id));
@@ -53,7 +54,7 @@
   function render() {
     const brand = grid.dataset.cinematicCatalog || filter?.value;
     const terms = search?.value.trim().toLowerCase().split(/\s+/).filter(Boolean) || [];
-    const matches = catalog.products.filter(product => {
+    const matches = products.filter(product => {
       const brands = [product.division, ...(product.relatedDivisions || [])];
       if (brand && !brands.includes(brand)) return false;
       const text = [product.name, product.desc, product.story, ...brands].join(' ').toLowerCase();
@@ -82,4 +83,20 @@
     });
   }
   render();
+
+  fetch('/assets/approved-products.json')
+    .then(response => response.ok ? response.json() : null)
+    .then(data => {
+      if (!Array.isArray(data?.products)) return;
+      const listingKey = name => name.toLowerCase().replace(/[^a-z0-9]/g, '');
+      const listings = new Map(products.map(product => [listingKey(product.name), product]));
+      for (const product of data.products) {
+        if (!product?.approvedListing || typeof product.name !== 'string') continue;
+        const key = listingKey(product.name);
+        if (!listings.has(key) || listings.get(key).teaser) listings.set(key, product);
+      }
+      products = [...listings.values()];
+      render();
+    })
+    .catch(() => { /* The bundled catalog remains available offline. */ });
 })();
