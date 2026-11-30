@@ -8,7 +8,7 @@ on:
         description: Product repository to check, or leave blank to discover products
         type: string
   schedule:
-    - cron: '23 */6 * * *'
+    - cron: '7,22,37,52 * * * *'
 
 permissions:
   contents: write
@@ -31,7 +31,8 @@ jobs:
           node-version: 22
       - name: Discover live public listings
         env:
-          PRODUCT_DISCOVERY_TOKEN: ${{ secrets.PRODUCT_DISCOVERY_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           PRODUCT_REPOSITORY: ${{ github.event.client_payload.repository || inputs.repository }}
         run: node platform/reconcile-product-listings.mjs "$PRODUCT_REPOSITORY"
       - name: Save and deploy the catalog

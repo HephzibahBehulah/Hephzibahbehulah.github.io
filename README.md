@@ -18,20 +18,17 @@ GitHub Actions validates the release and deploys the Cloudflare Worker from `mai
 
 ### Publishing a public product listing
 
-Deploy `/.well-known/hb-product.json` alongside the product on
-`https://<lowercase-repository-name>.hephzibahbehulah.com/`. Serve it as JSON
-with `status: "published"`, `name`, `description`, and `division`
-(`Elektroniker`, `Trading`, `AI`, `Evangelist`, or `Politics`). The site uses
-this file and a successful public homepage response to validate the listing.
+The central workflow checks Cloudflare's enabled Worker custom domains every
+15 minutes using the existing deployment credentials. A new public
+`adigun*.hephzibahbehulah.com` product with a successful HTML homepage and a
+matching page title is discovered automatically. The listing uses the page
+title, meta description when present, and the brand inferred from the product
+name. Private, preview, and staging domains are excluded.
 
-For immediate publication, the product's successful deployment job sends the
-website repository a `repository_dispatch` event of type `public-product-deployed`
-with `client_payload.repository` set to `HephzibahBehulahHQ/RepositoryName`.
-Authenticate the dispatch with an installation token authorized for the website
-repository. The workflow also runs every six hours and can be run manually for
-one repository or for all candidates. Configure `PRODUCT_DISCOVERY_TOKEN` with
-read access to the organization's private repository metadata if these projects
-are private. Their deployed listing files are read anonymously.
+Products can optionally serve `/.well-known/hb-product.json` with `status`,
+`name`, `description`, and `division` to supply an explicit listing or mark a
+product as a draft. The `public-product-deployed` repository dispatch remains
+available for deployments that want to request an immediate check.
 
 The workflow updates `platform/approved-products.json` and dispatches the
 existing production release when the live catalog differs. The homepage, brand
