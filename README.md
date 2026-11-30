@@ -18,7 +18,7 @@ GitHub Actions validates the release and deploys the Cloudflare Worker from `mai
 
 ### Publishing a public product listing
 
-The central workflow checks Cloudflare's enabled Worker custom domains every
+The central workflow checks Cloudflare Worker, Pages, and DNS domains every
 15 minutes using the existing deployment credentials. A new public
 `adigun*.hephzibahbehulah.com` product with a successful HTML homepage and a
 matching page title is discovered automatically. The listing uses the page

@@ -16,16 +16,53 @@ async function request(url, options = {}) {
   return fetch(url, { ...options, redirect: 'error', signal: AbortSignal.timeout(8000) });
 }
 
-async function repositories() {
-  if (!/^[a-f0-9]{32}$/i.test(account ?? '') || !token) throw Error('The existing Cloudflare deployment credentials are required.');
-  const response = await request(`https://api.cloudflare.com/client/v4/accounts/${account}/workers/domains?enabled=true`, {
+async function cloudflare(path, label) {
+  const response = await request(`https://api.cloudflare.com/client/v4${path}`, {
     headers: { authorization: `Bearer ${token}`, accept: 'application/json' }
   });
-  if (!response.ok) throw Error(`Cloudflare product domain discovery returned ${response.status}`);
+  if (!response.ok) throw Error(`${label} returned HTTP ${response.status}`);
   const body = await response.json();
-  if (!body.success || !Array.isArray(body.result)) throw Error('Cloudflare returned an invalid Worker domain list.');
+  if (!body.success || !Array.isArray(body.result)) throw Error(`${label} returned an invalid domain list`);
+  return body;
+}
+
+async function listPages() {
+  const hosts = [];
+  for (let page = 1; ; page++) {
+    const response = await cloudflare(`/accounts/${account}/pages/projects?per_page=50&page=${page}`, 'Cloudflare Pages discovery');
+    hosts.push(...response.result.flatMap(project => Array.isArray(project.domains) ? project.domains : []));
+    if (page >= (response.result_info?.total_pages ?? 1)) return hosts;
+  }
+}
+
+async function listDns() {
+  const zones = await cloudflare(`/zones?name=${domain}&account.id=${account}&status=active`, 'Cloudflare zone discovery');
+  const zone = zones.result.find(item => item.name === domain)?.id;
+  if (!/^[a-f0-9]{32}$/i.test(zone ?? '')) throw Error('Cloudflare did not return the active company zone');
+  const hosts = [];
+  for (let page = 1; ; page++) {
+    const response = await cloudflare(`/zones/${zone}/dns_records?per_page=100&page=${page}&name.endswith=.${domain}`, 'Cloudflare DNS discovery');
+    hosts.push(...response.result.filter(record => ['A', 'AAAA', 'CNAME'].includes(record.type)).map(record => record.name));
+    if (page >= (response.result_info?.total_pages ?? 1)) return hosts;
+  }
+}
+
+async function repositories() {
+  if (!/^[a-f0-9]{32}$/i.test(account ?? '') || !token) throw Error('The existing Cloudflare deployment credentials are required.');
+  const sources = await Promise.allSettled([
+    cloudflare(`/accounts/${account}/workers/domains?enabled=true`, 'Cloudflare Worker discovery').then(body => body.result.map(route => route.hostname)),
+    listPages(),
+    listDns(),
+  ]);
+  const labels = ['Workers', 'Pages', 'DNS'];
+  sources.forEach((source, index) => {
+    if (source.status === 'rejected') console.warn(`${labels[index]} discovery unavailable: ${source.reason.message}`);
+    else console.log(`${labels[index]}: checked ${source.value.length} domain records.`);
+  });
+  if (sources.every(source => source.status === 'rejected')) throw Error('All Cloudflare product discovery sources failed.');
   const suffix = `.${domain}`;
-  const slugs = body.result.map(route => String(route.hostname ?? '').toLowerCase())
+  const slugs = sources.flatMap(source => source.status === 'fulfilled' ? source.value : [])
+    .map(host => String(host ?? '').toLowerCase())
     .filter(host => host.endsWith(suffix)).map(host => host.slice(0, -suffix.length))
     .filter(slug => /^adigun[a-z0-9-]*$/.test(slug) && !/(?:admin|internal|preview|staging|sandbox|private|test)(?:-|$)/.test(slug));
   const candidates = [...new Set(slugs)].map(slug => `${owner}/${slug}`);
@@ -87,4 +124,6 @@ const products = [...listings.values()].sort((a, b) => a.repository.localeCompar
 const next = { version: 1, products };
 if (approvedProducts(next).length !== products.length) throw Error('The reconciled catalog contains invalid or duplicate listings.');
 await fs.writeFile(manifestPath, JSON.stringify(next, null, 2) + '\n');
-console.log(`Checked ${candidates.length} eligible Worker domains; ${products.length} products in the public catalog.`);
+const discovered = new Set(candidates.map(candidate => candidate.toLowerCase()));
+const coverage = manifest.products.filter(product => discovered.has(product.repository.toLowerCase())).length;
+console.log(`Checked ${candidates.length} eligible product domains, including ${coverage} of ${manifest.products.length} existing managed listings; ${products.length} products in the public catalog.`);
