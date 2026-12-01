@@ -1,4 +1,25 @@
 (() => {
+  const brandGrid = document.getElementById('divisionGrid');
+  if (brandGrid) {
+    const pauseBrandPreviews = playing => {
+      for (const preview of brandGrid.querySelectorAll('video')) {
+        if (preview !== playing) preview.pause();
+      }
+    };
+    document.addEventListener('play', event => {
+      if (!(event.target instanceof HTMLVideoElement)) return;
+      pauseBrandPreviews(event.target);
+      if (brandGrid.contains(event.target)) {
+        for (const video of document.querySelectorAll('video')) {
+          if (video !== event.target) video.pause();
+        }
+      }
+    }, true);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) pauseBrandPreviews();
+    });
+  }
+
   const films = [...document.querySelectorAll('.cinema-feature video')];
   for (const film of films) {
     film.addEventListener('play', () => {
