@@ -29,7 +29,7 @@ async function cloudflare(path, label) {
 async function listPages() {
   const hosts = [];
   for (let page = 1; ; page++) {
-    const response = await cloudflare(`/accounts/${account}/pages/projects?per_page=50&page=${page}`, 'Cloudflare Pages discovery');
+    const response = await cloudflare(`/accounts/${account}/pages/projects?per_page=10&page=${page}`, 'Cloudflare Pages discovery');
     hosts.push(...response.result.flatMap(project => Array.isArray(project.domains) ? project.domains : []));
     if (page >= (response.result_info?.total_pages ?? 1)) return hosts;
   }
