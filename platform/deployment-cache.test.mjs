@@ -5,6 +5,20 @@ import {createPlatform} from './router.mjs';
 import {publicServiceWorker} from './public-sw.mjs';
 const origin='https://cyber.hephzibahbehulah.com';
 const worker=createPlatform({memberAuth:{gate:async()=>({allowed:true})}});
+test('public landing pages ignore validators from an older browser release',async()=>{
+ const publicWorker=createPlatform({legacy:{fetch:async request=>{
+  assert.equal(request.headers.get('if-none-match'),null);
+  assert.equal(request.headers.get('if-modified-since'),null);
+  return new Response('fresh page',{headers:{'content-type':'text/html',etag:'fresh'}});
+ }}});
+ for(const path of ['/','/films.html']){
+  const response=await publicWorker.fetch(new Request('https://hephzibahbehulah.com'+path,{headers:{'if-none-match':'old','if-modified-since':'Mon, 30 Nov 2026 00:00:00 GMT'}}),{});
+  assert.equal(response.status,200);
+  assert.equal(response.headers.get('cache-control'),'private, no-store');
+  assert.equal(response.headers.get('etag'),null);
+  assert.equal(await response.text(),'fresh page');
+ }
+});
 test('all seven tool routes return uncached HTML and discard stale HTML validators',async()=>{
  for(const path of ['/plc','/electcad','/tools','/breadboard','/electrical','/oscilloscope','/simulator']){
   const r=await worker.fetch(new Request(origin+path,{headers:{'if-none-match':'old'}}),{ASSETS:{fetch:async req=>{assert.equal(req.headers.has('if-none-match'),false);return new Response('new HTML',{headers:{'content-type':'text/html',etag:'old','cache-control':'public,max-age=99999'}});}}});

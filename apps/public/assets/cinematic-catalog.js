@@ -7,7 +7,7 @@
   const status = document.querySelector('#catalog-results');
   const filter = form?.elements.brand;
   const search = form?.elements.q;
-  let products = catalog.products;
+  let products = catalog.products.filter(product => !product.teaser);
 
   if (filter) {
     for (const division of catalog.divisions) filter.add(new Option(division.name, division.id));
@@ -84,7 +84,7 @@
   }
   render();
 
-  fetch('/assets/approved-products.json')
+  fetch('/assets/approved-products.json', { cache: 'no-store' })
     .then(response => response.ok ? response.json() : null)
     .then(data => {
       if (!Array.isArray(data?.products)) return;
