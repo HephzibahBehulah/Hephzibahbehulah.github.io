@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:06.000 --> 00:00:06.550
+[Soft electronic music]
+
+00:00:06.550 --> 00:00:09.600
+Why does the grid step up voltage?
+
+00:00:09.600 --> 00:00:13.194
+Send 5 MW through a three-phase line.
+
+00:00:14.300 --> 00:00:19.050
+At 33 kV, the line carries about 92 amps.
+
+00:00:19.050 --> 00:00:23.973
+It loses about 127 kW as heat.
+
+00:00:24.300 --> 00:00:28.350
+Raise the voltage to 132 kV.
+
+00:00:28.350 --> 00:00:34.218
+Current falls to 23 amps,
+and loss drops to about 8 kW.
+
+00:00:34.300 --> 00:00:38.200
+At 330 kV, current is about 9 amps,
+
+00:00:38.200 --> 00:00:42.128
+and the line loses just over 1 kW.
+
+00:00:44.300 --> 00:00:48.800
+In this model, ten times the voltage
+gives one tenth the current
+
+00:00:48.800 --> 00:00:53.503
+and one hundredth the resistive loss.
+Try it in POWERGRID.
