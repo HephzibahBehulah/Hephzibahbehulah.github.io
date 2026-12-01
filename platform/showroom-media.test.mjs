@@ -14,7 +14,7 @@ test('Cabin Lighting campaign uses the current product recording first', () => {
 
 test('Cabin Lighting recording fallback and extended quality choices remain available', () => {
   assert.ok(showroom.includes("currentSource.endsWith('.webm') ? '-film.mp4' : '.webm'"));
-  assert.ok(showroom.includes('if (currentSource !== fallback)'));
+  assert.ok(showroom.includes('if (!fallbackTried && currentSource && currentSource !== fallback)'));
   assert.ok(showroom.includes("highResolution ? '-4k.mp4' : '-demo.mp4'"));
   assert.match(showroom, /webmFirst\.has\(title\) \? '\.webm' : '-film\.mp4'/);
   assert.ok(fs.existsSync(new URL('apps/public/assets/showroom/adiguncabinlighting-film.mp4', root)));

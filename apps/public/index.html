@@ -304,7 +304,7 @@ html[data-hb-theme="light"] .grid-estimates dd { color:#125d71; }
     </div>
   </article>
 </div></section>
-<section class="section" id="products" tabindex="-1"><div class="section-head"><div><h2>Find the right place to begin.</h2><p><a href="/products.html">View all products</a></p></div><p>Search by product, subject or task to find the experience that fits what you want to do.</p></div><div class="toolbar"><label class="search"><input id="search" type="search" placeholder="Search products, topics, or workflows…" aria-label="Search products"></label><div class="chips" id="filters"></div></div><div class="division-video-controls"><button type="button" class="button" id="productPlayback">Pause product previews</button></div><div class="product-grid" id="productGrid"></div><div id="empty" class="empty">No products match this search. Try another word or division.</div></section>
+<section class="section" id="products" tabindex="-1"><div class="section-head"><div><h2>Find the right place to begin.</h2><p><a href="/products.html">View all products</a></p></div><p>Search by product, subject or task to find the experience that fits what you want to do.</p></div><div class="toolbar"><label class="search">Search products<input id="search" type="search"></label><div class="chips" id="filters"></div></div><div class="product-grid" id="productGrid"></div><div id="empty" class="empty">No products match this search. Try another word or division.</div></section>
 
 <section class="section profile-map-section" id="experiences">
 <div class="section-head"><div><h2>People, ideas and learning tools.</h2></div><p>Meet the engineering journey behind the company and explore the connected fields it grows through.</p></div>
@@ -358,7 +358,8 @@ html[data-hb-theme="light"] .grid-estimates dd { color:#125d71; }
 <script src="assets/phase0-showroom.js"></script>
 <script src="assets/product-lessons.js"></script>
 <script>
-const {divisions,products}=window.HB_PHASE0_CATALOG;
+const {divisions}=window.HB_PHASE0_CATALOG;
+const products=window.HB_PHASE0_CATALOG.products.filter(product=>!product.teaser);
 const {mount:mountShowroom,pathFor,describe}=window.HBShowroom;
 let landingShowroom;
 const ecosystemStage=document.getElementById('ecosystemShowroom');
@@ -443,34 +444,6 @@ const portfolioPlayers=new Map([
 }));
 const intelPlayer=portfolioPlayers.get(document.getElementById('intelShowroom'));
 const visibleStages=new Set();
-const catalogPlayable=new Map();
-let catalogPaused=false;
-const productPlayback=document.getElementById('productPlayback');
-const catalogObserver=new IntersectionObserver(entries=>{
-  for(const {target,isIntersecting} of entries){
-    if(catalogPlayable.has(target))catalogPlayable.set(target,isIntersecting);
-  }
-  syncCatalog();
-},{threshold:.18});
-function syncCatalog(){
-  const blocked=catalogPaused||document.hidden||document.getElementById('overlay').classList.contains('open');
-  for(const [video,visible] of catalogPlayable){
-    const play=visible&&!blocked;
-    if(play&&!video.hasAttribute('src'))video.src=pathFor(video.dataset.spot)+'-film.mp4';
-    if(!visible&&video.hasAttribute('src')){
-      video.pause();
-      video.removeAttribute('src');
-      video.load();
-    }
-    if(play)video.play().catch(()=>{});
-    else video.pause();
-  }
-}
-productPlayback.addEventListener('click',()=>{
-  catalogPaused=!catalogPaused;
-  productPlayback.textContent=catalogPaused?'Play product previews':'Pause product previews';
-  syncCatalog();
-});
 new MutationObserver(()=>{
   for(const caption of document.querySelectorAll('[data-product-hook]'))caption.textContent=describe(caption.dataset.productHook);
 }).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
@@ -488,7 +461,6 @@ const syncShowrooms=()=>{
   ecosystemShowroom.setActive(!modalOpen&&visibleStages.has(ecosystemStage));
   campaignShowroom.setActive(!modalOpen&&visibleStages.has(campaignStage));
   powergridShowroom.setActive(!modalOpen&&visibleStages.has(powergridStage));
-  syncCatalog();
   for(const [stage,player] of portfolioPlayers)player.setActive(!modalOpen&&visibleStages.has(stage));
   landingShowroom?.setActive(modalOpen);
 };
@@ -552,13 +524,6 @@ function render(){
  const q=document.getElementById('search').value.toLowerCase().trim();
   const matches=products.filter(p=>(selected==='All'||p.division===selected||(p.relatedDivisions||[]).includes(selected))&&`${p.name} ${p.desc||''} ${p.division} ${(p.relatedDivisions||[]).join(' ')}`.toLowerCase().includes(q));
  const root=document.getElementById('productGrid');
- for(const video of catalogPlayable.keys()){
-  catalogObserver.unobserve(video);
-  video.pause();
-  video.removeAttribute('src');
-  video.load();
- }
- catalogPlayable.clear();
  root.replaceChildren();
  matches.forEach(p=>{
   const d=divisionsByName[p.division];
@@ -576,25 +541,20 @@ function render(){
   film.className='product-video-button product-capture';
   film.setAttribute('aria-label','Explore '+p.name);
   film.onclick=()=>openProduct(p);
-  const video=document.createElement('video');
-  video.className='showroom-video';
-  video.poster=pathFor(p.name)+'.jpg';
-  video.dataset.spot=p.name;
-  video.loop=true;
-  video.playsInline=true;
-  video.muted=true;
-  video.defaultMuted=true;
-  video.preload='none';
-  video.setAttribute('aria-hidden','true');
+  const image=document.createElement('img');
+  image.className='showroom-video';
+  image.alt=p.captureAlt||'';
+  image.loading='lazy';
+  image.decoding='async';
+  image.src=p.capture||pathFor(p.name)+'.jpg';
+  image.addEventListener('error',()=>image.remove(),{once:true});
   const hook=document.createElement('span');
   hook.className='showroom-hook';
   hook.dataset.productHook=p.name;
   hook.textContent=describe(p.name);
-  film.append(video,hook);
+  film.append(image,hook);
   card.innerHTML=`<h3>${escapeHtml(p.name)}</h3>${p.desc?`<p>${escapeHtml(p.desc)}</p>`:''}<button type="button" class="product-open" data-name="${escapeHtml(p.name)}">Explore this product</button>`;
   card.prepend(film);
-  catalogPlayable.set(video,false);
-  catalogObserver.observe(video);
   root.append(card)
  });
  document.getElementById('empty').style.display=matches.length?'none':'block';
@@ -660,7 +620,7 @@ document.querySelectorAll('[data-division-nav]').forEach(button=>{button.setAttr
 </script><script>
 if(typeof render==='function'){
  render();
- fetch('/assets/approved-products.json').then(response=>response.ok?response.json():null).then(data=>{
+ fetch('/assets/approved-products.json',{cache:'no-store'}).then(response=>response.ok?response.json():null).then(data=>{
   if(!Array.isArray(data?.products))return;
   const key=name=>name.toLowerCase().replace(/[^a-z0-9]/g,'');
   for(const product of data.products){

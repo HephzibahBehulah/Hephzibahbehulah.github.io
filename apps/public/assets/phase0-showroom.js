@@ -82,7 +82,9 @@
 
   function mount(root, names, { active = true, onExplore, onSpotChange, walkthrough = false, manualSelection = false } = {}) {
     let index = 0;
-    let shouldPlay = !window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+    let shouldPlay = false;
+    let desiredSource = '';
+    let fallbackTried = false;
     let isActive = active;
     let extended = false;
     let highResolution = false;
@@ -93,7 +95,7 @@
     video.defaultMuted = true;
     video.playsInline = true;
     video.loop = manualSelection || names.length === 1;
-    video.preload = 'auto';
+    video.preload = 'none';
     const controls = document.createElement('div');
     controls.className = 'showroom-controls';
     const status = document.createElement('span');
@@ -117,6 +119,7 @@
     setIcon(next, 'next', 'Next spot');
     const toggle = button('Play', 'Play showroom', () => {
       shouldPlay = video.paused;
+      if (shouldPlay && !video.hasAttribute('src')) fallbackTried = false;
       syncPlayback();
     });
     const explore = onExplore && button('Explore product', 'Explore product', () => onExplore(names[index]));
@@ -243,6 +246,7 @@
     function syncPlayback() {
       video.autoplay = shouldPlay && isActive && inViewport && !document.hidden;
       if (video.autoplay) {
+        if (!video.hasAttribute('src')) video.src = desiredSource;
         activePlayers.add(video);
         syncSound();
         video.play().catch(() => {
@@ -264,9 +268,14 @@
       const title = names[index];
       const path = pathFor(title);
       video.poster = path + '.jpg';
-      video.src = path + (extended
+      fallbackTried = false;
+      desiredSource = path + (extended
         ? highResolution ? '-4k.mp4' : '-demo.mp4'
         : webmFirst.has(title) ? '.webm' : '-film.mp4');
+      if (video.hasAttribute('src')) {
+        video.removeAttribute('src');
+        video.load();
+      }
       caption.textContent = describe(title);
       video.setAttribute('aria-label', title + ' showroom spot');
       if (explore) {
@@ -292,13 +301,17 @@
       }
       const currentSource = video.getAttribute('src') || '';
       const fallback = pathFor(names[index]) + (currentSource.endsWith('.webm') ? '-film.mp4' : '.webm');
-      if (currentSource !== fallback) {
+      if (!fallbackTried && currentSource && currentSource !== fallback) {
+        fallbackTried = true;
         video.src = fallback;
         syncPlayback();
         return;
       }
+      shouldPlay = false;
+      video.removeAttribute('src');
+      video.load();
       status.textContent = 'Video unavailable. The spot artwork is displayed.';
-      updateToggle();
+      syncPlayback();
     });
     const visibility = typeof IntersectionObserver === "function" ? new IntersectionObserver(entries => {
       inViewport = entries.at(-1).isIntersecting;

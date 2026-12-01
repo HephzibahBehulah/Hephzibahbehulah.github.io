@@ -56,10 +56,10 @@ export function createPlatform({legacy,cyberAI,publicAIService=publicAI,memberAu
       if(url.hostname!==ROOT){const target=new URL('https://'+ROOT+'/account');let destination=new URL(url.searchParams.get('next')||'/',url.origin);if(destination.origin!==url.origin)destination=new URL(url.origin+'/');target.searchParams.set('next',destination.href);return Response.redirect(target,302);}
       const asset=new URL(request.url);asset.pathname='/_hb/account.html';return env.ASSETS.fetch(new Request(asset,{method:request.method,headers:request.headers})).then(response=>new Response(response.body,{status:response.status,headers:assetCacheHeaders(response)}));
     }
-    if(['GET','HEAD'].includes(request.method)&&route.kind==='app'&&route.path.endsWith('.html')){const headers=new Headers(request.headers);headers.delete('if-none-match');headers.delete('if-modified-since');request=new Request(request,{headers});}
+    const isPage=route.kind==='app'&&route.path.endsWith('.html')||route.kind==='legacy'&&(!/\.[a-z0-9]+$/i.test(url.pathname)||url.pathname.endsWith('.html'));
+    if(['GET','HEAD'].includes(request.method)&&isPage){const headers=new Headers(request.headers);headers.delete('if-none-match');headers.delete('if-modified-since');request=new Request(request,{headers});}
     if(route.kind==='redirect'){const next=new URL(route.location,url);next.search=url.search;return Response.redirect(next.toString(),308);}
     let visit;
-    const isPage=route.kind==='app'&&route.path.endsWith('.html')||route.kind==='legacy'&&!/\.[a-z0-9]+$/i.test(url.pathname)||route.kind==='legacy'&&url.pathname.endsWith('.html');
     const publicStatusPage=url.hostname==='engineering.'+ROOT&&url.pathname==='/status';
     if(url.hostname!==ROOT&&!preview&&!publicStatusPage&&(isPage||url.pathname.startsWith('/api/'))){
       try{visit=await memberAuth.gate(request,env);}catch{return reply(503,'Public account sessions are temporarily unavailable. Please retry.');}
