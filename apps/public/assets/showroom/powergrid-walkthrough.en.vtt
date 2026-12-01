@@ -1,21 +1,37 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:00.000 --> 00:00:00.550
 [Soft electronic music]
-The model sends 5 MW through a three-phase line.
 
-00:00:08.000 --> 00:00:18.000
-At 33 kV, line current is 92.08 A
-and resistive loss is 127.18 kW.
+00:00:00.550 --> 00:00:03.600
+Why does the grid step up voltage?
 
-00:00:18.000 --> 00:00:28.000
-At 132 kV, line current falls to 23.02 A
-and resistive loss falls to 7.95 kW.
+00:00:03.600 --> 00:00:07.194
+Send 5 MW through a three-phase line.
 
-00:00:28.000 --> 00:00:38.000
-At 330 kV, line current is 9.21 A
-and resistive loss is 1.27 kW.
+00:00:08.300 --> 00:00:13.050
+At 33 kV, the line carries about 92 amps.
 
-00:00:38.000 --> 00:00:48.000
-Ten times the voltage gives one tenth the current
-and one hundredth the resistive loss in this model.
+00:00:13.050 --> 00:00:17.973
+It loses about 127 kW as heat.
+
+00:00:18.300 --> 00:00:22.350
+Raise the voltage to 132 kV.
+
+00:00:22.350 --> 00:00:28.218
+Current falls to 23 amps,
+and loss drops to about 8 kW.
+
+00:00:28.300 --> 00:00:32.200
+At 330 kV, current is about 9 amps,
+
+00:00:32.200 --> 00:00:36.128
+and the line loses just over 1 kW.
+
+00:00:38.300 --> 00:00:42.800
+In this model, ten times the voltage
+gives one tenth the current
+
+00:00:42.800 --> 00:00:47.503
+and one hundredth the resistive loss.
+Try it in POWERGRID.
