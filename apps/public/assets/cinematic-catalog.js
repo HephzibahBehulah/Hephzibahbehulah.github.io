@@ -1,13 +1,15 @@
 (() => {
   const grid = document.querySelector('[data-cinematic-catalog]');
+  const mapBranches = document.querySelectorAll('[data-cinematic-map-brand]');
   const catalog = window.HB_PHASE0_CATALOG;
-  if (!grid || !catalog) return;
+  if ((!grid && !mapBranches.length) || !catalog) return;
 
   const form = document.querySelector('#catalog-filters');
   const status = document.querySelector('#catalog-results');
   const filter = form?.elements.brand;
   const search = form?.elements.q;
   let products = catalog.products.filter(product => !product.teaser);
+  const productBrands = product => [product.division, ...(product.relatedDivisions || [])];
 
   if (filter) {
     for (const division of catalog.divisions) filter.add(new Option(division.name, division.id));
@@ -52,10 +54,25 @@
   }
 
   function render() {
+    for (const list of mapBranches) {
+      const brand = list.dataset.cinematicMapBrand;
+      const previousLinks = new Map([...list.querySelectorAll('a')].map(link => [link.textContent, link]));
+      const matches = products.filter(product => productBrands(product).includes(brand));
+      for (const product of matches) {
+        if (previousLinks.has(product.name)) continue;
+        const row = document.createElement('li');
+        const link = document.createElement('a');
+        link.textContent = product.name;
+        link.href = product.workspaceUrl || product.url || `/products.html?${new URLSearchParams({ brand, q: product.name })}`;
+        row.append(link);
+        list.append(row);
+      }
+    }
+    if (!grid) return;
     const brand = grid.dataset.cinematicCatalog || filter?.value;
     const terms = search?.value.trim().toLowerCase().split(/\s+/).filter(Boolean) || [];
     const matches = products.filter(product => {
-      const brands = [product.division, ...(product.relatedDivisions || [])];
+      const brands = productBrands(product);
       if (brand && !brands.includes(brand)) return false;
       const text = [product.name, product.desc, product.story, ...brands].join(' ').toLowerCase();
       return terms.every(term => text.includes(term));
@@ -93,7 +110,7 @@
       for (const product of data.products) {
         if (!product?.approvedListing || typeof product.name !== 'string') continue;
         const key = listingKey(product.name);
-        if (!listings.has(key) || listings.get(key).teaser) listings.set(key, product);
+        if (!listings.has(key)) listings.set(key, product);
       }
       products = [...listings.values()];
       render();
