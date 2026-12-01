@@ -14,6 +14,12 @@ export function approvedProducts(document) {
     const url = 'https://' + slug + '.hephzibahbehulah.com/';
     if (entry.url !== url) return [];
     names.add(name.toLowerCase());
-    return [{name, desc, division:entry.division, url, approvedListing:true}];
+    const listing = {name, desc, division:entry.division, url, approvedListing:true};
+    const captureAlt = typeof entry.captureAlt === 'string' ? entry.captureAlt.trim() : '';
+    if (captureAlt && captureAlt.length <= 160) {
+      listing.capture = `assets/product-captures/live/${slug}.webp`;
+      listing.captureAlt = captureAlt;
+    }
+    return [listing];
   });
 }

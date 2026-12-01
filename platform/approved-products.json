@@ -5,6 +5,7 @@
       "repository": "HephzibahBehulahHQ/AdigunDrawSheet",
       "name": "AdigunDrawSheet",
       "description": "Map systems, workflows, and decisions in Diagram Studio.",
+      "captureAlt": "AdigunDrawSheet Diagram Studio showing a request path from API gateway to service and database.",
       "division": "Elektroniker",
       "status": "published",
       "url": "https://adigundrawsheet.hephzibahbehulah.com/"
@@ -12,7 +13,8 @@
     {
       "repository": "HephzibahBehulahHQ/AdigunIoT",
       "name": "AdigunIoT",
-      "description": "Explore the AdigunIoT workspace for connected devices and Internet of Things projects.",
+      "description": "Browse the AdigunIoT portfolio and open interactive engineering and learning projects.",
+      "captureAlt": "AdigunIoT portfolio showing its project directory, search and collections.",
       "division": "Elektroniker",
       "status": "published",
       "url": "https://adiguniot.hephzibahbehulah.com/"
@@ -20,7 +22,8 @@
     {
       "repository": "HephzibahBehulahHQ/AdigunMultiEditor",
       "name": "AdigunMultiEditor",
-      "description": "Open the AdigunMultiEditor editing workspace.",
+      "description": "Draw electrical schematics, wire PLC inputs, and map networks in the studio.",
+      "captureAlt": "AdigunMultiEditor schematic canvas with its component toolbar and diagram properties.",
       "division": "AI",
       "status": "published",
       "url": "https://adigunmultieditor.hephzibahbehulah.com/"
@@ -28,7 +31,7 @@
     {
       "repository": "HephzibahBehulahHQ/AdigunOscilloscope",
       "name": "AdigunOscilloscope",
-      "description": "Explore signals and waveforms in the browser-based oscilloscope workspace.",
+      "description": "Visit the AdigunOscilloscope project page.",
       "division": "Elektroniker",
       "status": "published",
       "url": "https://adigunoscilloscope.hephzibahbehulah.com/"
