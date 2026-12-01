@@ -531,6 +531,12 @@ function render(){
   card.className='product'+(p.teaser?' planned':'');
   card.style.setProperty('--accent',d?.color||'#C7D2E0');
   if(p.approvedListing){
+   if(p.capture){
+    const image=document.createElement('img');
+    image.className='product-capture showroom-video';image.src=p.capture;image.alt=p.captureAlt||'';
+    image.loading='lazy';image.decoding='async';image.width=960;image.height=540;
+    image.addEventListener('error',()=>image.remove(),{once:true});card.append(image);
+   }
    const title=document.createElement('h3');title.textContent=p.name;
    const summary=document.createElement('p');summary.textContent=p.desc;
    const link=document.createElement('a');link.className='button';link.href=p.url;link.textContent='Open product';

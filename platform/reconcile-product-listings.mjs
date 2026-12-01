@@ -117,7 +117,10 @@ for (let start = 0; start < candidates.length; start += 8) {
   const batch = await Promise.all(pending.map(findListing));
   if (requested && !batch[0]) throw Error('The requested product has no valid, live public listing.');
   for (const listing of batch) {
-    if (listing) listings.set(listing.repository.toLowerCase(), listing);
+    if (listing) {
+      const key = listing.repository.toLowerCase();
+      listings.set(key, { ...listings.get(key), ...listing });
+    }
   }
 }
 const products = [...listings.values()].sort((a, b) => a.repository.localeCompare(b.repository, 'en'));

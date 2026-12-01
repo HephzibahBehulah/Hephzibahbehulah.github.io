@@ -29,6 +29,12 @@
       image.src = new URL(product.capture, location.origin).href;
       image.alt = product.captureAlt || '';
       image.loading = 'lazy';
+      image.decoding = 'async';
+      if (product.approvedListing) {
+        image.width = 960;
+        image.height = 540;
+        image.addEventListener('error', () => image.remove(), { once: true });
+      }
       card.append(image);
     }
     const title = document.createElement('h2');
