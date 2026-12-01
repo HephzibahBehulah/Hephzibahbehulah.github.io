@@ -164,6 +164,14 @@
 .cinema-film-description { grid-column: 1 / -1; max-width: 65ch; }
 .cinema-page summary { cursor: pointer; }
 .cinema-film-links { display: flex; flex-wrap: wrap; gap: 12px 24px; padding-inline-start: 20px; }
+.cinema-ecosystem { margin-block-start: clamp(40px, 6vw, 88px); }
+.cinema-ecosystem-branches { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); gap: 12px; align-items: start; margin-block-start: 24px; }
+.cinema-ecosystem-branches details { min-width: 0; background: #102130; border-top: 2px solid var(--brand-accent); padding: 0 14px; }
+.cinema-ecosystem-branches summary { min-height: 44px; padding-block: 12px; font-weight: 700; }
+.cinema-ecosystem-branches details > a { display: inline-block; margin-block: 0 12px; }
+.cinema-ecosystem-branches ul { padding-inline-start: 18px; margin-block: 0 12px; overflow-wrap: anywhere; }
+.cinema-ecosystem-branches ul:empty { display: none; }
+.cinema-ecosystem-branches li + li { margin-top: 6px; }
 .cinema-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); gap: 16px; margin-block: 28px; }
 .cinema-cards article { padding: 16px; background: #102130; border-top: 2px solid var(--brand-accent, #456174); }
 .cinema-cards article > a { display: block; margin-top: 12px; }
