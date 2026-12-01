@@ -261,7 +261,7 @@ html[data-hb-theme="light"] .grid-estimates dd { color:#125d71; }
     <p>Discover engineering simulations, market research, AI tools, faith resources, and civic leadership projects from Hephzibah Behulah.</p>
     <div class="actions">
       <a class="button primary" href="/brands.html">Explore the brands</a>
-      <a class="button" href="/films.html#company-film">Watch the company film</a>
+      <a class="button" href="/films.html#company-film">Watch the film · 45 sec</a>
     </div>
   </div>
   <div class="cinema-preview">
@@ -269,9 +269,9 @@ html[data-hb-theme="light"] .grid-estimates dd { color:#125d71; }
     <button class="button cinema-preview-toggle" type="button" data-cinematic-toggle="company-preview" data-play-label="Play preview" data-pause-label="Pause preview" hidden>Play preview</button>
   </div>
 </section>
+<section class="section" id="divisions"><div class="section-head"><div><h2>Explore the five brands</h2></div></div><div class="division-grid" id="divisionGrid"></div></section>
 <section class="ecosystem-section" id="ecosystem"><div class="ecosystem-intro"><h2>Explore the connected company.</h2><p>Choose a field, then follow its branches to the products built for that work.</p></div><div class="ecosystem-showroom showroom" id="ecosystemShowroom" role="region" aria-label="Company map video"></div><details class="ecosystem-map-details"><summary class="button">Open interactive map</summary><div class="ecosystem-tree" id="ecosystemViewport" role="region" aria-label="Interactive company and product map" tabindex="0"><div class="ecosystem-controls"><button type="button" data-ecosystem-zoom="out" aria-label="Zoom out">−</button><button type="button" data-ecosystem-zoom="reset" aria-label="Reset map view">↺</button><button type="button" data-ecosystem-zoom="in" aria-label="Zoom in">+</button></div><div class="ecosystem-canvas" id="ecosystemCanvas"><div class="ecosystem-root"><img src="assets/corporate/hephzibah-behulah-official.jpg" alt=""><span>Hephzibah Behulah</span></div><div class="ecosystem-branches" id="ecosystemBranches" aria-label="Company fields and products"></div></div></div></details></section>
-<section class="section" id="divisions"><div class="division-video-controls"><button type="button" class="button" id="divisionPlayback">Pause brand videos</button></div><div class="division-grid" id="divisionGrid"></div></section>
-<section class="section" id="creative"><div class="section-head"><div><h2>AdigunPowerLab · POWERGRID</h2></div><p>Explore the real AdigunPowerLab interface, then continue to its existing POWERGRID workspace.</p></div><div class="creative-grid"><div id="powergridShowroom" class="creative-visual showroom" role="region" aria-label="PowerGrid product film"></div><article class="storyboard powergrid-experiment" id="powergrid-experiment" aria-labelledby="grid-experiment-title">
+<section class="section" id="creative"><div class="section-head"><div><h2>AdigunPowerLab · POWERGRID</h2></div><p>See how raising transmission voltage reduces line current and resistive loss. <a href="/films.html#powergrid-walkthrough">Watch the 48-second walkthrough</a>.</p></div><div class="creative-grid"><div id="powergridShowroom" class="creative-visual showroom" role="region" aria-label="PowerGrid product film"></div><article class="storyboard powergrid-experiment" id="powergrid-experiment" aria-labelledby="grid-experiment-title">
 <h3 id="grid-experiment-title">Why does the grid step up voltage?</h3>
 <p>Send the same 5 MW across a three-phase line. Choose a transmission voltage to see what changes.</p>
 <ol class="grid-route" aria-label="Illustrative power route">
@@ -286,7 +286,7 @@ html[data-hb-theme="light"] .grid-estimates dd { color:#125d71; }
  <label for="grid-loss-meter" id="grid-comparison">33 kV baseline</label>
  <meter id="grid-loss-meter" min="0" max="100" value="100"></meter>
 </div>
-<p class="grid-assumptions">Illustrative model with a fixed 0.95 power factor and 5 Ω resistance per phase. Line loss scales with current squared.</p><div class="video-actions"><button class="button primary" type="button" data-product-link="AdigunPowerLab">Explore POWERGRID</button></div></article></div></section>
+<p class="grid-assumptions">Illustrative model with a fixed 0.95 power factor and 5 Ω resistance per phase. Line loss scales with current squared.</p><div class="video-actions"><a class="button primary" href="https://adigunpowerlab.hephzibahbehulah.com/#POWERGRID">Open POWERGRID</a></div></article></div></section>
 <section class="section" id="campaigns"><div class="section-head"><div><h2>Explore the products at work</h2></div><p>Watch a product demo and explore the tools you can use in its workspace.</p></div>
 <div class="campaign-layout">
   <div id="productShowcase" class="campaign-showroom showroom" role="region" aria-label="Product campaign films"></div>
@@ -304,7 +304,7 @@ html[data-hb-theme="light"] .grid-estimates dd { color:#125d71; }
     </div>
   </article>
 </div></section>
-<section class="section" id="products" tabindex="-1"><div class="section-head"><div><h2>Find the right place to begin.</h2></div><p>Search by product, subject or task to find the experience that fits what you want to do.</p></div><div class="toolbar"><label class="search"><input id="search" type="search" placeholder="Search products, topics, or workflows…" aria-label="Search products"></label><div class="chips" id="filters"></div></div><div class="division-video-controls"><button type="button" class="button" id="productPlayback">Pause product previews</button></div><div class="product-grid" id="productGrid"></div><div id="empty" class="empty">No products match this search. Try another word or division.</div></section>
+<section class="section" id="products" tabindex="-1"><div class="section-head"><div><h2>Find the right place to begin.</h2><p><a href="/products.html">View all products</a></p></div><p>Search by product, subject or task to find the experience that fits what you want to do.</p></div><div class="toolbar"><label class="search"><input id="search" type="search" placeholder="Search products, topics, or workflows…" aria-label="Search products"></label><div class="chips" id="filters"></div></div><div class="division-video-controls"><button type="button" class="button" id="productPlayback">Pause product previews</button></div><div class="product-grid" id="productGrid"></div><div id="empty" class="empty">No products match this search. Try another word or division.</div></section>
 
 <section class="section profile-map-section" id="experiences">
 <div class="section-head"><div><h2>People, ideas and learning tools.</h2></div><p>Meet the engineering journey behind the company and explore the connected fields it grows through.</p></div>
@@ -474,25 +474,15 @@ productPlayback.addEventListener('click',()=>{
 new MutationObserver(()=>{
   for(const caption of document.querySelectorAll('[data-product-hook]'))caption.textContent=describe(caption.dataset.productHook);
 }).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
-let divisionsVisible=false;
-let divisionsPaused=false;
-const divisionVideos=[];
-const divisionGrid=document.getElementById('divisionGrid');
-const divisionPlayback=document.getElementById('divisionPlayback');
+
 const visibilityObserver=new IntersectionObserver(entries=>{
   for(const entry of entries){
-    if(entry.target===divisionGrid)divisionsVisible=entry.isIntersecting;
-    else if(entry.isIntersecting)visibleStages.add(entry.target);
+    if(entry.isIntersecting)visibleStages.add(entry.target);
     else visibleStages.delete(entry.target);
   }
   syncShowrooms();
 });
-for(const stage of [ecosystemStage,campaignStage,powergridStage,divisionGrid,...portfolioPlayers.keys()])visibilityObserver.observe(stage);
-divisionPlayback.addEventListener('click',()=>{
-  divisionsPaused=!divisionsPaused;
-  divisionPlayback.textContent=divisionsPaused?'Play brand videos':'Pause brand videos';
-  syncShowrooms();
-});
+for(const stage of [ecosystemStage,campaignStage,powergridStage,...portfolioPlayers.keys()])visibilityObserver.observe(stage);
 const syncShowrooms=()=>{
   const modalOpen=document.getElementById('overlay').classList.contains('open');
   ecosystemShowroom.setActive(!modalOpen&&visibleStages.has(ecosystemStage));
@@ -500,12 +490,6 @@ const syncShowrooms=()=>{
   powergridShowroom.setActive(!modalOpen&&visibleStages.has(powergridStage));
   syncCatalog();
   for(const [stage,player] of portfolioPlayers)player.setActive(!modalOpen&&visibleStages.has(stage));
-  for(const video of divisionVideos){
-    const play=divisionsVisible&&!divisionsPaused&&!modalOpen&&!document.hidden;
-    video.autoplay=play;
-    if(play)video.play().catch(()=>{});
-    else video.pause();
-  }
   landingShowroom?.setActive(modalOpen);
 };
 document.addEventListener('visibilitychange',syncShowrooms);
@@ -517,26 +501,47 @@ const divisionClips={
   Evangelist:'evangelist',Politics:'politics'
 };
 divisions.forEach(d=>{
-  const el=document.createElement('button');
-  el.type='button';
-  el.className='division';
-  el.style.setProperty('--accent',d.color);
-  const source='assets/showroom/'+divisionClips[d.id];
+  const card=document.createElement('article');
+  card.className='division';
+  card.style.setProperty('--accent',d.color);
+  const slug=divisionClips[d.id];
   const video=document.createElement('video');
   video.className='division-art';
-  video.poster=source+'.jpg';
-  video.src=source+'-film.mp4';
+  video.poster='/assets/showroom/'+slug+'.jpg';
   video.preload='none';
   video.muted=true;
-  video.defaultMuted=true;
-  video.loop=true;
   video.playsInline=true;
   video.setAttribute('aria-hidden','true');
-  divisionVideos.push(video);
-  el.innerHTML=`<span class="dot"></span><h3>${d.name}</h3><p>${d.desc}</p>`;
-  el.querySelector('h3').before(video);
-  el.onclick=()=>openDivision(d);
-  divRoot.append(el);
+  const heading=document.createElement('h3');
+  const link=document.createElement('a');
+  link.href='/brand-'+slug+'.html';
+  link.textContent=d.name;
+  heading.append(link);
+  const description=document.createElement('p');
+  description.textContent=d.desc;
+  const preview=document.createElement('button');
+  preview.type='button';
+  preview.className='button cinema-brand-preview';
+  preview.textContent='Play preview';
+  preview.setAttribute('aria-label','Play preview for '+d.name);
+  video.addEventListener('play',()=>{
+    preview.textContent='Pause preview';
+    preview.setAttribute('aria-label','Pause preview for '+d.name);
+  });
+  const resetPreview=()=>{
+    preview.textContent='Play preview';
+    preview.setAttribute('aria-label','Play preview for '+d.name);
+  };
+  video.addEventListener('pause',resetPreview);
+  video.addEventListener('ended',resetPreview);
+  video.addEventListener('error',resetPreview);
+  preview.addEventListener('click',()=>{
+    if(!video.paused){video.pause();return;}
+    if(!video.hasAttribute('src'))video.src='/assets/showroom/'+slug+'-trailer.mp4';
+    video.play().catch(resetPreview);
+  });
+  card.append(video,heading,description,preview);
+  divRoot.append(card);
 });
 function renderEcosystemTree(){const target=document.getElementById('ecosystemBranches');if(!target)return;target.replaceChildren();const brandIds=new Set(divisions.map(d=>d.id));const groups=[...divisions.map(d=>({id:d.id,name:d.name,color:d.color,items:products.filter(p=>p.division===d.id)}))];const scopeNames={'Cross-brand game collection':'Games','Company-wide utility':'Company tools'};const scopes=[...new Set(products.filter(p=>!brandIds.has(p.division)).map(p=>p.division))];groups.push(...scopes.map(scope=>({id:scope,name:scopeNames[scope]||scope,color:'#8EA1B7',items:products.filter(p=>p.division===scope)})));for(const group of groups){const branch=document.createElement('article');branch.className='ecosystem-branch';branch.style.setProperty('--branch',group.color);const heading=document.createElement('button');heading.className='ecosystem-branch-title';heading.type='button';heading.textContent=group.name;heading.setAttribute('aria-label',`Explore ${group.name}`);heading.addEventListener('click',()=>{const division=divisionsByName[group.id];if(division)openDivision(division);else document.getElementById('products').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});branch.append(heading);const leaves=document.createElement('div');leaves.className='ecosystem-leaves';for(const product of group.items){const leaf=document.createElement('button');leaf.type='button';leaf.className='ecosystem-leaf';leaf.textContent=product.name;leaf.addEventListener('click',()=>openProduct(product));leaves.append(leaf)}branch.append(leaves);target.append(branch)}}renderEcosystemTree();
 function enableEcosystemNavigation(){const viewport=document.getElementById('ecosystemViewport'),canvas=document.getElementById('ecosystemCanvas');if(!viewport||!canvas)return;let zoom=1,x=0,y=0,dragging=false,startX=0,startY=0;const apply=()=>{canvas.style.transform=`translate(${x}px,${y}px) scale(${zoom})`};viewport.querySelectorAll('[data-ecosystem-zoom]').forEach(button=>button.addEventListener('click',()=>{const action=button.dataset.ecosystemZoom;if(action==='reset'){zoom=1;x=0;y=0}else zoom=Math.max(.78,Math.min(1.4,zoom+(action==='in'?.1:-.1)));apply()}));viewport.addEventListener('wheel',event=>{event.preventDefault();zoom=Math.max(.78,Math.min(1.4,zoom*(event.deltaY<0?1.07:.93)));apply()},{passive:false});viewport.addEventListener('pointerdown',event=>{if(event.target.closest('button'))return;dragging=true;startX=event.clientX-x;startY=event.clientY-y;viewport.setPointerCapture(event.pointerId);viewport.classList.add('is-dragging')});viewport.addEventListener('pointermove',event=>{if(!dragging)return;x=event.clientX-startX;y=event.clientY-startY;apply()});const finish=()=>{dragging=false;viewport.classList.remove('is-dragging')};viewport.addEventListener('pointerup',finish);viewport.addEventListener('pointercancel',finish)}enableEcosystemNavigation();

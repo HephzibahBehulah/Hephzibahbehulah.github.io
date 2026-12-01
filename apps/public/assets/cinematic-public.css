@@ -103,6 +103,33 @@
 .cinema-preview video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
 .cinema-preview-toggle { position: absolute; inset: auto 12px 12px auto; background: #08131f; }
 .cinema-preview-toggle[hidden] { display: none; }
+#divisions .division h3 a { text-decoration: underline; text-underline-offset: .2em; }
+#divisions .division-art { height: auto; aspect-ratio: 16 / 9; object-fit: cover; animation: none; }
+#divisions .cinema-brand-preview { margin-top: 12px; min-height: 44px; }
+
+@media (min-width: 971px) {
+  .hero.cinema-opening {
+    grid-template-columns: minmax(0, 620px);
+    min-height: clamp(530px, 77svh, 730px);
+    padding-inline: clamp(32px, 5vw, 76px);
+    border-radius: 12px;
+    background: #070c13;
+  }
+
+  .cinema-opening .hero-copy { pointer-events: none; }
+  .cinema-opening .hero-copy a { pointer-events: auto; }
+  .cinema-opening .cinema-preview { position: absolute; inset: 0; border: 0; border-radius: inherit; }
+  .cinema-opening .cinema-preview video { width: 100%; height: 100%; object-fit: cover; }
+  .cinema-opening .cinema-preview::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(90deg, #070c13 0%, #070c13ed 23%, #070c13b5 49%, #070c1333 78%),
+      linear-gradient(0deg, #070c13aa, transparent 36%);
+  }
+  .cinema-opening .cinema-preview-toggle { z-index: 1; }
+}
 
 .cinema-page {
   margin: 0;

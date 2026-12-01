@@ -1,0 +1,21 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+[Soft electronic music]
+The model sends 5 MW through a three-phase line.
+
+00:00:08.000 --> 00:00:18.000
+At 33 kV, line current is 92.08 A
+and resistive loss is 127.18 kW.
+
+00:00:18.000 --> 00:00:28.000
+At 132 kV, line current falls to 23.02 A
+and resistive loss falls to 7.95 kW.
+
+00:00:28.000 --> 00:00:38.000
+At 330 kV, line current is 9.21 A
+and resistive loss is 1.27 kW.
+
+00:00:38.000 --> 00:00:48.000
+Ten times the voltage gives one tenth the current
+and one hundredth the resistive loss in this model.
