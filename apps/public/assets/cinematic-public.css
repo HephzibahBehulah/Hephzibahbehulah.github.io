@@ -165,7 +165,7 @@
 .cinema-page summary { cursor: pointer; }
 .cinema-film-links { display: flex; flex-wrap: wrap; gap: 12px 24px; padding-inline-start: 20px; }
 .cinema-ecosystem { margin-block-start: clamp(40px, 6vw, 88px); }
-.cinema-ecosystem-branches { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); gap: 12px; align-items: start; }
+.cinema-ecosystem-branches { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); gap: 12px; align-items: start; margin-block-start: 24px; }
 .cinema-ecosystem-branches details { min-width: 0; background: #102130; border-top: 2px solid var(--brand-accent); padding: 0 14px; }
 .cinema-ecosystem-branches summary { min-height: 44px; padding-block: 12px; font-weight: 700; }
 .cinema-ecosystem-branches details > a { display: inline-block; margin-block: 0 12px; }
