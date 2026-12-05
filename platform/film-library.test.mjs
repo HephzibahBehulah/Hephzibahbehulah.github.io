@@ -66,3 +66,12 @@ test('requested product thumbnails exist, including the Oscilloscope announcemen
   if(name==='AdigunOscilloscope')assert.equal(product.teaser,true);
  }
 });
+test('only the four planned products carry coming-soon availability',()=>{
+ const planned=new Set(['adigunoscilloscope','adiguncyberspace','adigunmachinelearning','cyberlearning']);
+ for(const film of library.films.filter(f=>f.kind==='product')){
+  const soon=planned.has(key(film.title));assert.equal(film.status,soon?'coming-soon':'available',film.title);
+  if(!soon)assert.doesNotMatch(film.story.join(' '),/coming soon/i,film.title);
+ }
+ const context={window:{}};vm.runInNewContext(read('apps/public/assets/phase0-public-catalog.js'),context);
+ for(const product of context.window.HB_PHASE0_CATALOG.products)assert.equal(product.teaser,planned.has(key(product.name)),product.name);
+});

@@ -37,3 +37,5 @@ body.home-universe .home-product-card h3{overflow-wrap:anywhere;margin:.3rem 0;f
 body.home-universe .home-product-card>p:not(.home-kicker){line-height:1.6;color:var(--muted);margin-bottom:1.3rem}
 body.home-universe .home-product-card .home-button{margin-top:auto;align-self:start;max-width:100%;overflow-wrap:anywhere}
 @media(max-width:700px){body.home-universe .home-products-heading{align-items:flex-start;flex-direction:column}body.home-universe .home-product-grid{grid-template-columns:minmax(0,1fr)}}
+
+.home-topic-feedback .home-challenge-navigation{display:flex;justify-content:space-between;gap:12px;margin-top:12px}.home-topic-feedback .home-challenge-navigation button{width:auto;min-width:100px;margin:0}

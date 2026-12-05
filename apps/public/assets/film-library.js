@@ -18,7 +18,7 @@
     if (className) element.className = className;
     return element;
   };
-  const label = film => film.status === 'coming-soon' ? 'Coming soon · Teaser' : film.kind === 'brand' ? 'Brand campaign' : film.kind === 'product' ? (film.demonstration ? 'Product demo' : 'Product preview') : 'Studio story';
+  const label = film => film.status === 'coming-soon' ? 'Coming soon · Teaser' : film.kind === 'brand' ? 'Brand campaign' : film.kind === 'product' ? (film.demonstration ? 'Product walkthrough' : 'Product film') : 'Studio story';
   const duration = film => `${Math.round(film.duration)} sec`;
   function readFilters() {
     const url = new URL(location.href);
