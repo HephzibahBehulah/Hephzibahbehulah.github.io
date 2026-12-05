@@ -258,11 +258,7 @@
         "Cases",
         "Learning labs"
       ],
-      "steps": [
-        "Choose a learning case.",
-        "Explore its clues and supporting material.",
-        "Check your understanding with an available exercise."
-      ]
+      "steps": []
     },
     "adigunbible": {
       "name": "AdigunBible",

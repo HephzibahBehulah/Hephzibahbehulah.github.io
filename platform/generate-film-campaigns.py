@@ -89,10 +89,10 @@ for k,p in products.items():
  slug=slugs.get(k,k);source=assets/'showroom'/(slug+'-film.mp4');still=False
  if k=='adigunpowerlab':source=assets/'showroom/powergrid-ad.mp4'
  # Only separately verified start-to-finish recordings may become product demos.
- coming=True
+ coming=k in ['adigunoscilloscope','adiguncyberspace','adigunmachinelearning','cyberlearning']
  if k in ['adigundrawsheet','adiguniot','adigunmultieditor']:
   source=assets/'product-captures/live'/(k+'.webp');still=True
- if not source.exists():coming=True;source=assets/'showroom'/((brandmap.get(p['division']) or ('company-opening',))[0]+'.jpg');still=True
+ if not source.exists():source=assets/'showroom'/((brandmap.get(p['division']) or ('company-opening',))[0]+'.jpg');still=True
  lines=[p['name'],'Product demonstration coming soon.','Discover more from Hephzibah Behulah.'] if coming else copy[k]
  render('product-'+k,p['name'],p['division'],source,lines,coming,still,p)
 

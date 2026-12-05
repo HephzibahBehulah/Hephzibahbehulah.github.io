@@ -26,15 +26,45 @@
   document.querySelectorAll('[data-topic]').forEach(button=>button.addEventListener('click',()=>selectTopic(button.dataset.topic)));
   picker.addEventListener('change',()=>selectTopic(picker.value));
   document.querySelectorAll('[data-home-branch]').forEach(link=>link.addEventListener('click',()=>selectTopic(link.dataset.homeBranch)));
-  document.getElementById('home-topic-action').addEventListener('click',()=>{
-    const topic=topics[active];feedback.replaceChildren();feedback.hidden=false;
+  const sessions = new Map();
+  const shuffled = values => {const result=[...values];for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]];}return result;};
+  function sessionFor(id){
+    if(!sessions.has(id)){
+      const bank=window.HB_HOME_CHALLENGES?.[id] || [topics[id]];
+      sessions.set(id,{bank,order:shuffled(bank.map((_,i)=>i)),position:0,history:[],answers:new Map(),options:new Map()});
+    }
+    return sessions.get(id);
+  }
+  function showChallenge(){
+    const topic=topics[active],session=sessionFor(active);
+    if(session.history[session.position]===undefined){
+      if(!session.order.length){session.order=shuffled(session.bank.map((_,i)=>i));if(session.order.length>1&&session.order[0]===session.history.at(-1))session.order.push(session.order.shift());}
+      session.history.push(session.order.shift());
+    }
+    const question=session.bank[session.history[session.position]],position=session.position;
+    feedback.replaceChildren();feedback.hidden=false;
     feedback.setAttribute('role','region');feedback.setAttribute('aria-label',topic.label+' learning challenge');
-    feedback.append(make('p',topic.question));const status=make('p');status.setAttribute('role','status');
-    topic.answers.forEach((text,index)=>{const button=make('button',text);button.type='button';button.addEventListener('click',()=>{
-      status.textContent=(index===topic.correct?'Correct. ':'Try again. ')+topic.explanation;
-      if(index===topic.correct)feedback.querySelectorAll('button').forEach(answer=>answer.disabled=true);
-    });feedback.append(button);});feedback.append(status);
-  });
+    feedback.append(make('p',question.question));const status=make('p');status.setAttribute('role','status');
+    const saved=session.answers.get(position),answerButtons=[];
+    if(!session.options.has(position))session.options.set(position,shuffled(question.answers.map((text,index)=>({text,index}))));
+    session.options.get(position).forEach(({text,index})=>{
+      const button=make('button',text);button.type='button';button.disabled=saved?.correct===true;
+      button.addEventListener('click',()=>{
+        const correct=index===question.correct;session.answers.set(position,{correct,index});
+        status.textContent=(correct?'Correct. ':'Try again. ')+question.explanation;
+        if(correct)answerButtons.forEach(answer=>answer.disabled=true);
+      });answerButtons.push(button);feedback.append(button);
+    });
+    if(saved)status.textContent=(saved.correct?'Correct. ':'Try again. ')+question.explanation;
+    feedback.append(status);
+    const navigation=make('div');navigation.className='home-challenge-navigation';
+    const previous=make('button','‹ Previous'),next=make('button','Next ›');
+    previous.type=next.type='button';previous.disabled=position===0;
+    previous.addEventListener('click',()=>{session.position--;showChallenge();});
+    next.addEventListener('click',()=>{session.position++;showChallenge();});
+    navigation.append(previous,next);feedback.append(navigation);
+  }
+  document.getElementById('home-topic-action').addEventListener('click',showChallenge);
   selectTopic('osint');
   const menu=document.getElementById('public-menu');
   const aliases={'profile-hub':'profile','tree':'intelligence-tree','public-ai-agent':'ai-agent','genzBible':'bible-quiz','top':'main-content'};
