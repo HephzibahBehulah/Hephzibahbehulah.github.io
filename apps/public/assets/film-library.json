@@ -1,0 +1,626 @@
+{
+  "version": 1,
+  "brands": [
+    {
+      "id": "Elektroniker",
+      "slug": "elektroniker",
+      "icon": "⚡",
+      "color": "#22d3ee",
+      "tagline": "Engineering the possibilities."
+    },
+    {
+      "id": "Trading",
+      "slug": "trading",
+      "icon": "📈",
+      "color": "#63d297",
+      "tagline": "A new perspective on markets."
+    },
+    {
+      "id": "AI",
+      "slug": "ai",
+      "icon": "🤖",
+      "color": "#a78bfa",
+      "tagline": "Curiosity, amplified."
+    },
+    {
+      "id": "Evangelist",
+      "slug": "evangelist",
+      "icon": "✝️",
+      "color": "#d4af37",
+      "tagline": "Faith opens new perspectives."
+    },
+    {
+      "id": "Politics",
+      "slug": "politics",
+      "icon": "🏛️",
+      "color": "#fb923c",
+      "tagline": "Ideas that shape our world."
+    }
+  ],
+  "films": [
+    {
+      "id": "company-film",
+      "title": "Five worlds. One company.",
+      "brand": "Company",
+      "kind": "company",
+      "status": "available",
+      "src": "/assets/showroom/company-feature.mp4",
+      "poster": "/assets/showroom/company-opening.jpg",
+      "captions": "/assets/showroom/company-feature.en.vtt",
+      "duration": 44.71,
+      "story": [
+        "Faith, innovation, intelligence and leadership.",
+        "Five fields of work, one place to explore them.",
+        "Discover Elektroniker, Trading, AI, Evangelist and Politics."
+      ],
+      "description": "The company film. Five perspectives, connected through practical ideas.",
+      "destination": "/about"
+    },
+    {
+      "id": "brand-elektroniker",
+      "title": "Elektroniker",
+      "brand": "Elektroniker",
+      "kind": "brand",
+      "status": "available",
+      "src": "/assets/film-campaigns/brand-elektroniker.mp4",
+      "poster": "/assets/film-campaigns/brand-elektroniker.jpg",
+      "captions": "/assets/film-campaigns/brand-elektroniker.en.vtt",
+      "duration": 14,
+      "story": [
+        "Engineering the possibilities.",
+        "Design. Simulate. Discover.",
+        "Explore Elektroniker at Hephzibah Behulah."
+      ],
+      "description": "Engineering the possibilities.",
+      "destination": "/brands/elektroniker",
+      "source": "apps/public/assets/showroom/elektroniker-trailer.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "3e2f61926fc0fbc4927efad2f91c11128882cef86ce180095577c120af7e5923"
+    },
+    {
+      "id": "brand-trading",
+      "title": "Trading",
+      "brand": "Trading",
+      "kind": "brand",
+      "status": "coming-soon",
+      "src": "/assets/film-campaigns/brand-trading.mp4",
+      "poster": "/assets/film-campaigns/brand-trading.jpg",
+      "captions": "/assets/film-campaigns/brand-trading.en.vtt",
+      "duration": 10,
+      "story": [
+        "A new perspective on markets.",
+        "Brand campaigns are coming soon.",
+        "COMING SOON"
+      ],
+      "description": "A new perspective on markets.",
+      "destination": "/brands/trading",
+      "source": "apps/public/assets/showroom/trading-trailer.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "699c7147b99d3ebd7c3d53f0f511909c5e87bae7bf3347c74efc682eddbe66b7"
+    },
+    {
+      "id": "brand-ai",
+      "title": "AI",
+      "brand": "AI",
+      "kind": "brand",
+      "status": "available",
+      "src": "/assets/film-campaigns/brand-ai.mp4",
+      "poster": "/assets/film-campaigns/brand-ai.jpg",
+      "captions": "/assets/film-campaigns/brand-ai.en.vtt",
+      "duration": 14,
+      "story": [
+        "Curiosity, amplified.",
+        "Practical tools. New perspectives.",
+        "Explore AI at Hephzibah Behulah."
+      ],
+      "description": "Curiosity, amplified.",
+      "destination": "/brands/ai",
+      "source": "apps/public/assets/showroom/ai-trailer.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "fe5d4881694486d3d22ca8955f8ddde1f50e3c74ccb731dbec292d895faae031"
+    },
+    {
+      "id": "brand-evangelist",
+      "title": "Evangelist",
+      "brand": "Evangelist",
+      "kind": "brand",
+      "status": "available",
+      "src": "/assets/film-campaigns/brand-evangelist.mp4",
+      "poster": "/assets/film-campaigns/brand-evangelist.jpg",
+      "captions": "/assets/film-campaigns/brand-evangelist.en.vtt",
+      "duration": 14,
+      "story": [
+        "Faith opens new perspectives.",
+        "Read. Reflect. Explore.",
+        "Explore Evangelist at Hephzibah Behulah."
+      ],
+      "description": "Faith opens new perspectives.",
+      "destination": "/brands/evangelist",
+      "source": "apps/public/assets/showroom/evangelist-trailer.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "11ee8ba67fb9885884d4a68392bd9d7bc5e1e9c6f4ba249694266d8555e40354"
+    },
+    {
+      "id": "brand-politics",
+      "title": "Politics",
+      "brand": "Politics",
+      "kind": "brand",
+      "status": "coming-soon",
+      "src": "/assets/film-campaigns/brand-politics.mp4",
+      "poster": "/assets/film-campaigns/brand-politics.jpg",
+      "captions": "/assets/film-campaigns/brand-politics.en.vtt",
+      "duration": 10,
+      "story": [
+        "Ideas that shape our world.",
+        "Brand campaigns are coming soon.",
+        "COMING SOON"
+      ],
+      "description": "Ideas that shape our world.",
+      "destination": "/brands/politics",
+      "source": "apps/public/assets/showroom/politics-trailer.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "95d5f1515128ca99297c616d0b6c9c0f7f7efe1cefc4c12a68c6b34609195691"
+    },
+    {
+      "id": "product-adigunsps",
+      "title": "AdigunSPs",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigunsps.mp4",
+      "poster": "/assets/film-campaigns/product-adigunsps.jpg",
+      "captions": "/assets/film-campaigns/product-adigunsps.en.vtt",
+      "duration": 14,
+      "story": [
+        "Logic becomes action.",
+        "Build ladder logic.",
+        "Explore scan-by-scan simulation."
+      ],
+      "description": "Offline-first PLC learning and deterministic scan simulation with Ladder and documented language subsets.",
+      "destination": "https://adigunsps.hephzibahbehulah.com/",
+      "source": "apps/public/assets/showroom/adigunsps-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "33f05e89e94258dc70e975623d2193c2953a301c0bced7b2d33ad1a1a3fc7254",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adiguneplanai",
+      "title": "adigunEplanAI",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adiguneplanai.mp4",
+      "poster": "/assets/film-campaigns/product-adiguneplanai.jpg",
+      "captions": "/assets/film-campaigns/product-adiguneplanai.en.vtt",
+      "duration": 14,
+      "story": [
+        "Clarity in every connection.",
+        "Explore electrical drawings.",
+        "Open the CAD workspace."
+      ],
+      "description": "Electrical CAD workspace for viewing and working with engineering drawings.",
+      "destination": "https://adiguneplanai.hephzibahbehulah.com/",
+      "source": "apps/public/assets/showroom/adiguneplanai-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "36bf0e4ed4fcd2e635941eb6663ae93192fd2ffcac8668326b09658bc545d87b",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adigunsimulator",
+      "title": "AdigunSimulator",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigunsimulator.mp4",
+      "poster": "/assets/film-campaigns/product-adigunsimulator.jpg",
+      "captions": "/assets/film-campaigns/product-adigunsimulator.en.vtt",
+      "duration": 14,
+      "story": [
+        "Ideas you can test.",
+        "Circuit. Breadboard. PCB.",
+        "Explore supported circuit models."
+      ],
+      "description": "Local-first breadboard, schematic and PCB workspace with documented circuit analysis.",
+      "destination": "https://adigunsimulator.hephzibahbehulah.com/",
+      "source": "apps/public/assets/showroom/adigunsimulator-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "49d83345b2366093c0d216bfbc47dd8e45bd3206b80795b48abb07d22dda8ed0",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adigunlightdesign",
+      "title": "AdigunLightDesign",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigunlightdesign.mp4",
+      "poster": "/assets/film-campaigns/product-adigunlightdesign.jpg",
+      "captions": "/assets/film-campaigns/product-adigunlightdesign.en.vtt",
+      "duration": 14,
+      "story": [
+        "Light shapes the experience.",
+        "Colour, cues and fixtures.",
+        "Explore your lighting studio."
+      ],
+      "description": "Lighting design studio with color palettes, 3D preview, fixture and DMX controls, cue timelines, and exports.",
+      "destination": "https://adigunlightdesign.hephzibahbehulah.com/",
+      "source": "apps/public/assets/showroom/adigunlightdesign-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "497f13e5e8439beaff9b1440e509332951f3b1c92ab2d1834a73520db6b22f39",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adiguncabinlighting",
+      "title": "AdigunCabinLighting",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adiguncabinlighting.mp4",
+      "poster": "/assets/film-campaigns/product-adiguncabinlighting.jpg",
+      "captions": "/assets/film-campaigns/product-adiguncabinlighting.en.vtt",
+      "duration": 14,
+      "story": [
+        "Shape the cabin around the moment.",
+        "Create considered RGBW scenes.",
+        "Enter the lighting studio."
+      ],
+      "description": "Shape the cabin around the moment. Design considered RGBW lighting scenes for cabin environments.",
+      "destination": "https://adiguncabinlighting.hephzibahbehulah.com/studio",
+      "source": "apps/public/assets/showroom/adiguncabinlighting-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "30ccb8154595c57b682840fbcb812ee173a98e31b0337ef6706d49fcd4d407bb",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adigunelectrocad",
+      "title": "AdigunElectroCAD",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigunelectrocad.mp4",
+      "poster": "/assets/film-campaigns/product-adigunelectrocad.jpg",
+      "captions": "/assets/film-campaigns/product-adigunelectrocad.en.vtt",
+      "duration": 14,
+      "story": [
+        "From symbol to system.",
+        "Arrange and connect components.",
+        "Explore electrical design."
+      ],
+      "description": "IEC-oriented electrical design workspace with a component library, schematic tools, simulation controls and Adigun BOT.",
+      "destination": "https://adigunelectrocad.hephzibahbehulah.com/",
+      "source": "apps/public/assets/showroom/adigunelectrocad-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "289e1f63866470e798df27a9efc55cc3c3263497758d67c349505e8d268bb7f0",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adigunpowerlab",
+      "title": "AdigunPowerLab",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigunpowerlab.mp4",
+      "poster": "/assets/film-campaigns/product-adigunpowerlab.jpg",
+      "captions": "/assets/film-campaigns/product-adigunpowerlab.en.vtt",
+      "duration": 14,
+      "story": [
+        "Follow the current.",
+        "Explore the journey of electricity.",
+        "Try POWERGRID in AdigunPowerLab."
+      ],
+      "description": "Local-first engineering workspace for explainable load studies, energy planning, 51 worksheets, estimates and printable bills.",
+      "destination": "https://adigunpowerlab.hephzibahbehulah.com/#POWERGRID",
+      "source": "apps/public/assets/showroom/powergrid-ad.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "b1f20e9215f6629098a8f0712de6b46caa5fe7ce03b618c9e6562161503b3a56",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adigunaiautocad",
+      "title": "AdigunAiAutoCad",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigunaiautocad.mp4",
+      "poster": "/assets/film-campaigns/product-adigunaiautocad.jpg",
+      "captions": "/assets/film-campaigns/product-adigunaiautocad.en.vtt",
+      "duration": 14,
+      "story": [
+        "A clearer design language.",
+        "Explore authored engineering examples.",
+        "Open the design workspace."
+      ],
+      "description": "Electrical CAD workspace with authored engineering example sheets and a native example project.",
+      "destination": "https://adigunaiautocad.hephzibahbehulah.com/",
+      "source": "apps/public/assets/showroom/adigunaiautocad-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "1d0cd29f68560a608635c32fb927188091bb289ad0199fac0220ebff9179ddc4",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adiguntokencalculator",
+      "title": "AdigunTokenCalculator",
+      "brand": "AI",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adiguntokencalculator.mp4",
+      "poster": "/assets/film-campaigns/product-adiguntokencalculator.jpg",
+      "captions": "/assets/film-campaigns/product-adiguntokencalculator.en.vtt",
+      "duration": 14,
+      "story": [
+        "Make numbers work for you.",
+        "Tokens, tools and everyday calculations.",
+        "Explore your calculators."
+      ],
+      "description": "A browser-side suite of 39 token, everyday, health-estimate and developer calculators in English, German, Yoruba and Nigerian Pidgin.",
+      "destination": "https://adiguntokencalculator.hephzibahbehulah.com/",
+      "source": "apps/public/assets/showroom/adiguntokencalculator-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "a8f8881b86b2ab742ae2be47462825259ee031a1ba7ebd368d7ce25a05ddd45d",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adigunoscilloscope",
+      "title": "AdigunOscilloscope",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "coming-soon",
+      "src": "/assets/film-campaigns/product-adigunoscilloscope.mp4",
+      "poster": "/assets/film-campaigns/product-adigunoscilloscope.jpg",
+      "captions": "/assets/film-campaigns/product-adigunoscilloscope.en.vtt",
+      "duration": 10,
+      "story": [
+        "AdigunOscilloscope",
+        "Product film coming soon.",
+        "Discover more from Hephzibah Behulah."
+      ],
+      "description": "Visit the AdigunOscilloscope project page.",
+      "destination": "https://adigunoscilloscope.hephzibahbehulah.com/",
+      "source": "apps/public/assets/showroom/adigunoscilloscope-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "8acb8cfc48bf4b7d85b78dd36b278f0b180a4139be9bec2b263404e562abcd2a",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adigunfreedoceditor",
+      "title": "Adigun FreeDocEditor",
+      "brand": "Company-wide utility",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigunfreedoceditor.mp4",
+      "poster": "/assets/film-campaigns/product-adigunfreedoceditor.jpg",
+      "captions": "/assets/film-campaigns/product-adigunfreedoceditor.en.vtt",
+      "duration": 14,
+      "story": [
+        "Your words. Your workspace.",
+        "Create and export documents.",
+        "Make space for your next idea."
+      ],
+      "description": "Browser-based document workspace with local saving, common document imports, PDF viewing and local export.",
+      "destination": "https://adigunfreedoceditor.hephzibahbehulah.com/",
+      "source": "apps/public/assets/showroom/adigun-freedoceditor-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "64954d5bb4f38aa2aafe9978ac3b1decaaddfbaea5841f569b43301363d4aac4",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adigungamesbank",
+      "title": "Adigun GamesBank",
+      "brand": "Cross-brand game collection",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigungamesbank.mp4",
+      "poster": "/assets/film-campaigns/product-adigungamesbank.jpg",
+      "captions": "/assets/film-campaigns/product-adigungamesbank.en.vtt",
+      "duration": 14,
+      "story": [
+        "Learn through play.",
+        "Explore challenges and games.",
+        "Choose your next challenge."
+      ],
+      "description": "Browser-game collection featuring electrical commissioning, World Football and AI Arena.",
+      "destination": "https://adigungamesbank.hephzibahbehulah.com/",
+      "source": "apps/public/assets/showroom/adigun-gamesbank-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "ac491b3fc2711cd86dd4e9bccec6cff006cf7bcc5de09596802aa7a98e71f28e",
+      "relatedBrands": [
+        "Elektroniker",
+        "AI"
+      ]
+    },
+    {
+      "id": "product-cyberlearning",
+      "title": "Cyber Learning",
+      "brand": "AI",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-cyberlearning.mp4",
+      "poster": "/assets/film-campaigns/product-cyberlearning.jpg",
+      "captions": "/assets/film-campaigns/product-cyberlearning.en.vtt",
+      "duration": 14,
+      "story": [
+        "Curiosity meets cyber defence.",
+        "Cases, labs and learning paths.",
+        "Enter Cyber Learning."
+      ],
+      "description": "Cybersecurity learning environment with case exercises, network/PLC labs, quizzes, games and resources.",
+      "destination": "https://cyber.hephzibahbehulah.com/",
+      "source": "apps/public/assets/showroom/cyber-learning-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "e933f700fdd9337bc0099702495a398d55ee8a18016dea287b30de24ed989961",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adigunbible",
+      "title": "AdigunBible",
+      "brand": "Evangelist",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigunbible.mp4",
+      "poster": "/assets/film-campaigns/product-adigunbible.jpg",
+      "captions": "/assets/film-campaigns/product-adigunbible.en.vtt",
+      "duration": 14,
+      "story": [
+        "Read. Reflect. Rediscover.",
+        "Scripture for a new generation.",
+        "Open AdigunBible."
+      ],
+      "description": "An original Bible edition written for a new generation.",
+      "destination": "https://adigunbible.hephzibahbehulah.com/",
+      "source": "apps/public/assets/showroom/adigunbible-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "d294b5b2fa3f06d4ec6f3295ebd4e0358845776721ea558c75cd78f378447ba4",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adigunaibible",
+      "title": "Adigun-AiBible",
+      "brand": "Evangelist",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigunaibible.mp4",
+      "poster": "/assets/film-campaigns/product-adigunaibible.jpg",
+      "captions": "/assets/film-campaigns/product-adigunaibible.en.vtt",
+      "duration": 14,
+      "story": [
+        "Make room for deeper study.",
+        "Compare passages and editions.",
+        "Explore Scripture with Adigun-AiBible."
+      ],
+      "description": "Scripture study app with 29 named text editions across 18 source languages, passage comparison, local study, and a word-and-phrase concordance.",
+      "destination": "https://adigun-aibible.hephzibahbehulah.com/",
+      "source": "apps/public/assets/showroom/adigun-aibible-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "07d643f2a51d16ba2aedf68ec179eff2a91e585a8a3b107e54dcf36caa59a7a3",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adiguncyberspace",
+      "title": "AdigunCyberSpace",
+      "brand": "AI",
+      "kind": "product",
+      "status": "coming-soon",
+      "src": "/assets/film-campaigns/product-adiguncyberspace.mp4",
+      "poster": "/assets/film-campaigns/product-adiguncyberspace.jpg",
+      "captions": "/assets/film-campaigns/product-adiguncyberspace.en.vtt",
+      "duration": 10,
+      "story": [
+        "AdigunCyberSpace",
+        "Product film coming soon.",
+        "Discover more from Hephzibah Behulah."
+      ],
+      "description": "Cyber Systems Lab with an interactive systems map, simulated terminal, synthetic cyber range and learning arcade.",
+      "destination": "",
+      "source": "apps/public/assets/showroom/adiguncyberspace-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "34cfa0c1d6d076c47771776ae450ebf4ffabece47b7e343337bc855e90652356",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adigunmachinelearning",
+      "title": "AdigunMachineLearning",
+      "brand": "AI",
+      "kind": "product",
+      "status": "coming-soon",
+      "src": "/assets/film-campaigns/product-adigunmachinelearning.mp4",
+      "poster": "/assets/film-campaigns/product-adigunmachinelearning.jpg",
+      "captions": "/assets/film-campaigns/product-adigunmachinelearning.en.vtt",
+      "duration": 10,
+      "story": [
+        "AdigunMachineLearning",
+        "Product film coming soon.",
+        "Discover more from Hephzibah Behulah."
+      ],
+      "description": "",
+      "destination": "",
+      "source": "apps/public/assets/showroom/adigunmachinelearning-film.mp4",
+      "sourceKind": "existing-film",
+      "sha256": "9928253e50ba4b16a25b4d3d629892674daa3b6130115dcbe5b1dff43684e079",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adigundrawsheet",
+      "title": "AdigunDrawSheet",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigundrawsheet.mp4",
+      "poster": "/assets/film-campaigns/product-adigundrawsheet.jpg",
+      "captions": "/assets/film-campaigns/product-adigundrawsheet.en.vtt",
+      "duration": 14,
+      "story": [
+        "Make the connections visible.",
+        "Map systems, workflows and decisions.",
+        "Open Diagram Studio."
+      ],
+      "description": "Map systems, workflows, and decisions in Diagram Studio.",
+      "destination": "https://adigundrawsheet.hephzibahbehulah.com/",
+      "source": "apps/public/assets/product-captures/live/adigundrawsheet.webp",
+      "sourceKind": "capture",
+      "sha256": "f9514897b6bae624e0a167835d6429523435704422f83e9062b339a75f26505b",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adiguniot",
+      "title": "AdigunIoT",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adiguniot.mp4",
+      "poster": "/assets/film-campaigns/product-adiguniot.jpg",
+      "captions": "/assets/film-campaigns/product-adiguniot.en.vtt",
+      "duration": 14,
+      "story": [
+        "Connect your next idea.",
+        "Explore projects and collections.",
+        "Find your next engineering project."
+      ],
+      "description": "Browse the AdigunIoT portfolio and open interactive engineering and learning projects.",
+      "destination": "https://adiguniot.hephzibahbehulah.com/",
+      "source": "apps/public/assets/product-captures/live/adiguniot.webp",
+      "sourceKind": "capture",
+      "sha256": "f7a301362be92c9f658b5f89d3a33a0bdd6cf1a3bddd502bb5ecd6efc9bfd7f1",
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adigunmultieditor",
+      "title": "AdigunMultiEditor",
+      "brand": "AI",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigunmultieditor.mp4",
+      "poster": "/assets/film-campaigns/product-adigunmultieditor.jpg",
+      "captions": "/assets/film-campaigns/product-adigunmultieditor.en.vtt",
+      "duration": 14,
+      "story": [
+        "One studio. Many ways to build.",
+        "Schematics and network diagrams.",
+        "Explore your design studio."
+      ],
+      "description": "Draw electrical schematics, wire PLC inputs, and map networks in the studio.",
+      "destination": "https://adigunmultieditor.hephzibahbehulah.com/",
+      "source": "apps/public/assets/product-captures/live/adigunmultieditor.webp",
+      "sourceKind": "capture",
+      "sha256": "62e3b4ef68adadbb308ceaf768c82be602475cae5d503adfb550c36ccf1484ff",
+      "relatedBrands": []
+    },
+    {
+      "id": "powergrid-walkthrough",
+      "title": "Why the grid steps up voltage",
+      "brand": "Elektroniker",
+      "kind": "story",
+      "status": "available",
+      "src": "/assets/showroom/powergrid-walkthrough.mp4",
+      "poster": "/assets/showroom/powergrid-walkthrough.jpg",
+      "captions": "/assets/showroom/powergrid-walkthrough.en.vtt",
+      "duration": 48,
+      "story": [
+        "Follow the same 5 MW through a three-phase line at three voltages.",
+        "See how current and resistive losses change."
+      ],
+      "description": "A narrated POWERGRID experiment.",
+      "destination": "/#powergrid-experiment"
+    }
+  ],
+  "provenance": "Campaign edits use existing repository-owned films and product captures, original typography/graphics and a locally synthesized electronic score. Coming-soon campaigns are teasers, not demonstrations of released functionality."
+}
