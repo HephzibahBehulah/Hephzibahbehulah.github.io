@@ -43,6 +43,11 @@
     description.textContent = product.desc;
     card.append(title, description);
 
+    const filmLink = document.createElement('a');
+    filmLink.href = '/films#product-' + product.name.toLowerCase().replace(/[^a-z0-9]/g, '');
+    filmLink.textContent = 'Watch product campaign';
+    card.append(filmLink);
+
     if (product.name === 'AdigunPowerLab') {
       const experiment = document.createElement('a');
       experiment.href = '/#powergrid-experiment';

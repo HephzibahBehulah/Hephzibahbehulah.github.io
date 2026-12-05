@@ -1,0 +1,59 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import path from 'node:path';
+import {createHash} from 'node:crypto';
+const root=path.resolve(import.meta.dirname,'..');
+const read=name=>fs.readFileSync(path.join(root,name),'utf8');
+const library=JSON.parse(read('apps/public/assets/film-library.json'));
+const key=name=>name.toLowerCase().replace(/[^a-z0-9]/g,'');
+test('film library covers every public product and all five brands once',()=>{
+ const context={window:{}};vm.runInNewContext(read('apps/public/assets/phase0-public-catalog.js'),context);
+ const approved=JSON.parse(read('platform/approved-products.json')).products.filter(p=>p.status==='published');
+ const names=new Set([...context.window.HB_PHASE0_CATALOG.products,...approved].map(p=>key(p.name)));
+ const products=library.films.filter(f=>f.kind==='product');
+ assert.deepEqual(new Set(products.map(f=>key(f.title))),names);
+ assert.equal(products.length,names.size);
+ assert.equal(library.brands.length,5);
+ for(const brand of library.brands)assert.equal(library.films.filter(f=>f.kind==='brand'&&f.brand===brand.id).length,1);
+ assert.equal(new Set(library.films.map(f=>f.id)).size,library.films.length);
+ assert.equal(new Set(products.map(f=>f.src)).size,products.length);
+});
+test('every playable film, poster, caption and download exists with recorded integrity',()=>{
+ for(const film of library.films){
+  for(const key of ['src','poster','captions']){
+   assert.match(film[key],/^\/assets\/[a-zA-Z0-9/_.-]+$/);
+   const file=path.join(root,'apps/public',film[key]);assert.ok(fs.statSync(file).size>0,film.id+' '+key);
+   if(key==='src'&&film.sha256)assert.equal(createHash('sha256').update(fs.readFileSync(file)).digest('hex'),film.sha256);
+   if(key==='captions')assert.match(fs.readFileSync(file,'utf8'),/^WEBVTT/);
+  }
+  assert.ok(film.duration>0);
+  if(film.destination)assert.ok(film.destination.startsWith('/')||new URL(film.destination).protocol==='https:');
+  if(film.status==='coming-soon')assert.match(film.story.join(' '),/coming soon/i);
+  if(film.demonstration)assert.ok(film.demonstration.completed&&film.demonstration.visibleCursor&&film.demonstration.steps.length>=3);
+ }
+});
+test('film page presents videos and downloads without transcript panels',()=>{
+ const page=read('apps/public/films.html'),script=read('apps/public/assets/film-library.js');
+ assert.doesNotMatch(page,/<details|Read the (transcript|story)|Narrated|screeningStory|screeningDescription/i);
+ assert.match(page,/id="filmDownload"[^>]+download=/);
+ assert.match(script,/download\.href = film\.src/);
+ assert.match(script,/download\.download = film\.id/);
+ assert.match(page,/<video[^>]+controls[^>]+playsinline[^>]+preload="none"/);
+ assert.doesNotMatch(page,/<video[^>]+autoplay/);
+ for(const brand of library.brands)assert.doesNotMatch(read('apps/public/brand-'+brand.slug+'.html'),/Read the (transcript|visual description)/i);
+});
+test('featured player and share links resolve to the same downloadable media',()=>{
+ const film=library.films.find(f=>f.id===library.featured);assert.ok(film);
+ const page=read('apps/public/films.html');
+ assert.ok(page.includes('data-film-id="'+film.id+'"'));
+ assert.ok(page.includes('<source src="'+film.src+'"'));
+ assert.ok(page.includes('poster="'+film.poster+'"'));
+ for(const film of library.films.filter(f=>f.sha256)){
+  const captions=read('apps/public'+film.captions);
+  const times=[...captions.matchAll(/\d{2}:(\d{2}):(\d{2})\.(\d{3})/g)].map(m=>Number(m[1])*60+Number(m[2])+Number(m[3])/1000);
+  assert.ok(times.length>=2,film.id+' captions have cues');
+  for(const time of times)assert.ok(time<=film.duration+.05,film.id+' caption exceeds film');
+ }
+});

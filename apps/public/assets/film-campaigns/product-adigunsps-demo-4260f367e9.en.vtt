@@ -1,0 +1,30 @@
+WEBVTT
+
+1
+00:00:00.002 --> 00:00:04.256
+Start a new PLC learning project.
+
+2
+00:00:04.256 --> 00:00:08.402
+Choose an editable example from the library.
+
+3
+00:00:08.402 --> 00:00:12.890
+Open the first control-logic example.
+
+4
+00:00:12.890 --> 00:00:17.152
+Run the program in the educational simulator.
+
+5
+00:00:17.152 --> 00:00:23.182
+Open I/O and enable InputA.
+
+6
+00:00:23.182 --> 00:00:32.919
+Pulse InputB twice to complete the cycle.
+
+7
+00:00:32.919 --> 00:00:38.250
+The timer and counter light the cycle-complete output.
+
