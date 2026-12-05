@@ -8,7 +8,7 @@
   const status = document.querySelector('#catalog-results');
   const filter = form?.elements.brand;
   const search = form?.elements.q;
-  let products = catalog.products.filter(product => !product.teaser);
+  let products = catalog.products.filter(product => !product.teaser || product.name === 'AdigunOscilloscope');
   const productBrands = product => [product.division, ...(product.relatedDivisions || [])];
 
   if (filter) {
@@ -24,10 +24,13 @@
 
   function productCard(product) {
     const card = document.createElement('article');
-    if (product.capture) {
+    card.dataset.product = product.name;
+    const thumbnail = product.capture || product.campaignArt;
+    if (thumbnail) {
+      const media = document.createElement('div'); media.className = 'catalog-product-media';
       const image = document.createElement('img');
-      image.src = new URL(product.capture, location.origin).href;
-      image.alt = product.captureAlt || '';
+      image.src = new URL(thumbnail, location.origin).href;
+      image.alt = product.captureAlt || product.campaignArtAlt || '';
       image.loading = 'lazy';
       image.decoding = 'async';
       if (product.approvedListing) {
@@ -35,7 +38,12 @@
         image.height = 540;
         image.addEventListener('error', () => image.remove(), { once: true });
       }
-      card.append(image);
+      image.width = 960; image.height = 540;
+      media.append(image);
+      if (product.teaser) {
+        const badge = document.createElement('span'); badge.className = 'catalog-coming-soon'; badge.textContent = 'Coming soon'; media.append(badge);
+      }
+      card.append(media);
     }
     const title = document.createElement('h2');
     title.textContent = product.name;

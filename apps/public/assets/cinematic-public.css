@@ -197,3 +197,7 @@
 @media (max-width: 640px) {
   .cinema-preview video { aspect-ratio: 4 / 5; }
 }
+
+.cinema-cards .catalog-product-media { position:relative; width:100%; aspect-ratio:16/9; overflow:hidden; border-radius:10px; background:#07111d; }
+.cinema-cards .catalog-product-media img { width:100%; height:100%; object-fit:contain; }
+.cinema-cards .catalog-coming-soon { position:absolute; left:12px; bottom:12px; padding:6px 12px; border:1px solid #22d3ee; border-radius:6px; background:#07111df2; color:#f8fafc; font:700 13px/1.5 system-ui,sans-serif; }
