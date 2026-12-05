@@ -6,7 +6,7 @@ const home=read('apps/public/index.html'),profile=read('apps/public/profile-tool
 test('homepage retains all learning-tool controls while removing the repository feed',()=>{
  const controls=['profile-hub','tree','intelTree','resetTree','nodeInfo','public-ai-agent','aiInput','aiSend','aiFile','aiPhoto','aiVideo','aiVoice','aiRecord','aiFileInput','aiPhotoInput','aiVideoInput','aiVoiceInput','terminal','hbTerminal','hbTerminalInput','hbTerminalOutput','genzBible','quizNext','quizOptions','quizQuestion','quizFeedback','quizShowAnswer'];
  for(const id of controls)assert.ok(home.includes('id="'+id+'"'),'Retain learning control '+id);
- for(const script of ['adigun-renderer','adigun-memory','adigun-agent','ai-lab','terminal','terminal-expansion'])assert.ok(home.includes('/js/'+script+'.js'),script+' engine retained');
+ for(const script of ['adigun-renderer','adigun-memory','ai-lab','terminal','terminal-expansion'])assert.ok(home.includes('/js/'+script+'.js'),script+' engine retained');
 });
 test('homepage menus resolve to real unique sections without a product or film catalog',()=>{
  const ids=[...home.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(ids).size,ids.length,'unique IDs');
@@ -31,3 +31,5 @@ test('legacy profile address forwards to the real homepage without loading the o
 });
 
 test('homepage ships a standalone public Bible quiz',()=>{assert.ok(home.includes('/assets/home-bible-quiz.js'));assert.ok(!home.includes('/js/intelligence-core.js'));});
+
+test('homepage AI sends the public gateway text message contract',()=>{assert.ok(home.includes('/assets/home-adigun-agent.js'));const agent=fs.readFileSync(new URL('../apps/public/assets/home-adigun-agent.js',import.meta.url),'utf8');assert.ok(agent.includes('content:userText'));});
