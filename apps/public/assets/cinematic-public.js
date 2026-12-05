@@ -42,7 +42,7 @@
   function setMenu(open) {
     menuToggle.setAttribute('aria-expanded', String(open));
     menu.toggleAttribute('data-collapsed', mobile.matches && !open);
-    if (!open) brands.open = false;
+    if (!open && brands) brands.open = false;
   }
 
   function setLayout() {
@@ -56,7 +56,7 @@
 
   menu.addEventListener('keydown', event => {
     if (event.key !== 'Escape') return;
-    if (brands.open) {
+    if (brands?.open) {
       brands.open = false;
       brands.querySelector('summary').focus();
     } else if (mobile.matches) {
