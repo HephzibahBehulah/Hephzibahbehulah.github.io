@@ -13,3 +13,9 @@ test('only approved company product listings are emitted', () => {
   ]});
   assert.deepEqual(result,[{name:'Example',desc:'Public product description',division:'AI',url:product.url,approvedListing:true}]);
 });
+
+test('planned products are excluded from the live homepage registry', async()=>{
+ const fs=await import('node:fs');
+ const registry=JSON.parse(fs.readFileSync(new URL('./approved-products.json',import.meta.url),'utf8'));
+ for(const product of approvedProducts(registry))assert.doesNotMatch(product.name,/Adigun(?:Oscilloscope|CyberSpace|MachineLearning)/i);
+});
