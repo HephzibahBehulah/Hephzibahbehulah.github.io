@@ -12,7 +12,7 @@
   const heading = document.getElementById('screeningTitle');
   const svg = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 5 10 7-10 7Z" fill="currentColor"/></svg>';
   let data, selected, matches = [], brand = 'All';
-  const aliases = { 'powergrid-ad': 'product-adigunpowerlab', 'brand-film': 'brand-elektroniker' };
+  const aliases = { 'brand-film': 'brand-elektroniker' };
   const make = (tag, text, className) => {
     const element = document.createElement(tag);
     if (text !== undefined) element.textContent = text;
