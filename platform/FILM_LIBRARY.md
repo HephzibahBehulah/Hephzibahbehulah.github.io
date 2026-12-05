@@ -2,7 +2,9 @@
 
 The public `/films` route is a video-first library. The shared company header,
 footer, clean route handling, language/theme controls and account entry stay in
-place. The page has a single native video player, brand/search/type filters,
+place. Each card has its own native video player with controls and captions. Playing
+a card keeps the viewport in place and pauses every other film. The page has
+brand/search/type filters,
 shareable hash URLs, native captions, keyboard controls and same-origin MP4
 video downloads. No transcript panels or paragraphs explaining the film appear.
 

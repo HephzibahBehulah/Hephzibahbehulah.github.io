@@ -10,7 +10,6 @@
   const status = document.getElementById('filmResults');
   const tabs = document.getElementById('filmBrands');
   const heading = document.getElementById('screeningTitle');
-  const svg = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 5 10 7-10 7Z" fill="currentColor"/></svg>';
   let data, selected, matches = [], brand = 'All';
   const aliases = { 'brand-film': 'brand-elektroniker' };
   const make = (tag, text, className) => {
@@ -38,9 +37,9 @@
   }
   function related(film, id) { return film.brand === id || (film.relatedBrands || []).includes(id); }
   function setSelectedCards() {
-    for (const button of library.querySelectorAll('[data-film]')) button.setAttribute('aria-pressed', String(button.dataset.film === selected?.id));
+    for (const video of library.querySelectorAll('[data-film]')) video.classList.toggle('film-card-selected', video.dataset.film === selected?.id);
   }
-  function select(film, { play = false, focus = false, write = false } = {}) {
+  function select(film, { play = false, write = false } = {}) {
     if (!film) return;
     const changed = selected?.id !== film.id;
     if (changed) {
@@ -82,23 +81,23 @@
     if (play) {
       player.play().then(() => { message.textContent = film.status === 'coming-soon' ? 'Playing the coming-soon teaser.' : 'Playing ' + film.title; }).catch(() => { message.textContent = 'Press Play on the video to begin.'; });
     }
-    if (focus) {
-      document.getElementById('screening-room').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
-      heading.focus({ preventScroll: true });
-    }
+
   }
   function card(film, brandData) {
     const article = make('article', undefined, 'film-card');
     article.style.setProperty('--film-accent', brandData?.color || '#d4af37');
-    const watch = make('button', undefined, 'film-card-watch');
-    watch.type = 'button'; watch.dataset.film = film.id;
-    watch.setAttribute('aria-label', 'Watch ' + film.title + (film.status === 'coming-soon' ? ' coming-soon teaser' : ' campaign'));
-    watch.setAttribute('aria-pressed', String(selected?.id === film.id));
-    const image = make('img'); image.src = film.poster; image.alt = ''; image.width = 1280; image.height = 720; image.loading = 'lazy'; image.decoding = 'async';
-    watch.append(image);
-    const play = make('span', undefined, 'film-card-play'); play.innerHTML = svg; watch.append(play);
-    watch.append(make('span', duration(film), 'film-card-duration'));
-    watch.addEventListener('click', () => select(film, { play: true, focus: true, write: true }));
+    const watch = make('video', undefined, 'film-card-video');
+    watch.dataset.film = film.id;
+    watch.controls = true; watch.playsInline = true; watch.preload = 'none';
+    watch.poster = film.poster; watch.width = 1280; watch.height = 720;
+    watch.setAttribute('aria-label', film.title + ' · ' + label(film));
+    const source = make('source'); source.src = film.src; source.type = 'video/mp4';
+    watch.append(source);
+    if (film.captions) {
+      const track = make('track'); track.kind = 'captions'; track.src = film.captions;
+      track.srclang = 'en'; track.label = 'English'; watch.append(track);
+    }
+    watch.addEventListener('play', () => writeURL(film.id));
     const info = make('div', undefined, 'film-card-info');
     info.append(make('span', film.status === 'coming-soon' ? 'Coming soon' : film.brand, 'film-eyebrow'), make('h3', film.title));
     const actions = make('div', undefined, 'film-card-actions');
@@ -140,6 +139,7 @@
       grid.append(...films.map(film => card(film, item))); section.append(grid);
       sections.push(section);
     }
+    for (const video of library.querySelectorAll('video')) video.pause();
     library.replaceChildren(...sections);
     document.getElementById('filmEmpty').hidden = matches.length > 0;
     status.textContent = matches.length + (matches.length === 1 ? ' unique film' : ' unique films') + (brand === 'All' ? ' across the company' : ' in this collection');
@@ -149,7 +149,11 @@
     readFilters(); render();
     let id;
     try { id = decodeURIComponent(location.hash.slice(1)); } catch { id = ''; }
-    select(data.films.find(film => film.id === (aliases[id] || id)) || data.films.find(film => film.id === data.featured) || data.films[0]);
+    const film = data.films.find(film => film.id === (aliases[id] || id));
+    const inline = film && [...library.querySelectorAll('video[data-film]')].find(video => video.dataset.film === film.id);
+    select(data.films.find(item => item.id === data.featured) || data.films[0]);
+    if (inline) inline.scrollIntoView({ block: 'center', behavior: 'instant' });
+
   }
   form.addEventListener('submit', event => { event.preventDefault(); if (!data) return; writeURL(); render(); });
   kind.addEventListener('change', () => { if (!data) return; writeURL(); render(); });
@@ -175,7 +179,14 @@
   player.addEventListener('error', () => { message.textContent = 'This film could not load. Check your connection and choose Retry.'; document.getElementById('filmRetry').hidden = false; });
   document.getElementById('filmRetry').addEventListener('click', event => { player.load(); event.currentTarget.hidden = true; message.textContent = 'Retrying the selected film. Press Play when it is ready.'; });
   player.addEventListener('loadeddata', () => { document.getElementById('filmRetry').hidden = true; });
-  document.addEventListener('visibilitychange', () => { if (document.hidden) player.pause(); });
+  // Native players stay in their cards. Only one film produces sound at a time.
+  stage.addEventListener('play', event => {
+    if (!(event.target instanceof HTMLVideoElement)) return;
+    for (const video of stage.querySelectorAll('video')) if (video !== event.target) video.pause();
+  }, true);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) for (const video of stage.querySelectorAll('video')) video.pause();
+  });
   window.addEventListener('popstate', () => { if (data) restore(); });
   window.addEventListener('hashchange', () => { if (data) restore(); });
   fetch('/assets/film-library.json').then(response => { if (!response.ok) throw Error('catalog'); return response.json(); }).then(manifest => {

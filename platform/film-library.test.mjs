@@ -57,3 +57,12 @@ test('featured player and share links resolve to the same downloadable media',()
   for(const time of times)assert.ok(time<=film.duration+.05,film.id+' caption exceeds film');
  }
 });
+test('requested product thumbnails exist, including the Oscilloscope announcement',()=>{
+ const context={window:{}};vm.runInNewContext(read('apps/public/assets/phase0-public-catalog.js'),context);
+ for(const name of ['AdigunSimulator','AdigunCabinLighting','AdigunTokenCalculator','AdigunOscilloscope']){
+  const product=context.window.HB_PHASE0_CATALOG.products.find(p=>p.name===name);assert.ok(product,name);
+  const asset=product.capture||product.campaignArt;assert.ok(asset,name+' has a thumbnail');
+  assert.ok(fs.statSync(path.join(root,'apps/public',asset)).size>0,name+' thumbnail exists');
+  if(name==='AdigunOscilloscope')assert.equal(product.teaser,true);
+ }
+});

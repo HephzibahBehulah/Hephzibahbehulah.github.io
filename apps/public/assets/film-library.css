@@ -135,3 +135,6 @@ html[data-theme="light"] .film-main .film-eyebrow { color: var(--muted, #53647b)
 .film-main .film-screen-meta{margin:8px 0}
 .film-main .film-screen-actions{padding-top:0}
 .film-main .film-screen-info{padding-inline:16px}
+
+.film-main .film-card-video { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:contain; background:#030811; border:1px solid var(--line); border-radius:14px; }
+.film-main .film-card-video:focus-visible { outline:2px solid var(--film-accent); outline-offset:4px; }
