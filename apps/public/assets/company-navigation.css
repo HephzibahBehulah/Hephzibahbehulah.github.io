@@ -7,6 +7,8 @@ body > .cinema-header { position: sticky; top: 0; z-index: 1000; width: 100%; ma
 .cinema-header .cinema-header-inner { display: flex; flex-wrap: nowrap; width: calc(100% - 32px); max-width: 1800px; min-height: 76px; gap: 16px; padding: 8px 0; }
 .cinema-header .brand { flex: 0 0 auto; margin: 0; }
 .cinema-header .brand-home { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.cinema-header a { text-decoration: none; }
+.cinema-header a:hover { text-decoration: underline; text-underline-offset: .3em; }
 .cinema-header .brand img { width: 56px; height: 42px; object-fit: contain; }
 .cinema-header .identity-wordmark { font-size: 15px; letter-spacing: 0; }
 .company-brand-line { display: flex; align-items: center; gap: 7px; white-space: nowrap; font: 600 13px/1.5 system-ui,sans-serif; }
@@ -29,7 +31,8 @@ body .footer-brand-copy { display: grid; gap: 4px; min-width: 0; }
 body .footer .company-brand-line { font-size: 12px; flex-wrap: nowrap; max-width: 100%; overflow-x: auto; }
 body .footer-links { display: flex; gap: 4px 16px; flex-wrap: wrap; min-width: 0; }
 body .footer-links a { display: inline-flex; align-items: center; min-height: 44px; }
-body .footer a { color: inherit; }
+body .footer a { color: inherit; text-decoration: none; }
+body .footer a:hover { text-decoration: underline; text-underline-offset: .3em; }
 body .footer-copyright { font-size: 12px; }
 html[data-theme="light"] .cinema-header { background: #f8fafc; color: #122439; }
 html[data-theme="light"] .cinema-header :is(.cinema-menu,.site-language,.site-theme,.account-indicator,.cinema-menu-toggle) { background: #f0f5fa; color: #122439; border-color: #9aafc4; }
@@ -46,6 +49,9 @@ html[data-theme="light"] .hero.cinema-opening .hero-copy > .cinema-signature { c
 .cinema-filters label { max-width: 100%; }
 .cinema-feature video { max-width: 100%; }
 .cinema-cards a { overflow-wrap: anywhere; }
+html[data-hb-company-shell] body .button.primary { color: #fff !important; }
+.cinema-page .cinema-lead { color: var(--muted, #aebbd0); }
+.cinema-page .cinema-cards article, .cinema-page .cinema-ecosystem-branches details { background: var(--panel, #111d30); color: var(--text, #f8fafc); }
 /* Fieldset legends have intrinsic widths in Safari unless explicitly bounded. */
 [data-hb-company-shell] fieldset { min-inline-size: 0; max-width: 100%; }
 [data-hb-company-shell] legend { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
