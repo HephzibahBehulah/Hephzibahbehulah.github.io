@@ -1,0 +1,39 @@
+name: Notify company homepage
+on:
+  # Branch-based Pages builds emit this event; there is no checked-in deployment workflow.
+  page_build:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: notify-company-homepage
+  cancel-in-progress: false
+jobs:
+  notify:
+    if: >-
+      github.event_name != 'page_build' ||
+      (github.event.build.status == 'built' &&
+       github.event.repository.full_name == github.repository)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Request public product refresh
+        env:
+          # A GitHub App installation token or fine-grained PAT with Contents:write
+          # on ONLY the corporate website repo. A product GITHUB_TOKEN cannot dispatch across repos.
+          GH_TOKEN: ${{ secrets.HB_PUBLIC_CATALOG_TOKEN }}
+          PRODUCT_REPOSITORY: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::notice::Instant notifications need HB_PUBLIC_CATALOG_TOKEN. Scheduled corporate discovery remains available."
+            echo "Public metadata is configured. Instant notification credential is not configured; scheduled discovery will refresh deployed metadata." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          jq -n --arg repository "$PRODUCT_REPOSITORY" \
+            '{event_type:"public-product-deployed",client_payload:{repository:$repository}}' \
+            > "$RUNNER_TEMP/public-product-event.json"
+          gh api --method POST repos/HephzibahBehulah/Hephzibahbehulah.github.io/dispatches \
+            --input "$RUNNER_TEMP/public-product-event.json"
