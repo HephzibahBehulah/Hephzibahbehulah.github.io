@@ -19,3 +19,7 @@ The same map supplies canonical URLs and sitemaps. Literal company navigation us
 About and Contact use the shared company header/footer. Contact removes the personal email/location cards and duplicate social block, while preserving the existing email-client draft workflow. It does not send mail through a server or save form entries. Copy message includes a manual selection fallback when the clipboard is unavailable. The recipient for the existing email handoff remains in its client script; removing the visible contact cards is not email-address secrecy.
 
 Responsive verification includes Chromium and WebKit, narrow and wide viewport layouts, light/dark themes, and Android/iPhone/iPad device profiles. These are browser-engine/emulation checks, not physical-device certification. Automated route, cache, SEO and privacy regressions are covered by the platform Node tests. Browser observations and any remaining limits must be reported against the tested candidate before production publication.
+
+## Film library
+
+See [FILM_LIBRARY.md](FILM_LIBRARY.md) for recording real product workflows, verifying results, rendering uncropped downloadable advertisements and extending the video catalogue.

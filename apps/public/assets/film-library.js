@@ -19,7 +19,7 @@
     if (className) element.className = className;
     return element;
   };
-  const label = film => film.status === 'coming-soon' ? 'Coming soon · Teaser' : film.kind === 'brand' ? 'Brand campaign' : film.kind === 'product' ? 'Product campaign' : 'Studio story';
+  const label = film => film.status === 'coming-soon' ? 'Coming soon · Teaser' : film.kind === 'brand' ? 'Brand campaign' : film.kind === 'product' ? (film.demonstration ? 'Product demo' : 'Product preview') : 'Studio story';
   const duration = film => `${Math.round(film.duration)} sec`;
   function readFilters() {
     const url = new URL(location.href);
@@ -45,6 +45,7 @@
     const changed = selected?.id !== film.id;
     if (changed) {
       player.pause();
+      document.getElementById('filmRetry').hidden = true;
       player.poster = film.poster;
       player.querySelectorAll('track').forEach(track => track.remove());
       if (player.dataset.filmId !== film.id) {
@@ -62,16 +63,18 @@
       document.getElementById('screeningBrand').textContent = film.brand === 'Company' ? 'HEPHZIBAH BEHULAH' : film.brand;
       document.getElementById('screeningType').textContent = label(film);
       document.getElementById('screeningDuration').textContent = duration(film);
-      document.getElementById('screeningDescription').textContent = film.description || (film.status === 'coming-soon' ? 'A first signal of what is next. The full product campaign is coming soon.' : 'Explore this campaign and continue into the work.');
-      const story = document.getElementById('screeningStory');
-      story.replaceChildren(...film.story.map(line => make('p', line)));
+      const download = document.getElementById('filmDownload');
+      download.href = film.src;
+      download.download = film.id + '.mp4';
+      download.setAttribute('aria-label', 'Download ' + film.title + ' as MP4');
+      document.getElementById('filmLinkFallback').hidden = true;
       const destination = document.getElementById('screeningDestination');
       if (film.destination) {
         destination.href = film.destination;
         destination.textContent = film.kind === 'product' ? 'Explore product' : film.kind === 'brand' ? 'Explore brand' : 'Explore the story';
         destination.hidden = false;
       } else destination.hidden = true;
-      message.textContent = film.status === 'coming-soon' ? 'Coming soon. This is a preview announcement.' : 'Ready when you are. Sound starts only when you choose Play.';
+      message.textContent = film.status === 'coming-soon' ? 'Coming soon. This is a preview announcement.' : '';
       selected = film;
       setSelectedCards();
     }
@@ -97,9 +100,14 @@
     watch.append(make('span', duration(film), 'film-card-duration'));
     watch.addEventListener('click', () => select(film, { play: true, focus: true, write: true }));
     const info = make('div', undefined, 'film-card-info');
-    info.append(make('span', label(film), 'film-eyebrow'), make('h3', film.title));
-    const detail = film.status === 'coming-soon' ? 'A first look. Full campaign coming soon.' : film.story[0];
-    info.append(make('p', detail));
+    info.append(make('span', film.status === 'coming-soon' ? 'Coming soon' : film.brand, 'film-eyebrow'), make('h3', film.title));
+    const actions = make('div', undefined, 'film-card-actions');
+    const explore = make('a', film.kind === 'product' ? 'Open product' : film.kind === 'brand' ? 'Explore brand' : 'Explore');
+    if (film.destination) { explore.href = film.destination; actions.append(explore); }
+    const download = make('a', '↓ Download');
+    download.href = film.src; download.download = film.id + '.mp4';
+    download.setAttribute('aria-label', 'Download ' + film.title + ' as MP4');
+    actions.append(download); info.append(actions);
     if (brandData && film.brand !== brandData.id) info.append(make('small', 'Shared product · ' + film.brand, 'film-shared'));
     article.append(watch, info);
     return article;
@@ -125,23 +133,11 @@
       const titleWrap = make('div');
       const title = make('h2', item.id === 'Company' ? 'Across the company' : item.icon + ' ' + item.id);
       title.id = 'collection-title-' + item.slug;
-      titleWrap.append(title, make('p', item.tagline));
+      titleWrap.append(title);
       head.append(titleWrap, make('span', films.length + (films.length === 1 ? ' film' : ' films'), 'film-collection-count'));
       section.append(head);
-      const brandFilm = films.find(film => film.kind === 'brand');
-      if (brandFilm) {
-        const showcase = make('div', undefined, 'film-brand-spotlight');
-        showcase.append(card(brandFilm, item));
-        const copy = make('div', undefined, 'film-brand-copy');
-        copy.append(make('span', brandFilm.status === 'coming-soon' ? 'ON THE HORIZON' : 'THE BRAND SIGNAL', 'film-eyebrow'), make('h3', brandFilm.story[0]), make('p', brandFilm.status === 'coming-soon' ? 'New product campaigns are on the horizon. Watch the announcement and discover the brand.' : 'A distinct perspective. Discover the brand, then explore the product campaigns below.'));
-        const link = make('a', 'Explore ' + item.id, 'film-text-link'); link.href = '/brands/' + item.slug; copy.append(link);
-        showcase.append(copy); section.append(showcase);
-      }
-      const products = films.filter(film => film !== brandFilm);
-      if (products.length) {
-        const grid = make('div', undefined, 'film-grid');
-        grid.append(...products.map(film => card(film, item))); section.append(grid);
-      }
+      const grid = make('div', undefined, 'film-grid');
+      grid.append(...films.map(film => card(film, item))); section.append(grid);
       sections.push(section);
     }
     library.replaceChildren(...sections);
@@ -153,7 +149,7 @@
     readFilters(); render();
     let id;
     try { id = decodeURIComponent(location.hash.slice(1)); } catch { id = ''; }
-    select(data.films.find(film => film.id === (aliases[id] || id)) || data.films[0]);
+    select(data.films.find(film => film.id === (aliases[id] || id)) || data.films.find(film => film.id === data.featured) || data.films[0]);
   }
   form.addEventListener('submit', event => { event.preventDefault(); if (!data) return; writeURL(); render(); });
   kind.addEventListener('change', () => { if (!data) return; writeURL(); render(); });
@@ -195,5 +191,5 @@
     document.getElementById('filmLoading').hidden = true;
     form.hidden = false; tabs.hidden = false;
     restore();
-  }).catch(() => { document.getElementById('filmLoading').textContent = 'The film library could not load. The company film above is still available; reload to try again.'; });
+  }).catch(() => { document.getElementById('filmLoading').textContent = 'The film library could not load. The featured film above is still available; reload to try again.'; });
 })();
