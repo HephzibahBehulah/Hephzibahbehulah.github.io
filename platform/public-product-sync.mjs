@@ -3,7 +3,7 @@ import {approvedProducts} from './approved-products.mjs';
 // Only these editorial fields may cross from a product into the public catalogue.
 export function productMetadata(repository, document) {
  const match=/^HephzibahBehulahHQ\/(adigun[a-z0-9-]{0,57})$/i.exec(repository||'');
- if(!match||/(?:admin|internal|preview|staging|sandbox|private|test)(?:-|$)/i.test(match[1]))return null;
+ if(!match||match[1].toLowerCase()==='adiguncontrol'||/(?:admin|internal|preview|staging|sandbox|private|test)(?:-|$)/i.test(match[1]))return null;
  const url=`https://${match[1].toLowerCase()}.hephzibahbehulah.com/`;
  if(document?.version!==1||document?.url!==url)return null;
  if(document.repository!==undefined&&(typeof document.repository!=='string'||document.repository.toLowerCase()!==repository.toLowerCase()))return null;
