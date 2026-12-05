@@ -1,0 +1,27 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+const root=path.resolve(import.meta.dirname,'..');
+const read=name=>fs.readFileSync(path.join(root,name),'utf8');
+const data=JSON.parse(read('apps/public/assets/product-discovery.json'));
+const key=name=>name.toLowerCase().replace(/[^a-z0-9]/g,'');
+const context={window:{}};vm.runInNewContext(read('apps/public/assets/phase0-public-catalog.js'),context);
+const products=new Map(context.window.HB_PHASE0_CATALOG.products.map(p=>[key(p.name),p]));
+for(const p of JSON.parse(read('platform/approved-products.json')).products.filter(p=>p.status==='published'))if(!products.has(key(p.name)))products.set(key(p.name),p);
+test('learning explorer covers every published or announced public product',()=>{
+ assert.deepEqual(new Set(Object.keys(data.products)),new Set(products.keys()));
+ assert.equal(data.version,1);
+ for(const [id,product]of products){const profile=data.products[id];assert.equal(profile.name,product.name);assert.ok(profile.headline&&profile.pitch);assert.ok(profile.skills.length>=2);}
+});
+test('learning missions reference real categories and do not invent tasks for coming-soon tools',()=>{
+ const missions=new Set(data.missions.map(m=>m.id));assert.equal(missions.size,data.missions.length);
+ for(const [id,product]of products){
+  const profile=data.products[id];assert.ok(profile.missions.length>0);
+  for(const mission of profile.missions)assert.ok(missions.has(mission),product.name+' category');
+  const available=!product.teaser&&Boolean(product.workspaceUrl||product.url);
+  assert.equal(profile.steps.length,available?3:0,product.name+' mission readiness');
+  for(const step of profile.steps)assert.ok(step.length>10);
+ }
+});

@@ -1,0 +1,389 @@
+{
+  "version": 1,
+  "missions": [
+    {
+      "id": "build",
+      "icon": "⚡",
+      "title": "Build & simulate"
+    },
+    {
+      "id": "design",
+      "icon": "✦",
+      "title": "Create & design"
+    },
+    {
+      "id": "ai",
+      "icon": "⌘",
+      "title": "Explore AI & code"
+    },
+    {
+      "id": "study",
+      "icon": "✝",
+      "title": "Study & reflect"
+    },
+    {
+      "id": "play",
+      "icon": "◈",
+      "title": "Learn through play"
+    }
+  ],
+  "products": {
+    "adigunsps": {
+      "name": "AdigunSPs",
+      "missions": [
+        "build"
+      ],
+      "headline": "Make logic come alive.",
+      "pitch": "Build PLC logic and follow each scan in an educational simulator.",
+      "skills": [
+        "Ladder logic",
+        "PLC scans",
+        "Automation"
+      ],
+      "steps": [
+        "Open an editable control example.",
+        "Change a simulated input.",
+        "Follow the ladder and inspect the output."
+      ]
+    },
+    "adiguneplanai": {
+      "name": "adigunEplanAI",
+      "missions": [
+        "design",
+        "build"
+      ],
+      "headline": "Make every connection count.",
+      "pitch": "Explore electrical drawings and develop an editable schematic.",
+      "skills": [
+        "Schematics",
+        "Connections",
+        "Electrical CAD"
+      ],
+      "steps": [
+        "Start with an editable drawing.",
+        "Inspect its components and connections.",
+        "Make a change and keep a local copy."
+      ]
+    },
+    "adigunsimulator": {
+      "name": "AdigunSimulator",
+      "missions": [
+        "build"
+      ],
+      "headline": "From a circuit to an answer.",
+      "pitch": "Explore supported circuits across schematic, breadboard and PCB views.",
+      "skills": [
+        "Circuit analysis",
+        "Netlists",
+        "Prototyping"
+      ],
+      "steps": [
+        "Choose a supported circuit example.",
+        "Change one component value.",
+        "Run the calculation and compare the readings."
+      ]
+    },
+    "adigunlightdesign": {
+      "name": "AdigunLightDesign",
+      "missions": [
+        "design"
+      ],
+      "headline": "Give your ideas a glow.",
+      "pitch": "Build colour palettes, preview virtual lighting and explore cue sequences.",
+      "skills": [
+        "Colour",
+        "Virtual DMX",
+        "Lighting cues"
+      ],
+      "steps": [
+        "Choose a lighting look.",
+        "Adjust colour or fixture intensity.",
+        "Preview a cue sequence in the studio."
+      ]
+    },
+    "adiguncabinlighting": {
+      "name": "AdigunCabinLighting",
+      "missions": [
+        "design"
+      ],
+      "headline": "Set the mood. Shape the cabin.",
+      "pitch": "Design RGBW lighting scenes in a simulated 3D cabin.",
+      "skills": [
+        "RGBW",
+        "3D preview",
+        "Scene design"
+      ],
+      "steps": [
+        "Create a project and choose a scene.",
+        "Select a zone and adjust its RGBW channels.",
+        "Apply the change and save your scene locally."
+      ]
+    },
+    "adigunelectrocad": {
+      "name": "AdigunElectroCAD",
+      "missions": [
+        "build",
+        "design"
+      ],
+      "headline": "Draw it. Then explore its behaviour.",
+      "pitch": "Arrange electrical components and explore supported simulation examples.",
+      "skills": [
+        "Electrical CAD",
+        "Motor control",
+        "Simulation"
+      ],
+      "steps": [
+        "Open an editable project.",
+        "Trace its components and wiring.",
+        "Run the supported simulation and inspect its state."
+      ]
+    },
+    "adigunpowerlab": {
+      "name": "AdigunPowerLab",
+      "missions": [
+        "build"
+      ],
+      "headline": "Follow the journey of electricity.",
+      "pitch": "Explore power systems, load studies and explainable engineering calculations.",
+      "skills": [
+        "Power grids",
+        "Energy planning",
+        "Voltage & losses"
+      ],
+      "steps": [
+        "Open POWERGRID LAB.",
+        "Compare the same power at two transmission voltages.",
+        "Inspect current and resistive losses."
+      ]
+    },
+    "adigunaiautocad": {
+      "name": "AdigunAiAutoCad",
+      "missions": [
+        "design",
+        "build"
+      ],
+      "headline": "A clearer path from idea to drawing.",
+      "pitch": "Explore electrical design examples and develop your own engineering sheets.",
+      "skills": [
+        "CAD drawings",
+        "Electrical design",
+        "Documentation"
+      ],
+      "steps": [
+        "Open an authored example sheet.",
+        "Inspect how its components connect.",
+        "Adapt the drawing for your own study."
+      ]
+    },
+    "adiguntokencalculator": {
+      "name": "AdigunTokenCalculator",
+      "missions": [
+        "ai",
+        "build"
+      ],
+      "headline": "Turn a question into a calculation.",
+      "pitch": "Count prompt tokens and explore practical browser-based calculators.",
+      "skills": [
+        "Tokenisation",
+        "Estimation",
+        "Developer tools"
+      ],
+      "steps": [
+        "Enter a short prompt in the token calculator.",
+        "Choose an encoding and calculate.",
+        "Inspect the token count and text breakdown."
+      ]
+    },
+    "adigunoscilloscope": {
+      "name": "AdigunOscilloscope",
+      "missions": [
+        "build"
+      ],
+      "headline": "A new perspective on signals.",
+      "pitch": "A dedicated product experience is on the horizon.",
+      "skills": [
+        "Signals",
+        "Measurement",
+        "Waveforms"
+      ],
+      "steps": []
+    },
+    "adigunfreedoceditor": {
+      "name": "Adigun FreeDocEditor",
+      "missions": [
+        "design"
+      ],
+      "headline": "Make room for your next idea.",
+      "pitch": "Create documents and explore local import, saving and export tools.",
+      "skills": [
+        "Documents",
+        "Local files",
+        "Export"
+      ],
+      "steps": [
+        "Start a document.",
+        "Add and format a short project brief.",
+        "Save or export a local copy."
+      ]
+    },
+    "adigungamesbank": {
+      "name": "Adigun GamesBank",
+      "missions": [
+        "play",
+        "build"
+      ],
+      "headline": "Learn by changing the game.",
+      "pitch": "Explore browser games and see how a change affects the outcome.",
+      "skills": [
+        "Problem solving",
+        "Simulation",
+        "Play"
+      ],
+      "steps": [
+        "Choose a game or challenge.",
+        "Change one input or decision.",
+        "Observe the result and try a different approach."
+      ]
+    },
+    "cyberlearning": {
+      "name": "Cyber Learning",
+      "missions": [
+        "ai",
+        "play"
+      ],
+      "headline": "Curiosity is your first defence.",
+      "pitch": "Explore cybersecurity cases, learning labs and knowledge checks.",
+      "skills": [
+        "Cybersecurity",
+        "Cases",
+        "Learning labs"
+      ],
+      "steps": [
+        "Choose a learning case.",
+        "Explore its clues and supporting material.",
+        "Check your understanding with an available exercise."
+      ]
+    },
+    "adigunbible": {
+      "name": "AdigunBible",
+      "missions": [
+        "study"
+      ],
+      "headline": "Explore Scripture in a new light.",
+      "pitch": "Discover an interactive Scripture canvas with editable visual settings.",
+      "skills": [
+        "Scripture",
+        "Reflection",
+        "Interactive reading"
+      ],
+      "steps": [
+        "Open the reader or studio.",
+        "Explore a sample passage and its word meanings.",
+        "Adjust the canvas atmosphere to your reading pace."
+      ]
+    },
+    "adigunaibible": {
+      "name": "Adigun-AiBible",
+      "missions": [
+        "study"
+      ],
+      "headline": "Make space for deeper study.",
+      "pitch": "Read Scripture, compare passages and explore sources and study tools.",
+      "skills": [
+        "Scripture study",
+        "Comparison",
+        "Sources"
+      ],
+      "steps": [
+        "Choose a Scripture edition and passage.",
+        "Compare a related passage.",
+        "Explore the available context and source information."
+      ]
+    },
+    "adiguncyberspace": {
+      "name": "AdigunCyberSpace",
+      "missions": [
+        "ai",
+        "play"
+      ],
+      "headline": "Discover a connected systems lab.",
+      "pitch": "A systems-map, simulated-terminal and learning-range experience is planned.",
+      "skills": [
+        "Systems thinking",
+        "Cyber learning",
+        "Simulated labs"
+      ],
+      "steps": []
+    },
+    "adigunmachinelearning": {
+      "name": "AdigunMachineLearning",
+      "missions": [
+        "ai"
+      ],
+      "headline": "A new learning journey is taking shape.",
+      "pitch": "More details about this learning experience are coming soon.",
+      "skills": [
+        "Machine learning",
+        "Data",
+        "Learning"
+      ],
+      "steps": []
+    },
+    "adigundrawsheet": {
+      "name": "AdigunDrawSheet",
+      "missions": [
+        "design"
+      ],
+      "headline": "Untangle your next big idea.",
+      "pitch": "Map systems, workflows and decisions on an editable diagram canvas.",
+      "skills": [
+        "Diagrams",
+        "Workflows",
+        "System maps"
+      ],
+      "steps": [
+        "Start a blank diagram or editable example.",
+        "Arrange shapes to explain a process.",
+        "Label the connections and save your work."
+      ]
+    },
+    "adiguniot": {
+      "name": "AdigunIoT",
+      "missions": [
+        "play",
+        "build"
+      ],
+      "headline": "Follow your curiosity.",
+      "pitch": "Browse a portfolio of engineering and learning projects and open an interactive preview.",
+      "skills": [
+        "Engineering",
+        "Discovery",
+        "Interactive projects"
+      ],
+      "steps": [
+        "Choose a collection in the portfolio.",
+        "Open one of its clickable previews.",
+        "Explore the controls and observe what changes."
+      ]
+    },
+    "adigunmultieditor": {
+      "name": "AdigunMultiEditor",
+      "missions": [
+        "design",
+        "ai"
+      ],
+      "headline": "One workspace. More ways to think.",
+      "pitch": "Explore a studio for electrical schematics and network diagrams.",
+      "skills": [
+        "Schematics",
+        "Networks",
+        "Design"
+      ],
+      "steps": [
+        "Open the studio and choose a drawing task.",
+        "Explore the component and diagram tools.",
+        "Develop a small design and inspect its properties."
+      ]
+    }
+  }
+}
