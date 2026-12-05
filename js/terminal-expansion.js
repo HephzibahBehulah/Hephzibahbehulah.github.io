@@ -150,7 +150,7 @@ function runExpansion(raw){
   const famAlias={eng:'engineering',networking:'network',cyber:'security',stats:'data',python:'python',linux:'linux',git:'git',ai:'ai',osint:'osint',learn:'learning'}[fam]||fam;
   print('HB TERMINAL 2.0 · EXPANDED MEMORY SYSTEM','ok');
   print('Core: ELECTRICITY → SIGNAL → DATA → NETWORK → SECURITY → OSINT → LEARNING');
-  print('Generated topic routes: '+ROUTES.__COUNT__+'+');
+  print('Generated topic routes: '+Object.keys(ROUTES).length);
   if(famAlias){
     const hits=Object.values(TOPICS).filter(t=>t.cat===famAlias);
     if(hits.length){
@@ -215,5 +215,5 @@ function capture(e){
  print('hb@intel:~$ '+v,'command');runExpansion(v);input.focus();
 }
 input.addEventListener('keydown',capture,true);
-window.HBTerminalExpansion={version:'2.0',topics:topicCount,routes:routeCount,run:runExpansion};
+window.HBTerminalExpansion={version:'2.0',topics:Object.keys(TOPICS).length,routes:Object.keys(ROUTES).length,run:runExpansion};
 })();

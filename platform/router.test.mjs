@@ -49,7 +49,7 @@ test('public engineering and legacy HTML receive the global language system',asy
  globalThis.HTMLRewriter=TestHTMLRewriter;
  try{
   const worker=createPlatform({legacy:{fetch:async()=>new Response('<html><head></head><body></body></html>',{headers:{'content-type':'text/html'}})}});
-  for(const url of ['https://'+root+'/ai.html']){
+  for(const url of ['https://'+root+'/ai-agent']){
    const r=await worker.fetch(new Request(url),{ASSETS:{fetch:async()=>new Response('<html><head></head><body></body></html>',{headers:{'content-type':'text/html'}})}});
    assert.equal(r.status,200);
    assert.ok((await r.text()).includes('<script src="/_hb/language-system.js?v=20261024-1" defer></script>'));

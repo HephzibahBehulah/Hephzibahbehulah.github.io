@@ -73,7 +73,7 @@ test('public homepage uses the approved company logo and product wordmarks', () 
   const home = fs.readFileSync(path.join(root, 'apps/public/index.html'), 'utf8');
   assert.match(home, /assets\/corporate\/hephzibah-behulah-mark\.png/);
   assert.match(home, /<video id="company-preview"[^>]+data-cinematic-preview/);
-  assert.match(home, /href="\/films\.html#company-film"/);
+  assert.match(home, /href="\/films#company-film"/);
   const pages = ['apps/public/profile-tools.html'];
   for (const file of pages) {
     const html = fs.readFileSync(path.join(root, file), 'utf8');

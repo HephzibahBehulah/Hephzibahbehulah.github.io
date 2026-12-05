@@ -35,8 +35,9 @@
 @keyframes hbBotPulse{0%,100%{opacity:.2}50%{opacity:1}}
 @media(max-width:560px){.hb-bot-launcher{right:14px;bottom:14px}.hb-bot-window{right:10px;bottom:82px;width:calc(100vw - 20px);height:min(72vh,620px)}}
 @media(prefers-reduced-motion:reduce){.hb-bot-window.open{animation:none}}
-.hb-bot-window{min-width:320px;min-height:400px;max-width:calc(100vw - 24px);max-height:calc(100vh - 108px);resize:none;touch-action:auto}
+.hb-bot-window{min-width:min(320px,calc(100vw - 24px));min-height:min(400px,calc(100vh - 108px));min-height:min(400px,calc(100dvh - 108px));max-width:calc(100vw - 24px);max-height:calc(100vh - 108px);max-height:calc(100dvh - 108px);resize:none;touch-action:auto}
 .hb-bot-window.maximized{inset:12px!important;width:auto!important;height:auto!important;max-width:none;max-height:none}
+@media(max-width:480px){.hb-bot-window:not(.minimized) .hb-bot-head{flex-wrap:wrap;height:auto;gap:8px}.hb-bot-window:not(.minimized) .hb-bot-actions{display:flex;justify-content:flex-end;width:100%;gap:3px}.hb-bot-actions button{width:44px;height:44px}.hb-bot-composer textarea{font-size:16px}.hb-bot-title{min-width:0}}
 .hb-bot-window.minimized{height:48px!important;min-height:48px!important;resize:none}
 .hb-bot-window.minimized>:not(.hb-bot-head){display:none}
 .hb-bot-window.minimized .hb-bot-actions #hbBotMax{display:none}

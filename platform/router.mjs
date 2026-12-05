@@ -2,6 +2,7 @@ import {publicAuth} from './public-auth.mjs';
 import {publicServiceWorker} from './public-sw.mjs';
 import {assetCacheHeaders} from './cache-policy.mjs';
 import publicAI from './public-ai.mjs';
+import {publicPages,canonicalPublicPath} from '../apps/public/assets/company-routes.mjs';
 const ROOT='hephzibahbehulah.com';
 const PUBLIC=new Map([['engineering.'+ROOT,'engineering'],['cyber.'+ROOT,'cyber']]);
 const WORKERS_DEV='hephzibahbehulah-github-io.hephzibah-behulah.workers.dev';
@@ -20,6 +21,12 @@ export function resolveRoute(url,previewHost){
   if((decoded.startsWith('/api/admin/')||['/admin','/admin/','/admin.html','/admin-tools.html','/api/automation/demo'].includes(decoded)))return {kind:'reject',status:404};
   if(path.startsWith('/api/member/'))return {kind:'member',privateHost:false};
   if(path==='/api/chat'&&mainHost)return {kind:'public-ai',privateHost:false};
+  if(mainHost){
+    const canonical=canonicalPublicPath(decoded);
+    if(canonical&&canonical!==path)return {kind:'redirect',privateHost:false,location:canonical};
+    if(canonical==='/account')return {kind:'account',privateHost:false};
+    if(canonical)return {kind:'legacy',privateHost:false,path:publicPages[canonical]};
+  }
   if(['/account','/account/','/account.html'].includes(path))return {kind:'account',privateHost:false};
   if(['/_hb/admin-accounts-ui.js','/_hb/admin-security-ui.js','/_hb/adigunsps-admin-ui.js','/_hb/adigunsps-admin-client.mjs'].includes(decoded))return {kind:'reject',status:404};
   if(path.startsWith('/_hb/')&&path!=='/_hb/release.json')return {kind:'shared',privateHost:false,path};
@@ -58,7 +65,7 @@ export function createPlatform({legacy,cyberAI,publicAIService=publicAI,memberAu
     }
     const isPage=route.kind==='app'&&route.path.endsWith('.html')||route.kind==='legacy'&&(!/\.[a-z0-9]+$/i.test(url.pathname)||url.pathname.endsWith('.html'));
     if(['GET','HEAD'].includes(request.method)&&isPage){const headers=new Headers(request.headers);headers.delete('if-none-match');headers.delete('if-modified-since');request=new Request(request,{headers});}
-    if(route.kind==='redirect'){const next=new URL(route.location,url);next.search=url.search;return Response.redirect(next.toString(),308);}
+    if(route.kind==='redirect'){const next=new URL(route.location,url);next.search=url.search;next.hash=url.hash;return Response.redirect(next.toString(),308);}
     let visit;
     const publicStatusPage=url.hostname==='engineering.'+ROOT&&url.pathname==='/status';
     if(url.hostname!==ROOT&&!preview&&!publicStatusPage&&(isPage||url.pathname.startsWith('/api/'))){
@@ -71,8 +78,9 @@ export function createPlatform({legacy,cyberAI,publicAIService=publicAI,memberAu
       // Asset HTML handling is disabled so application mounts keep their own
       // routing. Explicitly resolve the original main-domain landing file.
       let legacyRequest=request;
-      if(url.pathname==='/'&&['GET','HEAD'].includes(request.method)){
-        const landing=new URL(request.url);landing.pathname='/index.html';
+      if(route.path&& !['GET','HEAD'].includes(request.method))return reply(405,'Method not allowed');
+      if(route.path&&['GET','HEAD'].includes(request.method)){
+        const landing=new URL(request.url);landing.pathname=route.path;
         legacyRequest=new Request(landing,request);
       }
       const response=await legacy.fetch(legacyRequest,env,ctx);

@@ -103,7 +103,7 @@ const homeTreeData = {
                     icon: '🔐',
                     badge: 'R',
                     description: '50+ security tools integrated into an interactive web dashboard for ethical hacking and cybersecurity education.',
-                    url: 'index.html#terminal',
+                    url: '/#terminal',
                     category: 'cybersecurity'
                 },
                 {
@@ -111,7 +111,7 @@ const homeTreeData = {
                     name: 'Data Analytics',
                     icon: '📊',
                     description: 'Python-based data analysis projects using Google Colab, BigQuery, and advanced visualization tools.',
-                    url: 'index.html#projects',
+                    url: '/#projects',
                     category: 'data'
                 },
                 {
@@ -119,7 +119,7 @@ const homeTreeData = {
                     name: 'Secure Web Development',
                     icon: '🛡️',
                     description: 'Building secure, accessible, and responsive web applications with ethical AI integration and privacy-first design.',
-                    url: 'index.html#projects',
+                    url: '/#projects',
                     category: 'web'
                 }
             ]
@@ -147,11 +147,11 @@ const homeTreeData = {
             description: 'Navigate to other sections',
             category: 'learning',
             children: [
-                { id: 'nav-about', name: 'About Me', icon: '👤', description: 'My journey and experience', url: 'about.html', category: 'learning' },
-                { id: 'nav-portfolio', name: 'Portfolio', icon: '📁', description: 'Projects and work samples', url: 'index.html#projects', category: 'learning' },
-                { id: 'nav-resources', name: 'Resources', icon: '📚', description: 'Learning resources tree', url: 'index.html#resourceMatrix', category: 'learning' },
-                { id: 'nav-pentest', name: 'Terminal', icon: '🔐', description: 'Browser command terminal', url: 'index.html#terminal', category: 'cybersecurity' },
-                { id: 'nav-contact', name: 'Contact', icon: '📧', description: 'Get in touch', url: 'contact.html', category: 'contact' }
+                { id: 'nav-about', name: 'About Me', icon: '👤', description: 'My journey and experience', url: '/about', category: 'learning' },
+                { id: 'nav-portfolio', name: 'Portfolio', icon: '📁', description: 'Projects and work samples', url: '/#projects', category: 'learning' },
+                { id: 'nav-resources', name: 'Resources', icon: '📚', description: 'Learning resources tree', url: '/#resourceMatrix', category: 'learning' },
+                { id: 'nav-pentest', name: 'Terminal', icon: '🔐', description: 'Browser command terminal', url: '/#terminal', category: 'cybersecurity' },
+                { id: 'nav-contact', name: 'Contact', icon: '📧', description: 'Get in touch', url: '/contact', category: 'contact' }
             ]
         }
     ]

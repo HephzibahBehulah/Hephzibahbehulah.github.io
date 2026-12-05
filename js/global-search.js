@@ -7,8 +7,8 @@
   const MAX_RESULTS = 7;
   const PAGES = [
     {path:'./',title:'Home'},
-    {path:'about.html',title:'About'},
-    {path:'contact.html',title:'Contact'},
+    {path:'/about',title:'About'},
+    {path:'/contact',title:'Contact'},
   ];
 
   const clean=v=>String(v??'').replace(/\s+/g,' ').trim();
