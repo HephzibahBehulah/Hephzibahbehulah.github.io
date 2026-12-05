@@ -5,5 +5,5 @@
  const mobile=matchMedia('(max-width:970px)');
  function place(){if(mobile.matches){settings.append(language,account);settings.hidden=false;}else{utilities.insertBefore(language,theme);utilities.insertBefore(account,theme);settings.hidden=true;}}
  mobile.addEventListener('change',place);place();
- for(const a of menu.querySelectorAll('nav a'))if(new URL(a.href).pathname===location.pathname&&!a.hash)a.setAttribute('aria-current','page');
+ for(const a of document.querySelectorAll('#public-menu nav a,.footer-links a'))if(new URL(a.href).pathname===location.pathname&&!a.hash)a.setAttribute('aria-current','page');
 })();

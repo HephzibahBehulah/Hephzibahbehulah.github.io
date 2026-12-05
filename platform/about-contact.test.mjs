@@ -11,7 +11,7 @@ test('about page presents all five brands in the shared corporate shell',()=>{
 });
 test('contact page retains a draft form without personal contact cards or duplicated socials',()=>{
  const html=read('apps/public/contact.html');
- for(const value of ['name="name"','name="email"','name="message"','type="email"','Copy message','Prepare email','Nothing you enter is saved','href="/contact" aria-current="page"'])assert.ok(html.includes(value),value);
+ for(const value of ['name="name"','name="email"','name="message"','type="email"','Copy message','Prepare email','Nothing you enter is saved','href="/contact"'])assert.ok(html.includes(value),value);
  const main=html.match(/<main\b[\s\S]*?<\/main>/)[0];
  assert.doesNotMatch(main,/Hamburg|gmail\.com|facebook\.com|linkedin\.com|x\.com|<h2>(?:Location|Email|Social)<\/h2>/i);
  assert.doesNotMatch(html,/engineering\.hephzibahbehulah\.com|VoltPro/i);
