@@ -76,13 +76,19 @@ html[data-hb-company-shell] body .button.primary { color: #fff !important; }
 @media (max-width: 480px) {
  .cinema-header .identity-wordmark { display: none; }
  .cinema-header .cinema-header-inner { width: calc(100% - 20px); gap: 8px; }
- .cinema-header .site-language { width: 84px; }
+ .cinema-header .site-language { width: 100px; }
  body .footer-brand { min-width: 0; width: 100%; }
  body .footer-brand-copy { min-width: 0; }
 }
 @media(max-width:360px) {
  .cinema-header .brand img { width: 44px; }
  .cinema-header .cinema-header-inner, .cinema-header .cinema-utilities { gap: 4px; }
- .cinema-header .site-language { width: 68px; }
+ .cinema-header .site-language {
+  width: 44px; min-width: 44px; appearance: none; -webkit-appearance: none;
+  color: transparent !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b86a0' stroke-width='1.7'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important; background-position: center !important; background-size: 22px !important;
+ }
+ .cinema-header .site-language option { color: var(--text, #f8fafc) !important; background: var(--panel, #111d30); }
 }
 @media(prefers-reduced-motion:reduce) { .company-skip-link { transition: none; } }
