@@ -2,6 +2,15 @@
   "version": 1,
   "products": [
     {
+      "repository": "HephzibahBehulahHQ/adigunbible",
+      "name": "AdigunBible",
+      "description": "An original Bible edition written for a new generation.",
+      "division": "Evangelist",
+      "status": "published",
+      "url": "https://adigunbible.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-05T20:53:43.801Z"
+    },
+    {
       "repository": "HephzibahBehulahHQ/AdigunDrawSheet",
       "name": "AdigunDrawSheet",
       "description": "Map systems, workflows, and decisions in Diagram Studio.",
@@ -9,6 +18,24 @@
       "division": "Elektroniker",
       "status": "published",
       "url": "https://adigundrawsheet.hephzibahbehulah.com/"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/adigunfreedoceditor",
+      "name": "Adigun FreeDocEditor",
+      "description": "Browser-based document workspace with local saving, common document imports, PDF viewing and local export.",
+      "division": "AI",
+      "status": "published",
+      "url": "https://adigunfreedoceditor.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-05T20:53:43.801Z"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/adigungamesbank",
+      "name": "Adigun GamesBank",
+      "description": "Browser-game collection featuring electrical commissioning, World Football and AI Arena.",
+      "division": "AI",
+      "status": "published",
+      "url": "https://adigungamesbank.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-05T20:53:43.801Z"
     },
     {
       "repository": "HephzibahBehulahHQ/AdigunIoT",
@@ -35,6 +62,24 @@
       "division": "Elektroniker",
       "status": "published",
       "url": "https://adigunoscilloscope.hephzibahbehulah.com/"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/adigunsimulator",
+      "name": "AdigunSimulator",
+      "description": "Local-first breadboard, schematic and PCB workspace with documented circuit analysis.",
+      "division": "Elektroniker",
+      "status": "published",
+      "url": "https://adigunsimulator.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-05T20:53:43.801Z"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/adiguntokencalculator",
+      "name": "AdigunTokenCalculator",
+      "description": "A browser-side suite of 39 token, everyday, health-estimate and developer calculators in English, German, Yoruba and Nigerian Pidgin.",
+      "division": "AI",
+      "status": "published",
+      "url": "https://adiguntokencalculator.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-05T20:53:43.801Z"
     }
   ]
 }
