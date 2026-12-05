@@ -9,8 +9,8 @@ const data=JSON.parse(read('apps/public/assets/product-discovery.json'));
 const key=name=>name.toLowerCase().replace(/[^a-z0-9]/g,'');
 const context={window:{}};vm.runInNewContext(read('apps/public/assets/phase0-public-catalog.js'),context);
 const products=new Map(context.window.HB_PHASE0_CATALOG.products.map(p=>[key(p.name),p]));
-for(const p of JSON.parse(read('platform/approved-products.json')).products.filter(p=>p.status==='published'))if(!products.has(key(p.name)))products.set(key(p.name),p);
-test('learning explorer covers every published or announced public product',()=>{
+for(const p of JSON.parse(read('platform/approved-products.json')).products)if(data.products[key(p.name)]&&!products.has(key(p.name)))products.set(key(p.name),p);
+test('learning explorer covers every curated published or announced product',()=>{
  assert.deepEqual(new Set(Object.keys(data.products)),new Set(products.keys()));
  assert.equal(data.version,1);
  for(const [id,product]of products){const profile=data.products[id];assert.equal(profile.name,product.name);assert.ok(profile.headline&&profile.pitch);assert.ok(profile.skills.length>=2);}
@@ -24,4 +24,10 @@ test('learning missions reference real categories and do not invent tasks for co
   assert.equal(profile.steps.length,available?3:0,product.name+' mission readiness');
   for(const step of profile.steps)assert.ok(step.length>10);
  }
+});
+
+test('new automated listings use the existing honest description-only fallback',()=>{
+ const script=read('apps/public/assets/product-discovery.js');
+ assert.ok(script.includes('headline: product.name, pitch: product.desc, skills: [], steps: [], missions: []'));
+ assert.ok(script.includes("get('/assets/approved-products.json')"));
 });

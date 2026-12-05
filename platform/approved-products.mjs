@@ -1,7 +1,7 @@
 const divisions = new Set(['Elektroniker', 'Trading', 'AI', 'Evangelist', 'Politics']);
 
 export function approvedProducts(document) {
-  if (document?.version !== 1 || !Array.isArray(document.products) || document.products.length > 100) return [];
+  if (document?.version !== 1 || !Array.isArray(document.products) || document.products.length > 10000) return [];
   const names = new Set();
   return document.products.flatMap(entry => {
     if (entry?.status !== 'published' || !divisions.has(entry.division)) return [];

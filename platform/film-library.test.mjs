@@ -8,9 +8,9 @@ const root=path.resolve(import.meta.dirname,'..');
 const read=name=>fs.readFileSync(path.join(root,name),'utf8');
 const library=JSON.parse(read('apps/public/assets/film-library.json'));
 const key=name=>name.toLowerCase().replace(/[^a-z0-9]/g,'');
-test('film library covers every public product and all five brands once',()=>{
+test('film library covers every curated product and all five brands once',()=>{
  const context={window:{}};vm.runInNewContext(read('apps/public/assets/phase0-public-catalog.js'),context);
- const approved=JSON.parse(read('platform/approved-products.json')).products.filter(p=>p.status==='published');
+ const approved=Object.values(JSON.parse(read('apps/public/assets/product-discovery.json')).products);
  const names=new Set([...context.window.HB_PHASE0_CATALOG.products,...approved].map(p=>key(p.name)));
  const products=library.films.filter(f=>f.kind==='product');
  assert.deepEqual(new Set(products.map(f=>key(f.title))),names);

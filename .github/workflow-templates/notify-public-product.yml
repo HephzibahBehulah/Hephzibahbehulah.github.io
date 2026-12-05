@@ -1,0 +1,38 @@
+name: Notify company homepage
+on:
+  # Match this name to the product's actual production deployment workflow.
+  workflow_run:
+    workflows: [Deploy product]
+    types: [completed]
+    branches: [main]
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: notify-company-homepage
+  cancel-in-progress: false
+jobs:
+  notify:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Request public product refresh
+        env:
+          # A GitHub App installation token or fine-grained PAT with Contents:write
+          # on ONLY the corporate website repo. A product GITHUB_TOKEN cannot dispatch across repos.
+          GH_TOKEN: ${{ secrets.HB_PUBLIC_CATALOG_TOKEN }}
+          PRODUCT_REPOSITORY: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          test -n "$GH_TOKEN" || { echo 'Set HB_PUBLIC_CATALOG_TOKEN for cross-repository notifications.' >&2; exit 1; }
+          jq -n --arg repository "$PRODUCT_REPOSITORY" \
+            '{event_type:"public-product-deployed",client_payload:{repository:$repository}}' \
+            > "$RUNNER_TEMP/public-product-event.json"
+          gh api --method POST repos/HephzibahBehulah/Hephzibahbehulah.github.io/dispatches \
+            --input "$RUNNER_TEMP/public-product-event.json"
