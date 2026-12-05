@@ -5,7 +5,8 @@ export function productMetadata(repository, document) {
  const match=/^HephzibahBehulahHQ\/(adigun[a-z0-9-]{0,57})$/i.exec(repository||'');
  if(!match||/(?:admin|internal|preview|staging|sandbox|private|test)(?:-|$)/i.test(match[1]))return null;
  const url=`https://${match[1].toLowerCase()}.hephzibahbehulah.com/`;
- if(typeof document?.repository!=='string'||document.repository.toLowerCase()!==repository.toLowerCase()||document?.url!==url||document?.version!==1)return null;
+ if(document?.version!==1||document?.url!==url)return null;
+ if(document.repository!==undefined&&(typeof document.repository!=='string'||document.repository.toLowerCase()!==repository.toLowerCase()))return null;
  if(document.status==='unlisted')return {repository,status:'unlisted',url};
  const entry={repository,name:document.name,description:document.description,division:document.division,status:document.status,url};
  return approvedProducts({version:1,products:[entry]}).length?entry:null;

@@ -5,6 +5,7 @@ const repository='HephzibahBehulahHQ/AdigunExample';
 const metadata={version:1,repository,name:'Example',description:'Build and explore a real circuit.',division:'Elektroniker',status:'published',url:'https://adigunexample.hephzibahbehulah.com/'};
 test('only explicit published metadata on owned product origins can be listed',()=>{
  assert.equal(productMetadata(repository,metadata).name,'Example');
+ const {repository:ignored,...withoutRepository}=metadata;assert.equal(productMetadata(repository,withoutRepository).name,'Example');
  assert.equal(productMetadata(repository.toLowerCase().replace('hephzibahbehulahhq','HephzibahBehulahHQ'),metadata).name,'Example');
  for(const patch of [{version:0},{repository:'Other/Repo'},{status:'draft'},{division:'Other'},{url:'https://evil.example/'},{url:metadata.url+'?token=secret'}])assert.equal(productMetadata(repository,{...metadata,...patch}),null);
  for(const repo of ['other/AdigunExample','HephzibahBehulahHQ/Adigun-admin','HephzibahBehulahHQ/Adigunpreview','HephzibahBehulahHQ/Adigun-staging'])assert.equal(productMetadata(repo,{...metadata,repository:repo}),null);

@@ -12,7 +12,7 @@ A successful catalogue change is committed to main. The workflow explicitly requ
 
 ## One-time setup in each product repository
 
-1. Copy `platform/hb-product.example.json` into the product's static public output as `/.well-known/hb-product.json`. Update the repository, name, description, brand and exact live URL. Vite commonly uses `public/.well-known/hb-product.json`; a plain static site uses `.well-known/hb-product.json`. GitHub Pages needs `.nojekyll` to retain this directory. The deployed endpoint must return JSON directly, without redirecting.
+1. Copy `platform/hb-product.example.json` into the product's static public output as `/.well-known/hb-product.json`. Update the name, description, brand and exact live URL. Repository names are not required in the public document. Vite commonly uses `public/.well-known/hb-product.json`; a plain static site uses `.well-known/hb-product.json`. GitHub Pages needs `.nojekyll` to retain this directory. The deployed endpoint must return JSON directly, without redirecting.
 2. Use one of `Elektroniker`, `Trading`, `AI`, `Evangelist`, `Politics` for `division`. Use `status: published` only for an experience ready for the public. Keep this document strictly public. Update its description whenever the public benefits or capabilities change. Credentials and internal release notes belong elsewhere.
 3. For prompt notifications, copy `.github/workflow-templates/notify-public-product.yml` into the product repository as `.github/workflows/notify-public-product.yml`. Match `Deploy product` to its actual production workflow name and its default branch if different from main. This runs **after a successful production deployment**, on a published release, or manually. It does not publish failed builds or pull-request previews.
 4. Configure `HB_PUBLIC_CATALOG_TOKEN` for that product workflow: a fine-grained PAT with Contents:write on **only** `HephzibahBehulah/Hephzibahbehulah.github.io`, or an equivalent GitHub App installation token. A product's default `GITHUB_TOKEN` cannot notify a different repository. This token is used only by Actions; never add it to product metadata or browser JavaScript. An App token must be minted in an earlier step because installation tokens expire.
@@ -22,7 +22,7 @@ Current discovery is intentionally scoped to the company's `adigun*.hephzibahbeh
 
 ## Withdraw a listing
 
-Keep its metadata endpoint available with version, repository, URL and `status: unlisted`. The next sync removes it from the homepage feed and from the managed approved listings. A temporary outage or missing metadata does not silently delete an approved product. Existing hand-curated entries on other pages may require an editorial withdrawal there too.
+Keep its metadata endpoint available with version, URL and `status: unlisted`. The next sync removes it from the homepage feed and from the managed approved listings. A temporary outage or missing metadata does not silently delete an approved product. Existing hand-curated entries on other pages may require an editorial withdrawal there too.
 
 ## Scope and guarantees
 
