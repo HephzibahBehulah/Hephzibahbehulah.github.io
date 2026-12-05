@@ -6,13 +6,24 @@ function localAnswer(q){const x=String(q||"").trim().toLowerCase();if(/^(who am 
 function textOnlyHistory(){return memory?memory.getMessages(HISTORY_LIMIT):[]}
 async function ask(q,attachments=[],options={}){
   const text=String(q||"").trim();
-  const userText=text||"Analyze the attached material."; const persist=options.persist!==false;
+  const content=[];
+  for(const part of attachments){
+    if(part.type==='input_text'&&part.text!==text)content.push(String(part.text));
+    else if(part.type==='input_file'&&/\.(?:txt|md|csv|json|log)$/i.test(part.filename||'')){
+      try{const encoded=String(part.file_data||'').split(',')[1];const bytes=Uint8Array.from(atob(encoded),c=>c.charCodeAt(0));content.push(part.filename+':\n'+new TextDecoder().decode(bytes));}catch{return {ok:false,answer:'The text attachment could not be read. Please paste its text.'};}
+    }else if(part.type!=='input_text')return {ok:false,answer:'Image, video and binary-document analysis is not connected to this homepage assistant. Paste the relevant text or attach a TXT, Markdown, CSV or JSON file.'};
+  }
+  const userText=[text,...content].filter(Boolean).join('\n\n');const persist=options.persist!==false;
+  if(userText.length>4000)return {ok:false,answer:'Please shorten this request or text attachment to 4,000 characters.'};
   try{
+    const local=await window.HBHomeCopilot?.execute(text);
+    if(local){if(persist&&memory){memory.append("user",userText);memory.append("assistant",local.answer);}return local;}
     const siteContext=await search(text||"attached file");
-    const prior=textOnlyHistory();
+    const prior=textOnlyHistory().filter(m=>typeof m.content==='string').slice(-5);
+    while(prior.length&&prior.reduce((sum,m)=>sum+m.content.length,0)+userText.length>11000)prior.shift();
     const current={role:"user",content:userText};
     const messages=[...prior,current];
-    const r=await fetch("/api/chat",{method:"POST",headers:{"content-type":"application/json","x-hb-session":sid},body:JSON.stringify({messages,siteContext})});
+    const r=await fetch("/api/chat",{method:"POST",headers:{"content-type":"application/json","x-hb-session":sid},body:JSON.stringify({messages,siteContext,page:location.pathname,language:document.documentElement.lang})});
     let d;
     if((r.headers.get("content-type")||"").includes("text/event-stream")){
       let answer="";
@@ -23,7 +34,7 @@ async function ask(q,attachments=[],options={}){
       }
       d={ok:r.ok,answer};
     }else d=await r.json().catch(()=>({}));
-    for(const a of d.actions||[]){if(a.action==="navigate")location.href=a.target;if(a.action==="terminal"&&window.HBTerminalExpansion)window.HBTerminalExpansion.run(a.target)}
+    // Model prose never executes browser actions; explicit user commands use the local registry.
     if(d?.answer){if(persist&&memory){memory.append("user",userText);memory.append("assistant",String(d.answer))}return d}
     return{ok:false,answer:"ADIGUN AI gateway is currently unavailable. Please try again shortly.",source:"gateway-error",error:d?.error||"AI gateway unavailable",ragUsed:false,actions:[]};
   }catch(e){return{ok:false,answer:"ADIGUN AI gateway is currently unavailable. Please try again shortly.",source:"gateway-error",error:String(e?.message||e),ragUsed:false,actions:[]}}

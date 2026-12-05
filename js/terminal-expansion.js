@@ -23,6 +23,8 @@ function convert(v,from,to){
  const f=String(from).toLowerCase(),t=String(to).toLowerCase();
  const factors={mm:0.001,cm:0.01,m:1,km:1000,in:0.0254,ft:0.3048,yd:0.9144,mi:1609.344,mg:0.000001,g:0.001,kg:1,lb:0.45359237,oz:0.0283495231,ms:0.001,s:1,min:60,h:3600,day:86400,pa:1,kpa:1000,bar:100000,psi:6894.757293,l:1,ml:0.001,m3:1000,gal:3.785411784,'m/s':1,'km/h':0.2777777778,mph:0.44704,hz:1,khz:1000,mhz:1e6,ghz:1e9,nm:1e-9,um:1e-6};
  if(f==='c'||f==='f'||f==='k'){if(t==='c')return 'result = '+(f==='c'?x:f==='f'?(x-32)*5/9:x-273.15)+' °C';if(t==='f')return 'result = '+(f==='c'?x*9/5+32:f==='f'?x:(x-273.15)*9/5+32)+' °F';if(t==='k')return 'result = '+(f==='c'?x+273.15:f==='f'?(x-32)*5/9+273.15:x)+' K';}
+ const dimensions=[['mm','cm','m','km','in','ft','yd','mi','nm','um'],['mg','g','kg','lb','oz'],['ms','s','min','h','day'],['pa','kpa','bar','psi'],['l','ml','m3','gal'],['m/s','km/h','mph'],['hz','khz','mhz','ghz']];
+ if(factors[f]!==undefined&&factors[t]!==undefined&&!dimensions.some(group=>group.includes(f)&&group.includes(t)))return 'Incompatible units: '+from+' and '+to+'.';
  if(factors[f]!==undefined&&factors[t]!==undefined)return 'result = '+(x*factors[f]/factors[t])+' '+t;
  if(f==='v'&&t==='mv')return 'result = '+x*1000+' mV';if(f==='mv'&&t==='v')return 'result = '+x/1000+' V';
  if(f==='a'&&t==='ma')return 'result = '+x*1000+' mA';if(f==='ma'&&t==='a')return 'result = '+x/1000+' A';
@@ -32,7 +34,8 @@ function convert(v,from,to){
  return 'Unsupported conversion pair. Try CONVERT 1 km m, CONVERT 230 V mV, or CONVERT 25 C F.';
 }
 function statCommand(c,a){
- const xs=nums(a.join(' '));if(!xs.length)return 'Usage: '+c+' 10 20 30';
+ const groups=a.join(' ').split('|');
+ const xs=nums(c==='percentile'?a.slice(1).join(' '):c==='correlation'?groups[0]:a.join(' '));if(!xs.length)return 'Usage: '+c+' 10 20 30';
  const s=[...xs].sort((a,b)=>a-b),sum=xs.reduce((a,b)=>a+b,0),mean=sum/xs.length;
  if(c==='sum')return 'sum = '+sum;if(c==='min')return 'min = '+s[0];if(c==='max')return 'max = '+s.at(-1);if(c==='count')return 'count = '+xs.length;
  if(c==='percent')return 'percent = '+(n(a[0])??0)+'%';
@@ -42,8 +45,8 @@ function statCommand(c,a){
  if(c==='std'){const v=xs.reduce((z,x)=>z+(x-mean)**2,0)/xs.length;return 'std = '+Math.sqrt(v);}
  if(c==='iqr'){const q=p=>{const pos=(s.length-1)*p,lo=Math.floor(pos),hi=Math.ceil(pos);return s[lo]+(s[hi]-s[lo])*(pos-lo);};return 'IQR = '+(q(.75)-q(.25));}
  if(c==='mad')return 'MAD = '+xs.reduce((z,x)=>z+Math.abs(x-mean),0)/xs.length;
- if(c==='correlation'){const ys=String(a.slice(1).join(' ')).split('|').map(nums).flat();if(ys.length!==xs.length)return 'Usage: CORRELATION 1 2 3 | 2 4 6';const my=ys.reduce((p,q)=>p+q,0)/ys.length,dx=xs.map(x=>x-mean),dy=ys.map(y=>y-my);const den=Math.sqrt(dx.reduce((p,q)=>p+q*q,0)*dy.reduce((p,q)=>p+q*q,0));return 'r = '+(den?dx.reduce((p,q,i)=>p+q*dy[i],0)/den:0);}
- if(c==='percentile'){const p=(n(a[0])??50)/100, pos=(s.length-1)*p,lo=Math.floor(pos),hi=Math.ceil(pos);return 'percentile = '+(s[lo]+(s[hi]-s[lo])*(pos-lo));}
+ if(c==='correlation'){const ys=groups.length===2?nums(groups[1]):[];if(xs.length<2||ys.length!==xs.length)return 'Usage: CORRELATION 1 2 3 | 2 4 6';const my=ys.reduce((p,q)=>p+q,0)/ys.length,dx=xs.map(x=>x-mean),dy=ys.map(y=>y-my);const den=Math.sqrt(dx.reduce((p,q)=>p+q*q,0)*dy.reduce((p,q)=>p+q*q,0));return 'r = '+(den?dx.reduce((p,q,i)=>p+q*dy[i],0)/den:0);}
+ if(c==='percentile'){if(n(a[0])===null||n(a[0])<0||n(a[0])>100)return 'Percentile must be between 0 and 100.';const p=n(a[0])/100, pos=(s.length-1)*p,lo=Math.floor(pos),hi=Math.ceil(pos);return 'percentile = '+(s[lo]+(s[hi]-s[lo])*(pos-lo));}
  if(c==='normalize'||c==='minmax'){const lo=s[0],hi=s.at(-1);return hi===lo?'normalized = 0':'normalized = '+xs.map(x=>((x-lo)/(hi-lo)).toFixed(4)).join(' ');}
  if(c==='standardize'){const sd=Math.sqrt(xs.reduce((z,x)=>z+(x-mean)**2,0)/xs.length);return 'standardized = '+xs.map(x=>sd?(x-mean)/sd:0).map(x=>x.toFixed(4)).join(' ');}
  return null;
