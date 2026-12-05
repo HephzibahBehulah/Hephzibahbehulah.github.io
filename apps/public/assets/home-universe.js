@@ -36,13 +36,7 @@
     });feedback.append(button);});feedback.append(status);
   });
   selectTopic('osint');
-  // Keep the approved mobile header compact; language/account remain in its menu.
-  const menu=document.getElementById('public-menu'), utilities=document.querySelector('.cinema-utilities');
-  const language=utilities.querySelector('.site-language'), account=utilities.querySelector('.account-indicator'),theme=utilities.querySelector('.site-theme');
-  const settings=make('div');settings.className='home-menu-settings';menu.append(settings);
-  const mobile=matchMedia('(max-width:970px)');
-  function placeSettings(){if(mobile.matches){settings.append(language,account);settings.hidden=false;}else{utilities.insertBefore(language,theme);utilities.insertBefore(account,theme);settings.hidden=true;}}
-  mobile.addEventListener('change',placeSettings);placeSettings();
+  const menu=document.getElementById('public-menu');
   const aliases={'profile-hub':'profile','tree':'intelligence-tree','public-ai-agent':'ai-agent','genzBible':'bible-quiz','top':'main-content'};
   const oldDestinations={products:'/products',campaigns:'/films',creative:'https://adigunpowerlab.hephzibahbehulah.com/#POWERGRID','powergrid-experiment':'https://adigunpowerlab.hephzibahbehulah.com/#POWERGRID'};
   let richAILoaded=false;
@@ -62,7 +56,7 @@
     const panelId=id.startsWith('project-')?'profile':id;
     document.querySelectorAll('[data-home-panel]').forEach(panel=>{panel.hidden=panel.dataset.homePanel!==panelId;});
     if(id){const target=document.getElementById(id);if(target)requestAnimationFrame(()=>target.scrollIntoView({block:'start',behavior:'instant'}));}
-    menu.querySelectorAll('a[href^="#"]').forEach(link=>{if(link.hash==='#'+id)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');});
+    menu.querySelectorAll('a[href*="#"]').forEach(link=>{if(link.hash==='#'+id)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');});
   }
   window.addEventListener('hashchange',restore);
   // A second click on an existing hash must still reveal and focus its panel.
