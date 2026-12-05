@@ -54,6 +54,16 @@
     setMenu(menuToggle.getAttribute('aria-expanded') !== 'true');
   });
 
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobile.matches && menuToggle.getAttribute('aria-expanded') === 'true') {
+      setMenu(false);
+      menuToggle.focus();
+    }
+  });
+  document.addEventListener('pointerdown', event => {
+    if (mobile.matches && !menu.contains(event.target) && !menuToggle.contains(event.target)) setMenu(false);
+  });
+
   menu.addEventListener('keydown', event => {
     if (event.key !== 'Escape') return;
     if (brands?.open) {

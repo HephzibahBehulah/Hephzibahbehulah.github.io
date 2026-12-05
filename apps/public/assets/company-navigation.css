@@ -27,6 +27,11 @@ body .footer .company-brand-line { font-size: 12px; flex-wrap: nowrap; max-width
 body .footer-links { display: flex; gap: 12px; flex-wrap: wrap; }
 body .footer a { color: inherit; }
 body .footer-copyright { font-size: 12px; }
+html[data-theme="light"] .cinema-header { background: #f8fafc; color: #122439; }
+html[data-theme="light"] .cinema-header :is(.cinema-menu,.site-language,.site-theme,.account-indicator,.cinema-menu-toggle) { background: #f0f5fa; color: #122439; border-color: #9aafc4; }
+.cinema-header .account-indicator i { position: absolute; right: 3px; bottom: 3px; width: 7px; height: 7px; border-radius: 50%; background: #8290a0; }
+.cinema-header .account-indicator[data-authenticated="true"] i { background: #3ddc97; }
+.cinema-header .account-indicator[data-account-state="unknown"] i { background: #f2b84b; }
 @media (max-width: 1250px) {
  .cinema-header .identity-wordmark { display: none; }
  .cinema-header .cinema-header-inner { gap: 10px; }

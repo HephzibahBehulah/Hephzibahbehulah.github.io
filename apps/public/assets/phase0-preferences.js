@@ -148,6 +148,8 @@
 
   function applyTheme() {
     root.dataset.theme = theme;
+    root.dataset.hbTheme = theme;
+    root.style.colorScheme = theme;
     for (const button of toggles) {
       const light = theme === 'light';
       button.textContent = light ? '☾' : '☀';
