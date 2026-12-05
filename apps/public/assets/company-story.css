@@ -1,4 +1,4 @@
-.company-story { margin: 0; font: 16px/1.65 system-ui, sans-serif; background: var(--bg, #0b1220); color: var(--text, #f8fafc); }
+.company-story { margin: 0; overflow-x: clip; font: 16px/1.65 system-ui, sans-serif; background: var(--bg, #0b1220); color: var(--text, #f8fafc); }
 .company-story *, .company-story *::before, .company-story *::after { box-sizing: border-box; }
 .company-story a { color: inherit; text-underline-offset: .3em; }
 .company-story :focus-visible { outline: 2px solid var(--cyan, #22d3ee); outline-offset: 5px; }

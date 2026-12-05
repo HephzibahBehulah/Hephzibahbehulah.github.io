@@ -1,5 +1,5 @@
 /* One shared corporate header and footer on every public destination. */
-html { scroll-padding-top: calc(var(--company-header-height, 100px) + 16px); }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: calc(var(--company-header-height, 100px) + 16px); }
 .company-skip-link { position: fixed; top: 8px; left: 12px; z-index: 2000; padding: 10px 16px; background: var(--surface, #111d30); color: var(--text, #f8fafc); transform: translateY(-180%); border: 2px solid var(--cyan, #22d3ee); border-radius: 6px; }
 .company-skip-link:focus { transform: none; }
 body .cinema-header *, body .footer * { box-sizing: border-box; }
@@ -27,7 +27,7 @@ body > .cinema-header { position: sticky; top: 0; z-index: 1000; width: 100%; ma
 body .footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; width: calc(100% - 40px); max-width: 1800px; margin: 40px auto 0; padding: 20px 0; border-top: 1px solid #416179; color: inherit; font: 13px/1.5 system-ui,sans-serif; }
 body .footer-brand { display: flex; align-items: center; gap: 12px; min-width: 0; max-width: 100%; }
 body .footer-brand img { width: 70px; height: 40px; object-fit: contain; }
-body .footer-brand-copy { display: grid; gap: 4px; min-width: 0; }
+body .footer-brand-copy { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; min-width: 0; }
 body .footer .company-brand-line { font-size: 12px; flex-wrap: nowrap; max-width: 100%; overflow-x: auto; }
 body .footer-links { display: flex; gap: 4px 16px; flex-wrap: wrap; min-width: 0; }
 body .footer-links a { display: inline-flex; align-items: center; min-height: 44px; }
