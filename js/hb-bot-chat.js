@@ -59,7 +59,7 @@ const boot=()=>{
   resizeHandle.addEventListener("pointerdown",event=>{if(window.innerWidth>=560&&!state.maximized)pointerStart(event,"resize");});
   win.addEventListener("keydown",event=>{if(event.key==="Escape")close();});
   window.addEventListener("resize",()=>{applyWindowState();saveWindowState();});
-  root.querySelector("#hbBotFull").addEventListener("click",()=>location.href=cyber?"/#content":"/ai-agent.html");
+  root.querySelector("#hbBotFull").addEventListener("click",()=>location.href=cyber?"/#content":"/ai-agent");
   root.querySelector("#hbBotClear").addEventListener("click",()=>{if(window.Adigun?.memory)window.Adigun.memory.clear();msgs.innerHTML="";add("Chat memory cleared. Start a new conversation.");});
   root.querySelectorAll("#hbBotSuggestions button").forEach(b=>b.addEventListener("click",()=>{input.value=b.textContent;form.requestSubmit()}));
   input.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();form.requestSubmit()}});

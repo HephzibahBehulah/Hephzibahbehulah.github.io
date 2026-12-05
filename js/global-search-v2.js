@@ -8,8 +8,8 @@
   const INPUT_ID = 'globalResourceSearch';
   const PAGE_INDEX = [
     { path: './', title: 'Home / Intelligence Map' },
-    { path: 'about.html', title: 'About' },
-    { path: 'contact.html', title: 'Contact' },
+    { path: '/about', title: 'About' },
+    { path: '/contact', title: 'Contact' },
     { path: 'ai-lab.html', title: 'AI Lab' }
   ];
 

@@ -69,7 +69,7 @@
         const row = document.createElement('li');
         const link = document.createElement('a');
         link.textContent = product.name;
-        link.href = product.workspaceUrl || product.url || `/products.html?${new URLSearchParams({ brand, q: product.name })}`;
+        link.href = product.workspaceUrl || product.url || `/products?${new URLSearchParams({ brand, q: product.name })}`;
         row.append(link);
         list.append(row);
       }

@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {canonicalPublicPath} from '../apps/public/assets/company-routes.mjs';
 
 const MAIN='https://hephzibahbehulah.com';
 const DOMAIN='hephzibahbehulah.com';
@@ -9,14 +10,14 @@ const text=value=>String(value).replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' 
 
 function publicUrl(relative){
  const normalized=relative.replaceAll(path.sep,'/');
- if(normalized.startsWith('_hb/')||/(^|\/)(?:admin|admin-tools|account|member)(?:\.html|\/|$)/i.test(normalized))return null;
+ if(normalized.startsWith('_hb/')||/^(?:portfolio|resources)\.html$/i.test(normalized)||/(^|\/)(?:admin|admin-tools|account|member)(?:\.html|\/|$)/i.test(normalized))return null;
  let host=MAIN,route='/'+normalized;
  for(const [app,origin] of Object.entries(APP_HOSTS))if(normalized.startsWith(`_apps/${app}/`)){
   host=origin;route='/'+normalized.slice(`_apps/${app}/`.length);break;
  }
  if(route.endsWith('/index.html'))route=route.slice(0,-10);
  else if(route==='/index.html')route='/';
- else if(host!==MAIN&&route.endsWith('.html'))route=route.slice(0,-5);
+ else if(route.endsWith('.html'))route=host===MAIN?(canonicalPublicPath(route)||route.slice(0,-5)):route.slice(0,-5);
  return host+route;
 }
 
@@ -33,6 +34,11 @@ function applyHtml(file,relative){
  if(!/<meta\b(?=[^>]*\bproperty=["']og:type["'])/i.test(html))html=html.replace(/<head\b[^>]*>/i,match=>`${match}<meta property="og:type" content="website">`);
  if(!/<link\b(?=[^>]*\brel=["']icon["'])/i.test(html))html=html.replace(/<head\b[^>]*>/i,match=>`${match}<link rel="icon" href="${MAIN}/favicon.ico">`);
  const url=publicUrl(relative);
+ if(url){
+  html=html.replace(/<link\b(?=[^>]*\brel=["']canonical["'])[^>]*>/gi,'');
+  html=html.replace(/<meta\b(?=[^>]*\bproperty=["']og:url["'])[^>]*>/gi,'');
+  html=html.replace(/<head\b[^>]*>/i,match=>`${match}<link rel="canonical" href="${escape(url)}">`);
+ }
  if(url&&!/<meta\b(?=[^>]*\bproperty=["']og:url["'])/i.test(html))html=html.replace(/<head\b[^>]*>/i,match=>`${match}<meta property="og:url" content="${escape(url)}">`);
  const learning=/academy|learn|learning|engineering|simulator|breadboard|plc|pentest|resource|course|tutorial/i.test(`${title} ${relative}`);
  if(url&&learning&&!/"@type"\s*:\s*"LearningResource"/i.test(html)){
