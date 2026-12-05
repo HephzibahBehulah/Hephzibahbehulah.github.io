@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="/assets/cinematic-public.css">
 <script src="/assets/cinematic-public.js" defer></script>
 <script src="/assets/phase0-preferences.js" defer></script><link rel="stylesheet" href="/assets/phase0-identity.css"><link rel="stylesheet" href="/assets/company-navigation.css"><link rel="stylesheet" href="/assets/phase0-preferences.css"></head>
-<body class="cinema-page">
+<body class="cinema-page"><a class="company-skip-link" href="#main-content">Skip to content</a>
 <header class="cinema-header">
   <div class="cinema-header-inner">
     <div class="brand"><a class="brand-home" href="/" aria-label="Hephzibah Behulah home"><img class="identity-mark" src="/assets/corporate/hephzibah-behulah-mark.png" width="250" height="162" alt=""><span class="identity-wordmark">Hephzibah<span>Behulah</span></span></a></div>
@@ -16,17 +16,17 @@
     <button class="cinema-menu-toggle" type="button" aria-expanded="false" aria-controls="public-menu" hidden>Menu</button>
     <div id="public-menu" class="cinema-menu">
       <nav aria-label="Main navigation">
-        <a href="/products">Products</a>
-        <a href="/films" aria-current="page">Films &amp; Stories</a>
-        <a href="/about">About</a>
-        <a href="/contact">Contact</a>
+        <a href="/products" data-menu-icon="▦" title="Products" aria-label="Products">Products</a>
+        <a href="/films" aria-current="page" data-menu-icon="▶" title="Films &amp; Stories" aria-label="Films &amp; Stories">Films &amp; Stories</a>
+        <a href="/about" data-menu-icon="ⓘ" title="About" aria-label="About">About</a>
+        <a href="/contact" data-menu-icon="✉" title="Contact" aria-label="Contact">Contact</a>
       </nav>
 
     </div>
       <div class="cinema-utilities"><select class="site-language" data-site-language aria-label="Language"><option value="en" lang="en">English</option><option value="de" lang="de">Deutsch</option><option value="yo" lang="yo">Yorùbá</option><option value="pcm" lang="pcm">Nigerian Pidgin</option></select><a class="account-indicator" data-account-indicator href="/account" aria-label="Open account" title="Open account"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0M12 13a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/></svg><i data-account-dot aria-hidden="true"></i></a><button class="site-theme" title="Change colour theme" data-site-theme type="button" aria-label="Switch to light theme">☀</button></div>
   </div>
 </header>
-<main class="cinema-page-main">
+<main id="main-content" class="cinema-page-main">
 <h1>Films &amp; Stories.</h1>
 <p class="cinema-lead">See the brands, products, and people behind the work.</p>
 <section id="company-film" class="cinema-feature"><div><h2>The company film</h2><p>A 45-second film introducing the five fields that make up Hephzibah Behulah.</p><p><a href="/brands">Explore the brands</a></p><details><summary>Read the film outline</summary><p>The opening alternates between the company values and glimpses of Bible study, technical design and other interfaces. The brand sequence shows electrical design and lighting, an analyst reviewing paperwork, AI and learning interfaces, a Scripture reader, and a civic research scene. The film closes with the company identity.</p></details></div><video controls playsinline preload="none" poster="/assets/showroom/company-opening.jpg" aria-label="Hephzibah Behulah company film" width="1280" height="720"><source src="/assets/showroom/company-feature.mp4" type="video/mp4"><track kind="captions" src="/assets/showroom/company-feature.en.vtt" srclang="en" label="English"></video><details class="cinema-film-description"><summary>Read the transcript</summary><p>Faith, innovation, intelligence, and leadership. Five fields of work, one place to explore them. See how the tools work and choose one to try. Design circuits and see how systems respond. Explore market research and financial education. Try practical tools for artificial intelligence. Read Scripture and compare passages. Explore civic education and public policy. Choose a brand and explore its work.</p></details></section>

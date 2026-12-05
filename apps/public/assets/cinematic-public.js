@@ -1,4 +1,40 @@
 (() => {
+  const header = document.querySelector('.cinema-header');
+  if (header && typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(() => document.documentElement.style.setProperty('--company-header-height', `${header.getBoundingClientRect().height}px`)).observe(header);
+  }
+  // Catalogues and tool results can add links after the initial page load.
+  import('/assets/company-routes.mjs').then(({ canonicalPublicPath }) => {
+    function normalize(link) {
+      let url;
+      try { url = new URL(link.getAttribute('href'), location.href); } catch { return; }
+      if (!['http:', 'https:'].includes(url.protocol)) return;
+      const companyHost = url.hostname === 'hephzibahbehulah.com' || url.hostname.endsWith('.hephzibahbehulah.com');
+      if (companyHost || url.origin === location.origin) {
+        if (link.target === '_blank') link.removeAttribute('target');
+      }
+      if (url.origin === location.origin || ['hephzibahbehulah.com', 'www.hephzibahbehulah.com'].includes(url.hostname)) {
+        const canonical = canonicalPublicPath(url.pathname);
+        if (canonical && canonical !== url.pathname) {
+          url.pathname = canonical;
+          link.href = url.origin === location.origin ? url.pathname + url.search + url.hash : url.href;
+        }
+      }
+    }
+    document.querySelectorAll('a[href]').forEach(normalize);
+    new MutationObserver(records => {
+      const links = new Set();
+      for (const record of records) {
+        if (record.type === 'attributes') links.add(record.target);
+        for (const node of record.addedNodes) {
+          if (node.nodeType !== 1) continue;
+          if (node.matches('a[href]')) links.add(node);
+          node.querySelectorAll('a[href]').forEach(link => links.add(link));
+        }
+      }
+      links.forEach(normalize);
+    }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['href', 'target'] });
+  }).catch(() => { /* Source links already use canonical routes. */ });
   const brandGrid = document.getElementById('divisionGrid');
   if (brandGrid) {
     const pauseBrandPreviews = playing => {

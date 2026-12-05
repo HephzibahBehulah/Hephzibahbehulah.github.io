@@ -226,7 +226,7 @@ html[data-hb-theme="light"] .grid-estimates dd { color:#125d71; }
 <script src="/assets/cinematic-public.js" defer></script>
 <script type="module" src="/assets/cinematic-hero.mjs"></script>
 <link rel="stylesheet" href="/assets/company-navigation.css"></head>
-<body>
+<body><a class="company-skip-link" href="#top">Skip to content</a>
 <header class="cinema-header">
   <div class="cinema-header-inner">
     <div class="brand"><a class="brand-home" href="/" aria-label="Hephzibah Behulah home"><img class="identity-mark" src="/assets/corporate/hephzibah-behulah-mark.png" width="250" height="162" alt=""><span class="identity-wordmark">Hephzibah<span>Behulah</span></span></a></div>
@@ -234,10 +234,10 @@ html[data-hb-theme="light"] .grid-estimates dd { color:#125d71; }
     <button class="cinema-menu-toggle" type="button" aria-expanded="false" aria-controls="public-menu" hidden>Menu</button>
     <div id="public-menu" class="cinema-menu">
       <nav aria-label="Main navigation">
-        <a href="/products">Products</a>
-        <a href="/films">Films &amp; Stories</a>
-        <a href="/about">About</a>
-        <a href="/contact">Contact</a>
+        <a href="/products" data-menu-icon="▦" title="Products" aria-label="Products">Products</a>
+        <a href="/films" data-menu-icon="▶" title="Films &amp; Stories" aria-label="Films &amp; Stories">Films &amp; Stories</a>
+        <a href="/about" data-menu-icon="ⓘ" title="About" aria-label="About">About</a>
+        <a href="/contact" data-menu-icon="✉" title="Contact" aria-label="Contact">Contact</a>
       </nav>
 
     </div>
