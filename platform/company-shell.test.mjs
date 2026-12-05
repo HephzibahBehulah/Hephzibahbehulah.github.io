@@ -10,3 +10,8 @@ test('all corporate public pages use the identical approved header and footer',(
  }
  assert.ok(count>=10);
 });
+
+test('account entry keeps the same public shell without changing authentication',()=>{
+ const html=fs.readFileSync(new URL('./account.html',import.meta.url),'utf8');
+ assert.ok(html.includes(shell.header)&&html.includes(shell.footer));assert.ok(html.includes('id="hb-account-form"'));assert.ok(html.includes('/_hb/account-page.js'));
+});
