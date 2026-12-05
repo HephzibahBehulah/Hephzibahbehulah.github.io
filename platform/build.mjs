@@ -9,6 +9,8 @@ import {copySharedAssets} from './release-assets.mjs';
 import {stampRelease} from './release-stamp.mjs';
 import {generateSeo} from './seo.mjs';
 import {approvedProducts} from './approved-products.mjs';
+import {homepageProducts} from './public-product-sync.mjs';
+import vm from 'node:vm';
 import {injectSitewideTheme} from './sitewide-theme.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -40,6 +42,8 @@ copy(root,destination,{main:true});
 copy(path.join(root,'apps/public'),destination);
 const approvals=JSON.parse(fs.readFileSync(path.join(root,'platform/approved-products.json'),'utf8'));
 fs.writeFileSync(path.join(destination,'assets/approved-products.json'),JSON.stringify({products:approvedProducts(approvals)}));
+const catalogueContext={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'apps/public/assets/phase0-public-catalog.js'),'utf8'),catalogueContext);
+fs.writeFileSync(path.join(destination,'assets/home-products.json'),JSON.stringify(homepageProducts(catalogueContext.window.HB_PHASE0_CATALOG.products,approvals)));
 copy(path.join(root,'packages/shared-data/data'),path.join(destination,'data'),{excludeSourceLibrary:true});
 copySharedAssets(root,destination);
 copy(cyber,path.join(destination,'_apps/cyber'),{cyberApp:true});

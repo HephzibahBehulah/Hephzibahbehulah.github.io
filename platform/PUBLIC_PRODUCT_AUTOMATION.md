@@ -1,0 +1,33 @@
+# Automatic public product updates
+
+The corporate homepage shows a compact selection of published products under the five existing brands. Products and Films retain their current layouts. Repository activity, commit messages, private issues, build logs, tokens and update timestamps are never included in the homepage feed.
+
+## What runs automatically
+
+`.github/workflows/public-product-listings.yml` discovers company product domains through the existing Cloudflare credentials. It runs on a product notification, a manual request, and approximately every 15 minutes (GitHub may delay schedules). No product GitHub repository needs to be public: discovery reads the deployed website, not repository files.
+
+The reconciler checks **existing as well as new products**. Only explicit public metadata can add or revise a listing. It does not infer a new product from an internal repository, a hostname, a README or a page title. A code push without changed public product metadata leaves the description unchanged; visitors opening the product see the current deployed app.
+
+A successful catalogue change is committed to main. The workflow explicitly requests the existing production release workflow because commits made with `GITHUB_TOKEN` do not start another push workflow. It verifies both published JSON catalogues before completing. It does not deploy through a second Cloudflare pipeline. Action failures use GitHub's normal notification settings; workflow summaries and logs remain in GitHub.
+
+## One-time setup in each product repository
+
+1. Copy `platform/hb-product.example.json` into the product's static public output as `/.well-known/hb-product.json`. Update the repository, name, description, brand and exact live URL. Vite commonly uses `public/.well-known/hb-product.json`; a plain static site uses `.well-known/hb-product.json`. GitHub Pages needs `.nojekyll` to retain this directory. The deployed endpoint must return JSON directly, without redirecting.
+2. Use one of `Elektroniker`, `Trading`, `AI`, `Evangelist`, `Politics` for `division`. Use `status: published` only for an experience ready for the public. Keep this document strictly public. Update its description whenever the public benefits or capabilities change. Credentials and internal release notes belong elsewhere.
+3. For prompt notifications, copy `.github/workflow-templates/notify-public-product.yml` into the product repository as `.github/workflows/notify-public-product.yml`. Match `Deploy product` to its actual production workflow name and its default branch if different from main. This runs **after a successful production deployment**, on a published release, or manually. It does not publish failed builds or pull-request previews.
+4. Configure `HB_PUBLIC_CATALOG_TOKEN` for that product workflow: a fine-grained PAT with Contents:write on **only** `HephzibahBehulah/Hephzibahbehulah.github.io`, or an equivalent GitHub App installation token. A product's default `GITHUB_TOKEN` cannot notify a different repository. This token is used only by Actions; never add it to product metadata or browser JavaScript. An App token must be minted in an earlier step because installation tokens expire.
+5. Deploy the product and run its notification workflow. Check “Publish public product updates” in the corporate repository's Actions tab. Without the notification secret, scheduled discovery still picks up valid deployed metadata.
+
+Current discovery is intentionally scoped to the company's `adigun*.hephzibahbehulah.com` product domains and `HephzibahBehulahHQ` repositories. New private repos without a live, explicitly published product document stay off the public site. Creating a GitHub repository alone is not a public launch.
+
+## Withdraw a listing
+
+Keep its metadata endpoint available with version, repository, URL and `status: unlisted`. The next sync removes it from the homepage feed and from the managed approved listings. A temporary outage or missing metadata does not silently delete an approved product. Existing hand-curated entries on other pages may require an editorial withdrawal there too.
+
+## Scope and guarantees
+
+Only name, public description, brand and launch URL are sent to the homepage. New or changed public descriptions move to the front of the selection. Visitors can filter by the five brands. The complete Products catalogue already has a description-only fallback for new approved tools; the automation does not invent lessons, screenshots or video advertisements. Existing films remain curated and unchanged.
+
+Scheduled discovery is active once the central workflow is on main. Immediate notifications require the one-time setup above in each product repo; copying the template into this corporate repo alone does not install it across the organization. GitHub permissions or branch rules can reject catalogue commits; the workflow fails visibly rather than bypassing those rules.
+
+Validate with `node --test platform/*.test.mjs`. Build through `node platform/release.mjs`. After production release, run `node platform/verify-public-catalog.mjs` and confirm `/_hb/release.json` matches the merged main commit.
