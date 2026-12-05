@@ -19,7 +19,8 @@ jobs:
           node --check js/mega-tools.js
           node --check js/progressive-disclosure.js
           node --check cyber-os/cybersecurity-tools-academy.js
-      - name: Check shared assets are wired to all target pages
+      - name: Validate homepage disclosure and legacy navigation
         run: |
-          grep -q "progressive-disclosure.css" apps/public/profile-tools.html
-          grep -q "progressive-disclosure.js" apps/public/profile-tools.html
+          node --check apps/public/assets/home-universe.js
+          node --check apps/public/assets/home-intelligence-map.js
+          node --test platform/home-universe.test.mjs

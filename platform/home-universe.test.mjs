@@ -11,6 +11,7 @@ test('homepage retains all learning-tool controls while removing the repository 
 test('homepage menus resolve to real unique sections without a product or film catalog',()=>{
  const ids=[...home.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(ids).size,ids.length,'unique IDs');
  for(const match of home.matchAll(/\bhref="#([^"]+)"/g))assert.ok(ids.includes(match[1]),'Anchor target '+match[1]);
+ for(const asset of ['home-universe.css','home-universe.js','home-intelligence-map.js'])assert.ok(home.includes('/assets/'+asset),'Homepage asset '+asset);
  for(const id of ['profile','brands','intelligence-tree','ai-agent','terminal','bible-quiz'])assert.ok(ids.includes(id));
  assert.doesNotMatch(home,/id="(?:productGrid|productShowcase|company-preview)"|phase0-showroom\.js|cinematic-hero\.mjs/);
  assert.equal((home.match(/<header class="cinema-header"/g)||[]).length,1);assert.equal((home.match(/<footer class="footer"/g)||[]).length,1);
