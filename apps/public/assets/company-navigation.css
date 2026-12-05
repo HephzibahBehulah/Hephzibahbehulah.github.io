@@ -29,6 +29,10 @@ body .footer a { color: inherit; }
 body .footer-copyright { font-size: 12px; }
 html[data-theme="light"] .cinema-header { background: #f8fafc; color: #122439; }
 html[data-theme="light"] .cinema-header :is(.cinema-menu,.site-language,.site-theme,.account-indicator,.cinema-menu-toggle) { background: #f0f5fa; color: #122439; border-color: #9aafc4; }
+/* The film backdrop remains dark in both themes. */
+html[data-theme="light"] .hero.cinema-opening .hero-copy h1 { color: #f8fafc; }
+html[data-theme="light"] .hero.cinema-opening .hero-copy > p { color: #cfdee7; }
+html[data-theme="light"] .hero.cinema-opening .hero-copy > .cinema-signature { color: #87e8f3; }
 .cinema-header .account-indicator i { position: absolute; right: 3px; bottom: 3px; width: 7px; height: 7px; border-radius: 50%; background: #8290a0; }
 .cinema-header .account-indicator[data-authenticated="true"] i { background: #3ddc97; }
 .cinema-header .account-indicator[data-account-state="unknown"] i { background: #f2b84b; }
