@@ -42,6 +42,7 @@ test('film page presents videos and downloads without transcript panels',()=>{
  assert.match(script,/download\.download = film\.id/);
  assert.match(page,/<video[^>]+controls[^>]+playsinline[^>]+preload="none"/);
  assert.doesNotMatch(page,/<video[^>]+autoplay/);
+ for(const brand of library.brands)assert.doesNotMatch(read('apps/public/brand-'+brand.slug+'.html'),/Read the (transcript|visual description)/i);
 });
 test('featured player and share links resolve to the same downloadable media',()=>{
  const film=library.films.find(f=>f.id===library.featured);assert.ok(film);

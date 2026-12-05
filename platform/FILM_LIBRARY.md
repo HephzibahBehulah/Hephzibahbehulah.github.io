@@ -64,9 +64,9 @@ working local media paths, caption files, clean video controls and downloads,
 and the absence of transcript panels. Browser verification should cover search,
 brand/type filters, empty results, deep links, playback, selected-file download,
 sharing, themes and narrow/wide layouts. Media verification must check H.264/AAC,
-1920×1080 output, positive duration and caption timing. Validate physical iOS/
-Android devices separately when available; Linux WebKit may lack an H.264
-GStreamer decoder even when its layout checks pass.
+1920×1080 output, positive duration and caption timing. Browser emulation does not replace tests on physical iOS/Android devices. On
+restricted Linux hosts, allow WebKit access to its `/var/tmp` media cache before
+checking playback.
 
 Production publication follows root AGENTS.md: GitHub Actions deploys main.
 Do not deploy from Cloudflare Workers Builds or a local Wrangler invocation.
