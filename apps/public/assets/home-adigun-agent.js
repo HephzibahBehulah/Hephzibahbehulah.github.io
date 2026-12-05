@@ -13,7 +13,16 @@ async function ask(q,attachments=[],options={}){
     const current={role:"user",content:userText};
     const messages=[...prior,current];
     const r=await fetch("/api/chat",{method:"POST",headers:{"content-type":"application/json","x-hb-session":sid},body:JSON.stringify({messages,siteContext})});
-    const d=await r.json().catch(()=>({}));
+    let d;
+    if((r.headers.get("content-type")||"").includes("text/event-stream")){
+      let answer="";
+      for(const line of (await r.text()).split(/\r?\n/)){
+        if(!line.startsWith("data:"))continue;
+        const payload=line.slice(5).trim();if(!payload||payload==="[DONE]")continue;
+        try{const item=JSON.parse(payload);answer+=item.response||item.choices?.[0]?.delta?.content||"";}catch{}
+      }
+      d={ok:r.ok,answer};
+    }else d=await r.json().catch(()=>({}));
     for(const a of d.actions||[]){if(a.action==="navigate")location.href=a.target;if(a.action==="terminal"&&window.HBTerminalExpansion)window.HBTerminalExpansion.run(a.target)}
     if(d?.answer){if(persist&&memory){memory.append("user",userText);memory.append("assistant",String(d.answer))}return d}
     return{ok:false,answer:"ADIGUN AI gateway is currently unavailable. Please try again shortly.",source:"gateway-error",error:d?.error||"AI gateway unavailable",ragUsed:false,actions:[]};
