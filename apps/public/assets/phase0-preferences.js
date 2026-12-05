@@ -1,6 +1,28 @@
 (() => {
   const languages = ['en', 'de', 'yo', 'pcm'];
   const translations = {
+    'About': ['Über uns', 'Nípa wa', 'About us'],
+    'Films & Stories': ['Filme & Geschichten', 'Fídíò àti ìtàn', 'Films and tori'],
+    'Menu': ['Menü', 'Àkójọ', 'Menu'],
+    'Skip to content': ['Zum Inhalt springen', 'Lọ sí àkóónú', 'Go to the content'],
+    'Your name': ['Ihr Name', 'Orúkọ rẹ', 'Your name'],
+    'Your email': ['Ihre E-Mail-Adresse', 'Àdírẹ́sì í-meèlì rẹ', 'Your email'],
+    'Your message': ['Ihre Nachricht', 'Ọ̀rọ̀ rẹ', 'Your message'],
+    'Which brand?': ['Welche Marke?', 'Àmì ọjà wo?', 'Which brand?'],
+    'Product question': ['Produktfrage', 'Ìbéèrè nípa ọjà', 'Product question'],
+    'Collaboration': ['Zusammenarbeit', 'Ìfọwọ́sowọ́pọ̀', 'Work together'],
+    'Feedback': ['Feedback', 'Èrò rẹ', 'Feedback'],
+    'Something else': ['Etwas anderes', 'Nǹkan mìíràn', 'Something else'],
+    'Not sure / General enquiry': ['Allgemeine Anfrage', 'Ìbéèrè gbogbogbò', 'General question'],
+    'Prepare email': ['E-Mail vorbereiten', 'Pèsè í-meèlì', 'Prepare email'],
+    'Copy message': ['Nachricht kopieren', 'Ṣẹ̀dà ọ̀rọ̀', 'Copy message'],
+    'Follow your curiosity.': ['Folgen Sie Ihrer Neugier.', 'Tẹ̀ lé ohun tí o fẹ́ mọ̀.', 'Follow wetin you wan learn.'],
+    'Find your world': ['Finden Sie Ihren Bereich', 'Wá ẹ̀ka rẹ', 'Find your own area'],
+    'Start a conversation': ['Gespräch beginnen', 'Bẹ̀rẹ̀ ìjíròrò', 'Start a conversation'],
+    'Bring your perspective.': ['Bringen Sie Ihre Perspektive ein.', 'Mú èrò rẹ wá.', 'Bring your own view.'],
+    'Before you say hello.': ['Bevor Sie Hallo sagen.', 'Kí o tó kí wa.', 'Before you say hello.'],
+    'Message copied. Choose a contact channel in the footer to send it.': ['Nachricht kopiert. Wählen Sie zum Senden einen Kontaktkanal in der Fußzeile.', 'A ti ṣẹ̀dà ọ̀rọ̀. Yan ọ̀nà ìbánisọ̀rọ̀ ní ìsàlẹ̀ ojú ìwé láti fi ránṣẹ́.', 'Message don copy. Choose contact channel for footer to send am.'],
+    'Please enter your name and a message.': ['Bitte geben Sie Ihren Namen und eine Nachricht ein.', 'Jọ̀wọ́ kọ orúkọ rẹ àti ọ̀rọ̀ kan.', 'Abeg enter your name and message.'],
     'Open your account': ['Ihr Konto öffnen', 'Ṣí àkáǹtì rẹ', 'Open your account'],
     'Sign in or create an account': ['Anmelden oder Konto erstellen', 'Wọlé tàbí dá àkáǹtì sílẹ̀', 'Sign in or make account'],
     'Account status unavailable': ['Kontostatus nicht verfügbar', 'A kò rí ipò àkáǹtì', 'Account status no dey available'],
@@ -119,7 +141,7 @@
   let theme = sharedPreference('hb-colour-theme') === 'light' ? 'light' : 'dark';
   const switches = document.querySelectorAll('[data-site-language]');
   const toggles = document.querySelectorAll('[data-site-theme]');
-  const attributes = ['aria-label', 'placeholder'];
+  const attributes = ['aria-label', 'placeholder', 'title'];
 
   function translate(value) {
     return value.replace(/^(\s*)(.*?)(\s*(?:[↓↗→]\s*)?)$/u, (whole, before, label, after) => {
@@ -131,12 +153,13 @@
 
   function localize(element) {
     if (element.nodeType === Node.TEXT_NODE) {
-      if (element.parentElement?.closest('script, style, select, textarea')) return;
+      if (element.parentElement?.closest('script, style, select[data-site-language], textarea, [translate="no"]')) return;
       const value = translate(element.data);
       if (value !== element.data) element.data = value;
       return;
     }
     if (element.nodeType !== Node.ELEMENT_NODE) return;
+    if (element.closest('[translate="no"]')) return;
     for (const attr of attributes) {
       const label = element.getAttribute(attr);
       if (label === null) continue;

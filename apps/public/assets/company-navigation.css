@@ -46,6 +46,9 @@ html[data-theme="light"] .hero.cinema-opening .hero-copy > .cinema-signature { c
 .cinema-filters label { max-width: 100%; }
 .cinema-feature video { max-width: 100%; }
 .cinema-cards a { overflow-wrap: anywhere; }
+/* Fieldset legends have intrinsic widths in Safari unless explicitly bounded. */
+[data-hb-company-shell] fieldset { min-inline-size: 0; max-width: 100%; }
+[data-hb-company-shell] legend { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
 @media(min-width:971px) and (max-width:1250px) {
  .cinema-header .cinema-menu nav > a[data-menu-icon] { display: grid; place-items: center; min-width: 44px; min-height: 44px; font-size: 0; padding: 4px; }
  .cinema-header .cinema-menu nav > a[data-menu-icon]::before { content: attr(data-menu-icon); font-size: 20px; }

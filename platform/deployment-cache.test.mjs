@@ -11,7 +11,7 @@ test('public landing pages ignore validators from an older browser release',asyn
   assert.equal(request.headers.get('if-modified-since'),null);
   return new Response('fresh page',{headers:{'content-type':'text/html',etag:'fresh'}});
  }}});
- for(const path of ['/','/films.html']){
+ for(const path of ['/','/films']){
   const response=await publicWorker.fetch(new Request('https://hephzibahbehulah.com'+path,{headers:{'if-none-match':'old','if-modified-since':'Mon, 30 Nov 2026 00:00:00 GMT'}}),{});
   assert.equal(response.status,200);
   assert.equal(response.headers.get('cache-control'),'private, no-store');
