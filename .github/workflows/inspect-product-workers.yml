@@ -1,6 +1,14 @@
 name: Inspect existing product Worker bindings
 on:
   workflow_dispatch:
+    inputs:
+      target:
+        description: Existing Workers to inspect without changing configuration
+        type: choice
+        default: public-products
+        options:
+          - public-products
+          - admin-control
 permissions:
   contents: read
 jobs:
@@ -15,8 +23,27 @@ jobs:
           node-version: '22'
       - name: Verify the read-only inspector and secret redaction
         run: node --test platform/inspect-worker-bindings.test.mjs
+      - name: Keep Admin inspection metadata in a private repository
+        env:
+          INSPECTION_TARGET: ${{ inputs.target || 'public-products' }}
+          REPOSITORY_PRIVATE: ${{ github.event.repository.private }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ "$INSPECTION_TARGET" = 'admin-control' ]; then
+            if [ "$REPOSITORY_PRIVATE" != 'true' ]; then
+              echo '::error::Admin inspection requires a private repository for its metadata and logs.'
+              exit 1
+            fi
+            current_private=$(gh api --method GET "repos/$GITHUB_REPOSITORY" --jq '.private == true')
+            if [ "$current_private" != 'true' ]; then
+              echo '::error::The repository is no longer confirmed private; Admin inspection is blocked.'
+              exit 1
+            fi
+          fi
       - name: Read current bindings and product mappings without changing configuration
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: node platform/inspect-worker-bindings.mjs
+          INSPECTION_TARGET: ${{ inputs.target || 'public-products' }}
+        run: node platform/inspect-worker-bindings.mjs "$INSPECTION_TARGET"
