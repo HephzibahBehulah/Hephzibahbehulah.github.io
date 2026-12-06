@@ -3,11 +3,11 @@ on:
   workflow_dispatch:
   pull_request:
   push:
-    branches: ["main", "codex/**"]
+    branches: ["main"]
     tags: ["deploy-*"]
 concurrency:
   group: integrated-platform-${{ (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/deploy-')) && 'production' || github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 permissions:
   contents: read
 jobs:
