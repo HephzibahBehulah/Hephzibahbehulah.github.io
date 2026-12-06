@@ -119,13 +119,14 @@
       "publicChangedAt": "2026-12-06T20:10:17.628Z"
     },
     {
-      "repository": "HephzibahBehulahHQ/AdigunMultiEditor",
+      "repository": "HephzibahBehulahHQ/adigunmultieditor",
       "name": "AdigunMultiEditor",
       "description": "Draw electrical schematics, wire PLC inputs, and map networks in the studio.",
       "captureAlt": "AdigunMultiEditor schematic canvas with its component toolbar and diagram properties.",
-      "division": "AI",
+      "division": "Elektroniker",
       "status": "published",
-      "url": "https://adigunmultieditor.hephzibahbehulah.com/"
+      "url": "https://adigunmultieditor.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-06T21:18:08.770Z"
     },
     {
       "repository": "HephzibahBehulahHQ/adigunoscilloscope",
