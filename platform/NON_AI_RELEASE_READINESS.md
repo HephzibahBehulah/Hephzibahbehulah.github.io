@@ -1,5 +1,7 @@
 # Non-AI deployment readiness
 
+> Historical preparation snapshot from 5 December 2026. Its blocked-runner and disabled-Pages statements are superseded by `NON_AI_ROLLOUT_STATUS.md` (6 December 2026). Retained revision receipts below are historical, not current deployment claims.
+
 Prepared 5 December 2026. AI drafting and new AI capability work are deferred. This report does not authorise a new deployment pipeline. Approved interfaces and independent product repositories/runtimes are preserved.
 
 ## Verified corporate release
