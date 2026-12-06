@@ -38,6 +38,15 @@
       "publicChangedAt": "2026-12-06T13:47:42.814Z"
     },
     {
+      "repository": "HephzibahBehulahHQ/adiguncyberspace",
+      "name": "AdigunCyberSpace",
+      "description": "Browser practice labs for evidence, access-control decisions, network layers and SHA-256 integrity, with a bundled-fixture terminal.",
+      "division": "AI",
+      "status": "published",
+      "url": "https://adiguncyberspace.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-06T20:12:02.652Z"
+    },
+    {
       "repository": "HephzibahBehulahHQ/AdigunDrawSheet",
       "name": "AdigunDrawSheet",
       "description": "Map systems, workflows, and decisions in Diagram Studio.",
@@ -121,11 +130,11 @@
     {
       "repository": "HephzibahBehulahHQ/adigunoscilloscope",
       "name": "AdigunOscilloscope",
-      "description": "Visit the AdigunOscilloscope project page.",
+      "description": "A browser-based synthetic signal lab with sampling, timebase, triggering, RMS measurements, aliasing experiments and CSV exports.",
       "division": "Elektroniker",
-      "status": "unlisted",
+      "status": "published",
       "url": "https://adigunoscilloscope.hephzibahbehulah.com/",
-      "publicChangedAt": "2026-12-06T19:53:31.509Z"
+      "publicChangedAt": "2026-12-06T20:12:02.652Z"
     },
     {
       "repository": "HephzibahBehulahHQ/adigunpowerlab",
