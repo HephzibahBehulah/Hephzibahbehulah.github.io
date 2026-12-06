@@ -43,3 +43,19 @@ test('domain discovery reconciles new and existing deployed metadata end to end'
   assert.equal(run().status,0);assert.equal(await fs.readFile(path.join(temp,'approved-products.json'),'utf8'),first,'unchanged metadata creates no churn');
  }finally{await fs.rm(temp,{recursive:true,force:true});}
 });
+
+test('automatic refresh retains the owner-assigned brand and accepts new public capabilities', () => {
+  const repo='HephzibahBehulahHQ/AdigunGamesBank';
+  const stale={...metadata,repository:repo,name:'Adigun GamesBank',division:'AI',
+    description:'Updated native game capabilities.',url:'https://adigungamesbank.hephzibahbehulah.com/'};
+  const incoming=productMetadata(repo,stale);
+  assert.ok(incoming);
+  const old={...incoming,division:'Trading',description:'Old public description.'};
+  const merged=mergeProductMetadata([old],[incoming],'2026-12-06T00:00:00Z');
+  const publicFeed=homepageProducts([],{version:1,products:merged});
+  assert.equal(publicFeed.products[0].division,'Trading');
+  assert.equal(publicFeed.products[0].description,stale.description);
+  assert.deepEqual(mergeProductMetadata(merged,[incoming],'2026-12-07T00:00:00Z'),merged);
+  const withdrawn=mergeProductMetadata(merged,[productMetadata(repo,{...stale,status:'unlisted'})],'2026-12-07T00:00:00Z');
+  assert.deepEqual(homepageProducts([],{version:1,products:withdrawn}).products,[]);
+});

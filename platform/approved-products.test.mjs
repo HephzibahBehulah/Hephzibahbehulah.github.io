@@ -27,3 +27,21 @@ test('live homepage registry emits only explicitly published metadata', async()=
  const registry=JSON.parse(fs.readFileSync(new URL('./approved-products.json',import.meta.url),'utf8'));
  for(const listing of approvedProducts(registry))assert.ok(registry.products.some(entry=>entry.status==='published'&&entry.name===listing.name&&entry.url===listing.url));
 });
+
+test('explicit company brand assignments survive stale product metadata', () => {
+  const entry = (slug, division) => ({...product, name:slug, repository:'HephzibahBehulahHQ/'+slug,
+    division, url:'https://'+slug.toLowerCase()+'.hephzibahbehulah.com/'});
+  const result = approvedProducts({version:1,products:[
+    entry('AdigunGamesBank','AI'), entry('AdigunMultiEditor','Trading'),
+    entry('AdigunNewTool','AI'), entry('AdigunOtherTool','Trading')
+  ]});
+  assert.deepEqual(result.map(item=>item.division),['Trading','Elektroniker','AI','Trading']);
+});
+
+test('company brand assignment does not publish invalid or unavailable entries', () => {
+  const game={...product,name:'AdigunGamesBank',repository:'HephzibahBehulahHQ/AdigunGamesBank',
+    url:'https://adigungamesbank.hephzibahbehulah.com/'};
+  for(const patch of [{status:'draft'},{status:'unlisted'},{division:'Unknown'},{url:'https://evil.example/'}]) {
+    assert.deepEqual(approvedProducts({version:1,products:[{...game,...patch}]}),[]);
+  }
+});
