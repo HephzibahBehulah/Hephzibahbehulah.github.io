@@ -1,8 +1,8 @@
 import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 
-const names = ['adigunlightdesign-account-preview','adigunelectrocad-account-preview'];
-const hosts = ['adigunlightdesign.hephzibahbehulah.com','adigunelectrocad.hephzibahbehulah.com'];
+const names = ['adigunlightdesign-account-preview','adigunelectrocad-account-preview','adiguncabinlighting-product'];
+const hosts = ['adigunlightdesign.hephzibahbehulah.com','adigunelectrocad.hephzibahbehulah.com','adiguncabinlighting.hephzibahbehulah.com'];
 export async function inspectWorkerBindings({accountId, token, request = fetch}) {
   if (!/^[a-f0-9]{32}$/i.test(accountId || '') || !token) throw Error('Configure the existing Cloudflare account credentials');
   async function get(resource) {
