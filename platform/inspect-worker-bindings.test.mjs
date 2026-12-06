@@ -21,7 +21,7 @@ function fixture(denyRoutes=false) {
 test('all inspection requests are GET and no binding values or private unrelated routes are reported',async()=>{
   const f=fixture(), result=await inspectWorkerBindings({accountId,token:'never-print-this-token',request:f.request});
   const text=JSON.stringify(result);
-  assert.equal(result.workers.length,2);assert.equal(result.routes.length,2);assert.equal(result.customDomains.length,1);
+  assert.equal(result.workers.length,3);assert.equal(result.workers[2].name,'adiguncabinlighting-product');assert.equal(result.routes.length,2);assert.equal(result.customDomains.length,1);
   for(const secret of ['never-print-this-token','must-not-print','also-do-not-print','privateNote','private.example','internal.example'])assert.equal(text.includes(secret),false,secret);
   assert.ok(f.calls.every(call=>call.method==='GET'));
   assert.equal(result.workers[0].bindings.find(b=>b.name==='ACCOUNT_LIMITER').namespace_id,'60');
