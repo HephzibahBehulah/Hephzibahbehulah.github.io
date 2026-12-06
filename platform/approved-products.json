@@ -101,6 +101,15 @@
       "publicChangedAt": "2026-12-06T00:49:47.588Z"
     },
     {
+      "repository": "HephzibahBehulahHQ/adigunmachinelearning",
+      "name": "AdigunMachineLearning",
+      "description": "Explore original synthetic data, fit regression models and compare held-out predictions in a local browser lab.",
+      "division": "AI",
+      "status": "published",
+      "url": "https://adigunmachinelearning.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-06T20:10:17.628Z"
+    },
+    {
       "repository": "HephzibahBehulahHQ/AdigunMultiEditor",
       "name": "AdigunMultiEditor",
       "description": "Draw electrical schematics, wire PLC inputs, and map networks in the studio.",
