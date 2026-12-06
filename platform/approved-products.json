@@ -2,6 +2,24 @@
   "version": 1,
   "products": [
     {
+      "repository": "HephzibahBehulahHQ/adigun-aibible",
+      "name": "Adigun-AiBible",
+      "description": "Scripture study app with 29 named text editions across 18 source languages, passage comparison, local study, and a word-and-phrase concordance.",
+      "division": "Evangelist",
+      "status": "published",
+      "url": "https://adigun-aibible.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-06T00:33:42.741Z"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/adigunaiautocad",
+      "name": "AdigunAiAutoCad",
+      "description": "Electrical CAD workspace with authored engineering example sheets and a native example project.",
+      "division": "Elektroniker",
+      "status": "published",
+      "url": "https://adigunaiautocad.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-06T00:33:42.741Z"
+    },
+    {
       "repository": "HephzibahBehulahHQ/adigunbible",
       "name": "AdigunBible",
       "description": "An original Bible edition written for a new generation.",
@@ -18,6 +36,15 @@
       "division": "Elektroniker",
       "status": "published",
       "url": "https://adigundrawsheet.hephzibahbehulah.com/"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/adiguneplanai",
+      "name": "adigunEplanAI",
+      "description": "Electrical CAD workspace for viewing and working with engineering drawings.",
+      "division": "Elektroniker",
+      "status": "published",
+      "url": "https://adiguneplanai.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-06T00:33:42.741Z"
     },
     {
       "repository": "HephzibahBehulahHQ/adigunfreedoceditor",
@@ -64,6 +91,15 @@
       "url": "https://adigunoscilloscope.hephzibahbehulah.com/"
     },
     {
+      "repository": "HephzibahBehulahHQ/adigunpowerlab",
+      "name": "AdigunPowerLab",
+      "description": "Local-first engineering workspace for explainable load studies, energy planning, 51 worksheets, estimates and printable bills.",
+      "division": "Elektroniker",
+      "status": "published",
+      "url": "https://adigunpowerlab.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-06T00:33:42.741Z"
+    },
+    {
       "repository": "HephzibahBehulahHQ/adigunsimulator",
       "name": "AdigunSimulator",
       "description": "Local-first breadboard, schematic and PCB workspace with documented circuit analysis.",
@@ -71,6 +107,15 @@
       "status": "published",
       "url": "https://adigunsimulator.hephzibahbehulah.com/",
       "publicChangedAt": "2026-12-05T20:53:43.801Z"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/adigunsps",
+      "name": "AdigunSPs",
+      "description": "Offline-first PLC learning and deterministic scan simulation with Ladder and documented language subsets.",
+      "division": "Elektroniker",
+      "status": "published",
+      "url": "https://adigunsps.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-06T00:33:42.741Z"
     },
     {
       "repository": "HephzibahBehulahHQ/adiguntokencalculator",
