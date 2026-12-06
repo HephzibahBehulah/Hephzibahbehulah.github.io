@@ -14,8 +14,16 @@ test('only approved company product listings are emitted', () => {
   assert.deepEqual(result,[{name:'Example',desc:'Public product description',division:'AI',url:product.url,approvedListing:true}]);
 });
 
-test('planned products are excluded from the live homepage registry', async()=>{
+test('published product metadata is accepted without hard-coded product-name exclusions', () => {
+ for (const name of ['AdigunOscilloscope','AdigunCyberSpace','AdigunMachineLearning']) {
+  const entry={...product,name,repository:'HephzibahBehulahHQ/'+name,url:'https://'+name.toLowerCase()+'.hephzibahbehulah.com/'};
+  assert.equal(approvedProducts({version:1,products:[entry]}).length,1,name+' published metadata is eligible');
+  for (const status of ['unlisted','draft','coming-soon']) assert.deepEqual(approvedProducts({version:1,products:[{...entry,status}]}),[],name+' '+status+' stays excluded');
+ }
+});
+
+test('live homepage registry emits only explicitly published metadata', async()=>{
  const fs=await import('node:fs');
  const registry=JSON.parse(fs.readFileSync(new URL('./approved-products.json',import.meta.url),'utf8'));
- for(const product of approvedProducts(registry))assert.doesNotMatch(product.name,/Adigun(?:Oscilloscope|CyberSpace|MachineLearning)/i);
+ for(const listing of approvedProducts(registry))assert.ok(registry.products.some(entry=>entry.status==='published'&&entry.name===listing.name&&entry.url===listing.url));
 });
