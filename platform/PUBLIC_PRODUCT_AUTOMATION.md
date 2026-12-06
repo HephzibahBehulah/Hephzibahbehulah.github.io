@@ -2,6 +2,10 @@
 
 The corporate homepage shows a compact selection of published products under the five existing brands. Products and Films retain their current layouts. Repository activity, commit messages, private issues, build logs, tokens and update timestamps are never included in the homepage feed.
 
+## Company-assigned brands
+
+The owner has explicitly assigned AdigunGamesBank to **Trading** and AdigunMultiEditor to **Elektroniker**. `approved-products.mjs` applies those assignments to both generated public catalogues, so older deployed metadata cannot undo them during a scheduled or product-triggered refresh. Products still control their public names, descriptions, capabilities, availability and launch URLs; other product brands continue to follow validated metadata. A future intentional reassignment of these two products must update the company assignment and their public metadata together. Unlisted, invalid or unavailable entries do not become published through this rule.
+
 ## What runs automatically
 
 `.github/workflows/public-product-listings.yml` discovers company product domains through the existing Cloudflare credentials. It runs on a product notification, a manual request, and approximately once an hour at minute 17 (GitHub may delay schedules). Event notifications remain prompt. Without a notification, fallback discovery can take up to about an hour plus GitHub scheduling delays. Hourly fallback creates 75% fewer scheduled invocations than the previous 15-minute interval; this is not a guarantee of 75% lower billing. No product GitHub repository needs to be public: discovery reads the deployed website, not repository files.

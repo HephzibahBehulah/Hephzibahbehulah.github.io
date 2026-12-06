@@ -1,5 +1,11 @@
 const divisions = new Set(['Elektroniker', 'Trading', 'AI', 'Evangelist', 'Politics']);
 
+// Explicit company brand assignments remain authoritative during automated refreshes.
+const companyBrands = new Map([
+  ['adigungamesbank', 'Trading'],
+  ['adigunmultieditor', 'Elektroniker'],
+]);
+
 export function approvedProducts(document) {
   if (document?.version !== 1 || !Array.isArray(document.products) || document.products.length > 10000) return [];
   const names = new Set();
@@ -14,7 +20,7 @@ export function approvedProducts(document) {
     const url = 'https://' + slug + '.hephzibahbehulah.com/';
     if (entry.url !== url) return [];
     names.add(name.toLowerCase());
-    const listing = {name, desc, division:entry.division, url, approvedListing:true};
+    const listing = {name, desc, division:companyBrands.get(slug) ?? entry.division, url, approvedListing:true};
     const captureAlt = typeof entry.captureAlt === 'string' ? entry.captureAlt.trim() : '';
     if (captureAlt && captureAlt.length <= 160) {
       listing.capture = `assets/product-captures/live/${slug}.webp`;
