@@ -2,7 +2,7 @@
 
 Read this before changing the Worker, Dockerfile, Wrangler configuration, or deployment workflows.
 
-- HephzibahBehulah/Hephzibahbehulah.github.io is the source of truth. Production deploys use main.
+- Repository ID 1305781235 is the source of truth, currently HephzibahBehulah/Hephzibahbehulah.github.io. The approved transfer/rename destination is HephzibahBehulahHQ/HephzibahBehulahWebsite; that move remains pending until the same repository ID and final owner/name are verified. Production deploys use main.
 - GitHub Actions is the sole production deployment pipeline for the Worker, assets, and Sandbox container image. It has Docker available, builds the pinned image, then performs the full Wrangler deploy.
 - Cloudflare Workers Builds may run release validation from main, but it must not deploy Worker code or assets. Keep its Deploy command set to node platform/cloudflare-build-deploy.mjs; the checked-in wrapper is intentionally validation-only. This prevents a delayed build from overwriting a newer GitHub Actions production release.
 - Do not add a second production deploy command to Cloudflare Workers Builds. GitHub Actions is the single writer for production Worker code and assets.
