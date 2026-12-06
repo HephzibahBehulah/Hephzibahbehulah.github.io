@@ -4,7 +4,7 @@ The corporate homepage shows a compact selection of published products under the
 
 ## What runs automatically
 
-`.github/workflows/public-product-listings.yml` discovers company product domains through the existing Cloudflare credentials. It runs on a product notification, a manual request, and approximately every 15 minutes (GitHub may delay schedules). No product GitHub repository needs to be public: discovery reads the deployed website, not repository files.
+`.github/workflows/public-product-listings.yml` discovers company product domains through the existing Cloudflare credentials. It runs on a product notification, a manual request, and approximately once an hour at minute 17 (GitHub may delay schedules). Event notifications remain prompt. Without a notification, fallback discovery can take up to about an hour plus GitHub scheduling delays. Hourly fallback creates 75% fewer scheduled invocations than the previous 15-minute interval; this is not a guarantee of 75% lower billing. No product GitHub repository needs to be public: discovery reads the deployed website, not repository files.
 
 The reconciler checks **existing as well as new products**. Only explicit public metadata can add or revise a listing. It does not infer a new product from an internal repository, a hostname, a README or a page title. A code push without changed public product metadata leaves the description unchanged; visitors opening the product see the current deployed app.
 

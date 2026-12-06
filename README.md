@@ -24,7 +24,7 @@ GitHub Actions validates the release and deploys the Cloudflare Worker from `mai
 ### Publishing a public product listing
 
 Follow [the public product automation guide](platform/PUBLIC_PRODUCT_AUTOMATION.md).
-The central workflow checks owned product domains approximately every 15 minutes;
+The central workflow checks owned product domains approximately once an hour;
 GitHub may delay scheduled runs. A new private repository alone is not a launch.
 
 Each product must deploy an explicit public `/.well-known/hb-product.json`
