@@ -381,8 +381,7 @@
     "adigunmultieditor": {
       "name": "AdigunMultiEditor",
       "missions": [
-        "design",
-        "ai"
+        "design"
       ],
       "headline": "One workspace. More ways to think.",
       "pitch": "Explore a studio for electrical schematics and network diagrams.",
@@ -399,4 +398,3 @@
     }
   }
 }
-
