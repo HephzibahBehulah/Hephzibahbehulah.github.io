@@ -497,22 +497,61 @@
       "title": "AdigunOscilloscope",
       "brand": "Elektroniker",
       "kind": "product",
-      "status": "coming-soon",
-      "src": "/assets/film-campaigns/product-adigunoscilloscope-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adigunoscilloscope-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adigunoscilloscope-v2.en.vtt",
-      "duration": 10,
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigunoscilloscope-walkthrough-20261206.mp4",
+      "poster": "/assets/film-campaigns/product-adigunoscilloscope-walkthrough-20261206.jpg",
+      "captions": "/assets/film-campaigns/product-adigunoscilloscope-walkthrough-20261206.en.vtt",
+      "duration": 14.8,
       "story": [
-        "AdigunOscilloscope",
-        "Product demonstration coming soon.",
-        "Discover more from Hephzibah Behulah."
+        "Generate a synthetic signal.",
+        "Watch the sampled frequency and voltage measurements update.",
+        "A 500 Hz source sampled at 800 S/s appears near 300 Hz.",
+        "Restore a suitable sample rate and timebase.",
+        "Export the actual generated samples."
       ],
-      "description": "Visit the AdigunOscilloscope project page.",
+      "description": "A browser-based synthetic signal lab with sampling, timebase, triggering, cursor measurements and CSV/PNG exports.",
       "destination": "https://adigunoscilloscope.hephzibahbehulah.com/",
-      "source": "apps/public/assets/showroom/adigunoscilloscope-film.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "54e3428e51ab33d3aba8bbeaeda654af1ff8adab765919693713e73fd154a115",
-      "relatedBrands": []
+      "source": "https://adigunoscilloscope.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "eec6562703d296270005438fce6fda3d5216dfda524a4a80d0033f177c10ed85",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "steps": [
+          {
+            "start": 1.001,
+            "end": 4.734,
+            "text": "Generate a synthetic signal."
+          },
+          {
+            "start": 4.734,
+            "end": 7.526,
+            "text": "Watch the sampled frequency and voltage measurements update."
+          },
+          {
+            "start": 7.526,
+            "end": 11.433,
+            "text": "A 500 Hz source sampled at 800 S/s appears near 300 Hz."
+          },
+          {
+            "start": 11.433,
+            "end": 13.495,
+            "text": "Restore a suitable sample rate and timebase."
+          },
+          {
+            "start": 13.495,
+            "end": 14.8,
+            "text": "Export the actual generated samples."
+          }
+        ],
+        "recordedAt": "2026-12-06T20:53:58.400072+00:00",
+        "dataScope": "Original educational/synthetic signals, datasets or fixtures; no customer data."
+      }
     },
     {
       "id": "product-adigunfreedoceditor",
@@ -566,22 +605,61 @@
       "title": "Cyber Learning",
       "brand": "AI",
       "kind": "product",
-      "status": "coming-soon",
-      "src": "/assets/film-campaigns/product-cyberlearning-v2.mp4",
-      "poster": "/assets/film-campaigns/product-cyberlearning-v2.jpg",
-      "captions": "/assets/film-campaigns/product-cyberlearning-v2.en.vtt",
-      "duration": 10,
+      "status": "available",
+      "src": "/assets/film-campaigns/product-cyberlearning-walkthrough-20261206.mp4",
+      "poster": "/assets/film-campaigns/product-cyberlearning-walkthrough-20261206.jpg",
+      "captions": "/assets/film-campaigns/product-cyberlearning-walkthrough-20261206.en.vtt",
+      "duration": 15,
       "story": [
-        "Cyber Learning",
-        "Product demonstration coming soon.",
-        "Discover more from Hephzibah Behulah."
+        "Open the original guided learning checkpoints.",
+        "Separate observations from unsupported claims.",
+        "Check what a complete hash comparison establishes.",
+        "Find the original source and its context.",
+        "Complete three checkpoints and retain progress in this browser."
       ],
-      "description": "Cybersecurity learning environment with case exercises, network/PLC labs, quizzes, games and resources.",
-      "destination": "https://cyber.hephzibahbehulah.com/",
-      "source": "apps/public/assets/showroom/cyber-learning-film.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "1a359594c8037ecba31db3f55a16ff9c3827a7d71fbc886355f448350bef2cd3",
-      "relatedBrands": []
+      "description": "Guided cyber learning with three original courses and nine graded checkpoints, plus the existing learning paths.",
+      "destination": "https://cyber.hephzibahbehulah.com/#learn",
+      "source": "https://cyber.hephzibahbehulah.com/#learn",
+      "sourceKind": "verified-recording",
+      "sha256": "8ab42e1d4751fa7858f1e362e478f7a3757d4af8508fd19786e2629156788776",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "steps": [
+          {
+            "start": 1.001,
+            "end": 3.149,
+            "text": "Open the original guided learning checkpoints."
+          },
+          {
+            "start": 3.149,
+            "end": 6.614,
+            "text": "Separate observations from unsupported claims."
+          },
+          {
+            "start": 6.614,
+            "end": 10.1,
+            "text": "Check what a complete hash comparison establishes."
+          },
+          {
+            "start": 10.1,
+            "end": 13.565,
+            "text": "Find the original source and its context."
+          },
+          {
+            "start": 13.565,
+            "end": 15,
+            "text": "Complete three checkpoints and retain progress in this browser."
+          }
+        ],
+        "recordedAt": "2026-12-06T20:53:58.478395+00:00",
+        "dataScope": "Original educational/synthetic signals, datasets or fixtures; no customer data."
+      }
     },
     {
       "id": "product-adigunbible",
@@ -632,44 +710,116 @@
       "title": "AdigunCyberSpace",
       "brand": "AI",
       "kind": "product",
-      "status": "coming-soon",
-      "src": "/assets/film-campaigns/product-adiguncyberspace-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adiguncyberspace-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adiguncyberspace-v2.en.vtt",
-      "duration": 10,
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adiguncyberspace-walkthrough-20261206.mp4",
+      "poster": "/assets/film-campaigns/product-adiguncyberspace-walkthrough-20261206.jpg",
+      "captions": "/assets/film-campaigns/product-adiguncyberspace-walkthrough-20261206.en.vtt",
+      "duration": 17.1,
       "story": [
-        "AdigunCyberSpace",
-        "Product demonstration coming soon.",
-        "Discover more from Hephzibah Behulah."
+        "Explore a fictional browser-only access-control model.",
+        "Another user receives 403 without the note contents.",
+        "A guest receives 401.",
+        "Compare real SHA-256 digests of the bundled training fixture.",
+        "Changing the bytes changes the digest."
       ],
-      "description": "Cyber Systems Lab with an interactive systems map, simulated terminal, synthetic cyber range and learning arcade.",
-      "destination": "",
-      "source": "apps/public/assets/showroom/adiguncyberspace-film.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "fa9bce6a6c1a7d513871fb5f3ff5397a54940859f4c083fba86e57f7de655551",
-      "relatedBrands": []
+      "description": "Four browser practice labs for evidence, access-control models, connection traces and SHA-256 integrity, plus a fixture-only terminal.",
+      "destination": "https://adiguncyberspace.hephzibahbehulah.com/",
+      "source": "https://adiguncyberspace.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "e0ee7b94e6cac32acd33b26314b80ccbf8dfe4de1d46f153739caa5018ad96b6",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "steps": [
+          {
+            "start": 1.001,
+            "end": 2.704,
+            "text": "Explore a fictional browser-only access-control model."
+          },
+          {
+            "start": 2.704,
+            "end": 5.529,
+            "text": "Another user receives 403 without the note contents."
+          },
+          {
+            "start": 5.529,
+            "end": 10.131,
+            "text": "A guest receives 401."
+          },
+          {
+            "start": 10.131,
+            "end": 15.373,
+            "text": "Compare real SHA-256 digests of the bundled training fixture."
+          },
+          {
+            "start": 15.373,
+            "end": 17.1,
+            "text": "Changing the bytes changes the digest."
+          }
+        ],
+        "recordedAt": "2026-12-06T20:53:58.228931+00:00",
+        "dataScope": "Original educational/synthetic signals, datasets or fixtures; no customer data."
+      }
     },
     {
       "id": "product-adigunmachinelearning",
       "title": "AdigunMachineLearning",
       "brand": "AI",
       "kind": "product",
-      "status": "coming-soon",
-      "src": "/assets/film-campaigns/product-adigunmachinelearning-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adigunmachinelearning-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adigunmachinelearning-v2.en.vtt",
-      "duration": 10,
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigunmachinelearning-walkthrough-20261206.mp4",
+      "poster": "/assets/film-campaigns/product-adigunmachinelearning-walkthrough-20261206.jpg",
+      "captions": "/assets/film-campaigns/product-adigunmachinelearning-walkthrough-20261206.en.vtt",
+      "duration": 15.55,
       "story": [
-        "AdigunMachineLearning",
-        "Product demonstration coming soon.",
-        "Discover more from Hephzibah Behulah."
+        "Generate original synthetic curved observations.",
+        "Fit a straight line using the training partition.",
+        "Compare a quadratic model on the same held-out observations.",
+        "Inspect residuals and export the chart you produced."
       ],
-      "description": "",
-      "destination": "",
-      "source": "apps/public/assets/showroom/adigunmachinelearning-film.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "e8e44f3db8db86b55ec5fb73772c8f9f3f69878d900f08a1c201d904b563f08e",
-      "relatedBrands": []
+      "description": "An original synthetic-data regression lab with training/held-out comparison, residuals, numerical explanations, and CSV/chart exports.",
+      "destination": "https://adigunmachinelearning.hephzibahbehulah.com/",
+      "source": "https://adigunmachinelearning.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "9e423383df9b6e6c62669136e831892c0ec3ddbf83e01422e28d178eaf44e90f",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "steps": [
+          {
+            "start": 1.731,
+            "end": 7.173,
+            "text": "Generate original synthetic curved observations."
+          },
+          {
+            "start": 7.173,
+            "end": 10.87,
+            "text": "Fit a straight line using the training partition."
+          },
+          {
+            "start": 10.87,
+            "end": 14.084,
+            "text": "Compare a quadratic model on the same held-out observations."
+          },
+          {
+            "start": 14.084,
+            "end": 15.55,
+            "text": "Inspect residuals and export the chart you produced."
+          }
+        ],
+        "recordedAt": "2026-12-06T20:53:58.320945+00:00",
+        "dataScope": "Original educational/synthetic signals, datasets or fixtures; no customer data."
+      }
     },
     {
       "id": "product-adigundrawsheet",
@@ -787,5 +937,6 @@
       "destination": "/products"
     }
   ],
-  "provenance": "Campaign edits use existing repository-owned films and product captures, original typography/graphics and a locally synthesized electronic score. Coming-soon campaigns are teasers, not demonstrations of released functionality."
+  "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."
 }
+

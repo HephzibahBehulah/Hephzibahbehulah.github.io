@@ -1,0 +1,18 @@
+WEBVTT
+
+1
+00:00:01.731 --> 00:00:07.173
+Generate original synthetic curved observations.
+
+2
+00:00:07.173 --> 00:00:10.870
+Fit a straight line using the training partition.
+
+3
+00:00:10.870 --> 00:00:14.084
+Compare a quadratic model on the same held-out observations.
+
+4
+00:00:14.084 --> 00:00:15.550
+Inspect residuals and export the chart you produced.
+

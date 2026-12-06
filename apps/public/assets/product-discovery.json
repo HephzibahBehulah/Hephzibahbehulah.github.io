@@ -199,14 +199,18 @@
       "missions": [
         "build"
       ],
-      "headline": "A new perspective on signals.",
-      "pitch": "A dedicated product experience is on the horizon.",
+      "headline": "See what sampling can hide.",
+      "pitch": "A browser-based synthetic signal lab with sampling, timebase, triggering, cursor measurements and CSV/PNG exports.",
       "skills": [
-        "Signals",
-        "Measurement",
-        "Waveforms"
+        "Waveforms",
+        "Sampling and aliasing",
+        "Signal measurements"
       ],
-      "steps": []
+      "steps": [
+        "Generate a synthetic signal and choose a timebase.",
+        "Change the sample rate and inspect the measured waveform.",
+        "Use cursors or export the generated samples."
+      ]
     },
     "adigunfreedoceditor": {
       "name": "Adigun FreeDocEditor",
@@ -251,14 +255,18 @@
         "ai",
         "play"
       ],
-      "headline": "Curiosity is your first defence.",
-      "pitch": "Explore cybersecurity cases, learning labs and knowledge checks.",
+      "headline": "Build a conclusion you can explain.",
+      "pitch": "Guided cyber learning with three original courses and nine graded checkpoints, plus the existing learning paths.",
       "skills": [
-        "Cybersecurity",
-        "Cases",
-        "Learning labs"
+        "Evidence interpretation",
+        "Network reasoning",
+        "Defensive web design"
       ],
-      "steps": []
+      "steps": [
+        "Open guided checkpoints and choose an original course.",
+        "Answer each question and read the evidence-based feedback.",
+        "Complete the course and continue from saved browser progress."
+      ]
     },
     "adigunbible": {
       "name": "AdigunBible",
@@ -302,28 +310,36 @@
         "ai",
         "play"
       ],
-      "headline": "Discover a connected systems lab.",
-      "pitch": "A systems-map, simulated-terminal and learning-range experience is planned.",
+      "headline": "Change a condition. Test the evidence.",
+      "pitch": "Four browser practice labs for evidence, access-control models, connection traces and SHA-256 integrity, plus a fixture-only terminal.",
       "skills": [
-        "Systems thinking",
-        "Cyber learning",
-        "Simulated labs"
+        "Evidence reasoning",
+        "Access control",
+        "SHA-256 integrity"
       ],
-      "steps": []
+      "steps": [
+        "Choose a fictional evidence, access-control, connection or integrity lab.",
+        "Change a condition and inspect the actual local result.",
+        "Explain the evidence or explore the bundled fixture terminal."
+      ]
     },
     "adigunmachinelearning": {
       "name": "AdigunMachineLearning",
       "missions": [
         "ai"
       ],
-      "headline": "A new learning journey is taking shape.",
-      "pitch": "More details about this learning experience are coming soon.",
+      "headline": "Fit a model. Test what it learned.",
+      "pitch": "An original synthetic-data regression lab with training/held-out comparison, residuals, numerical explanations, and CSV/chart exports.",
       "skills": [
-        "Machine learning",
-        "Data",
-        "Learning"
+        "Regression",
+        "Train/test comparison",
+        "Residuals"
       ],
-      "steps": []
+      "steps": [
+        "Choose a synthetic relationship, noise level and training split.",
+        "Fit a linear or quadratic model on the training partition.",
+        "Compare held-out errors, inspect residuals and export the experiment."
+      ]
     },
     "adigundrawsheet": {
       "name": "AdigunDrawSheet",
@@ -383,3 +399,4 @@
     }
   }
 }
+

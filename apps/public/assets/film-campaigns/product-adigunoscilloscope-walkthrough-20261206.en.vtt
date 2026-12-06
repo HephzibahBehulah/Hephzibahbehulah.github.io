@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:01.001 --> 00:00:04.734
+Generate a synthetic signal.
+
+2
+00:00:04.734 --> 00:00:07.526
+Watch the sampled frequency and voltage measurements update.
+
+3
+00:00:07.526 --> 00:00:11.433
+A 500 Hz source sampled at 800 S/s appears near 300 Hz.
+
+4
+00:00:11.433 --> 00:00:13.495
+Restore a suitable sample rate and timebase.
+
+5
+00:00:13.495 --> 00:00:14.800
+Export the actual generated samples.
+
