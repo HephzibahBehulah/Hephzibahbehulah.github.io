@@ -38,6 +38,15 @@
       "url": "https://adigundrawsheet.hephzibahbehulah.com/"
     },
     {
+      "repository": "HephzibahBehulahHQ/adigunelectrocad",
+      "name": "AdigunElectroCAD",
+      "description": "IEC-oriented electrical design workspace with a component library, schematic tools, simulation controls and Adigun BOT.",
+      "division": "Elektroniker",
+      "status": "published",
+      "url": "https://adigunelectrocad.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-06T00:49:47.588Z"
+    },
+    {
       "repository": "HephzibahBehulahHQ/adiguneplanai",
       "name": "adigunEplanAI",
       "description": "Electrical CAD workspace for viewing and working with engineering drawings.",
@@ -72,6 +81,15 @@
       "division": "Elektroniker",
       "status": "published",
       "url": "https://adiguniot.hephzibahbehulah.com/"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/adigunlightdesign",
+      "name": "AdigunLightDesign",
+      "description": "Lighting design studio with color palettes, 3D preview, fixture and DMX controls, cue timelines, and exports.",
+      "division": "Elektroniker",
+      "status": "published",
+      "url": "https://adigunlightdesign.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-06T00:49:47.588Z"
     },
     {
       "repository": "HephzibahBehulahHQ/AdigunMultiEditor",
