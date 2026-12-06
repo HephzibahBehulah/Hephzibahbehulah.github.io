@@ -578,7 +578,7 @@
     {
       "id": "product-adigungamesbank",
       "title": "Adigun GamesBank",
-      "brand": "Cross-brand game collection",
+      "brand": "Trading",
       "kind": "product",
       "status": "available",
       "src": "/assets/film-campaigns/product-adigungamesbank-v2.mp4",
@@ -595,10 +595,7 @@
       "source": "apps/public/assets/showroom/adigun-gamesbank-film.mp4",
       "sourceKind": "existing-film",
       "sha256": "c01951bef9ace72005cd12fb18667c383e315f82275fd4b6b74b3eeed0737205",
-      "relatedBrands": [
-        "Elektroniker",
-        "AI"
-      ]
+      "relatedBrands": []
     },
     {
       "id": "product-cyberlearning",
@@ -868,7 +865,7 @@
     {
       "id": "product-adigunmultieditor",
       "title": "AdigunMultiEditor",
-      "brand": "AI",
+      "brand": "Elektroniker",
       "kind": "product",
       "status": "available",
       "src": "/assets/film-campaigns/product-adigunmultieditor-v2.mp4",
@@ -939,4 +936,3 @@
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."
 }
-
