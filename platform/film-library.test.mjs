@@ -57,21 +57,24 @@ test('featured player and share links resolve to the same downloadable media',()
   for(const time of times)assert.ok(time<=film.duration+.05,film.id+' caption exceeds film');
  }
 });
-test('requested product thumbnails exist, including the Oscilloscope announcement',()=>{
+test('requested product thumbnails exist, including the released Oscilloscope lab',()=>{
  const context={window:{}};vm.runInNewContext(read('apps/public/assets/phase0-public-catalog.js'),context);
  for(const name of ['AdigunSimulator','AdigunCabinLighting','AdigunTokenCalculator','AdigunOscilloscope']){
   const product=context.window.HB_PHASE0_CATALOG.products.find(p=>p.name===name);assert.ok(product,name);
   const asset=product.capture||product.campaignArt;assert.ok(asset,name+' has a thumbnail');
   assert.ok(fs.statSync(path.join(root,'apps/public',asset)).size>0,name+' thumbnail exists');
-  if(name==='AdigunOscilloscope')assert.equal(product.teaser,true);
+  if(name==='AdigunOscilloscope')assert.equal(product.teaser,false);
  }
 });
-test('only the four planned products carry coming-soon availability',()=>{
- const planned=new Set(['adigunoscilloscope','adiguncyberspace','adigunmachinelearning','cyberlearning']);
- for(const film of library.films.filter(f=>f.kind==='product')){
-  const soon=planned.has(key(film.title));assert.equal(film.status,soon?'coming-soon':'available',film.title);
-  if(!soon)assert.doesNotMatch(film.story.join(' '),/coming soon/i,film.title);
- }
+test('released education products expose real workspaces and verified walkthroughs',()=>{
+ const released=new Set(['adigunoscilloscope','adiguncyberspace','adigunmachinelearning','cyberlearning']);
  const context={window:{}};vm.runInNewContext(read('apps/public/assets/phase0-public-catalog.js'),context);
- for(const product of context.window.HB_PHASE0_CATALOG.products)assert.equal(product.teaser,planned.has(key(product.name)),product.name);
+ for(const id of released){
+  const film=library.films.find(f=>f.id==='product-'+id);assert.equal(film.status,'available');
+  assert.equal(film.sourceKind,'verified-recording');assert.equal(film.demonstration.completed,true);
+  assert.doesNotMatch(film.story.join(' '),/coming soon|on the horizon/i);
+  const product=context.window.HB_PHASE0_CATALOG.products.find(p=>key(p.name)===id);assert.equal(product.teaser,false);
+  assert.ok(product.workspaceUrl&&product.capture);assert.equal(product.workspaceUrl,film.destination);
+ }
+ for(const film of library.films.filter(f=>f.kind==='product'))assert.equal(film.status,'available',film.title);
 });

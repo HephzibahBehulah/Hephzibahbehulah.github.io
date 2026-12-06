@@ -1,0 +1,22 @@
+WEBVTT
+
+1
+00:00:01.001 --> 00:00:02.704
+Explore a fictional browser-only access-control model.
+
+2
+00:00:02.704 --> 00:00:05.529
+Another user receives 403 without the note contents.
+
+3
+00:00:05.529 --> 00:00:10.131
+A guest receives 401.
+
+4
+00:00:10.131 --> 00:00:15.373
+Compare real SHA-256 digests of the bundled training fixture.
+
+5
+00:00:15.373 --> 00:00:17.100
+Changing the bytes changes the digest.
+
