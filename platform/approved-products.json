@@ -110,12 +110,13 @@
       "url": "https://adigunmultieditor.hephzibahbehulah.com/"
     },
     {
-      "repository": "HephzibahBehulahHQ/AdigunOscilloscope",
+      "repository": "HephzibahBehulahHQ/adigunoscilloscope",
       "name": "AdigunOscilloscope",
       "description": "Visit the AdigunOscilloscope project page.",
       "division": "Elektroniker",
       "status": "unlisted",
-      "url": "https://adigunoscilloscope.hephzibahbehulah.com/"
+      "url": "https://adigunoscilloscope.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-06T19:53:31.509Z"
     },
     {
       "repository": "HephzibahBehulahHQ/adigunpowerlab",
