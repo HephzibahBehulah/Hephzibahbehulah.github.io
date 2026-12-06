@@ -24,6 +24,7 @@ jobs:
           # A GitHub App installation token or fine-grained PAT with Contents:write
           # on ONLY the corporate website repo. A product GITHUB_TOKEN cannot dispatch across repos.
           GH_TOKEN: ${{ secrets.HB_PUBLIC_CATALOG_TOKEN }}
+          CATALOG_REPOSITORY: ${{ vars.HB_PUBLIC_CATALOG_REPOSITORY || 'HephzibahBehulah/Hephzibahbehulah.github.io' }}
           PRODUCT_REPOSITORY: ${{ github.repository }}
         run: |
           set -euo pipefail
@@ -32,8 +33,12 @@ jobs:
             echo "Public metadata is configured. Instant notification credential is not configured; scheduled discovery will refresh deployed metadata." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
+          case "$CATALOG_REPOSITORY" in
+            HephzibahBehulah/Hephzibahbehulah.github.io|HephzibahBehulahHQ/HephzibahBehulahWebsite) ;;
+            *) echo 'Unsupported public catalogue repository.' >&2; exit 1 ;;
+          esac
           jq -n --arg repository "$PRODUCT_REPOSITORY" \
             '{event_type:"public-product-deployed",client_payload:{repository:$repository}}' \
             > "$RUNNER_TEMP/public-product-event.json"
-          gh api --method POST repos/HephzibahBehulah/Hephzibahbehulah.github.io/dispatches \
+          gh api --method POST "repos/$CATALOG_REPOSITORY/dispatches" \
             --input "$RUNNER_TEMP/public-product-event.json"
