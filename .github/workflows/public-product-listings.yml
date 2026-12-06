@@ -8,7 +8,7 @@ on:
         description: Product repository to check, or leave blank to discover products
         type: string
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    - cron: '17 * * * *'
 
 permissions:
   contents: write
