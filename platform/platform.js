@@ -1,4 +1,4 @@
-(()=>{'use strict';if(document.documentElement.hasAttribute('data-hb-company-shell')||document.querySelector('.cinema-header,.hb-platform-bar'))return;
+(()=>{'use strict';if(document.querySelector('[data-hb-native-shell="cyber-learning"]')||document.documentElement.hasAttribute('data-hb-company-shell')||document.querySelector('.cinema-header,.hb-platform-bar'))return;
 const domain='hephzibahbehulah.com',isCyber=location.hostname==='cyber.'+domain||location.pathname.startsWith('/cyber/');
 const productName=isCyber?'ADIGUN Cyber OS':'Hephzibah Behulah';
 const make=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
