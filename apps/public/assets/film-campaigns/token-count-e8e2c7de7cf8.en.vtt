@@ -1,0 +1,14 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.300
+Start a token calculation.
+
+00:00:02.300 --> 00:00:07.235
+Write the text you want to measure.
+
+00:00:07.235 --> 00:00:10.165
+Select o200k_base and calculate locally.
+
+00:00:10.165 --> 00:00:14.695
+Read the count and copy the token IDs.
+

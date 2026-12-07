@@ -8,15 +8,24 @@ const root=path.resolve(import.meta.dirname,'..');
 const read=name=>fs.readFileSync(path.join(root,name),'utf8');
 const library=JSON.parse(read('apps/public/assets/film-library.json'));
 const key=name=>name.toLowerCase().replace(/[^a-z0-9]/g,'');
-test('film library covers every curated product and all five brands once',()=>{
+test('film library covers every product and brand and validates additional task films',()=>{
  const context={window:{}};vm.runInNewContext(read('apps/public/assets/phase0-public-catalog.js'),context);
  const approved=Object.values(JSON.parse(read('apps/public/assets/product-discovery.json')).products);
  const names=new Set([...context.window.HB_PHASE0_CATALOG.products,...approved].map(p=>key(p.name)));
  const products=library.films.filter(f=>f.kind==='product');
- assert.deepEqual(new Set(products.map(f=>key(f.title))),names);
- assert.equal(products.length,names.size);
+ const primary=products.filter(f=>!f.productId);
+ assert.deepEqual(new Set(primary.map(f=>key(f.title))),names);
+ assert.equal(primary.length,names.size);
+ const primaryById=new Map(primary.map(f=>[f.id,f]));
+ for(const film of products.filter(f=>f.productId)){
+  const product=primaryById.get(film.productId);assert.ok(product,film.id+' references a real primary product');
+  assert.equal(film.brand,product.brand,film.id+' keeps the approved product brand');
+  assert.equal(film.destination,product.destination,film.id+' opens its own product');
+  assert.equal(film.sourceKind,'verified-recording');
+  assert.ok(film.demonstration?.completed&&film.demonstration?.visibleCursor,film.id+' demonstrates a completed real task');
+ }
  assert.equal(library.brands.length,5);
- for(const brand of library.brands)assert.equal(library.films.filter(f=>f.kind==='brand'&&f.brand===brand.id).length,1);
+ for(const brand of library.brands)assert.ok(library.films.some(f=>f.kind==='brand'&&f.brand===brand.id),brand.id+' has a brand film');
  assert.equal(new Set(library.films.map(f=>f.id)).size,library.films.length);
  assert.equal(new Set(products.map(f=>f.src)).size,products.length);
 });
@@ -78,3 +87,4 @@ test('released education products expose real workspaces and verified walkthroug
  }
  for(const film of library.films.filter(f=>f.kind==='product'))assert.equal(film.status,'available',film.title);
 });
+

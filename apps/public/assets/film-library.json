@@ -449,7 +449,7 @@
         "See the token count and the text breakdown.",
         "Clear the input and start your next calculation."
       ],
-      "description": "A browser-side suite of 39 token, everyday, health-estimate and developer calculators in English, German, Yoruba and Nigerian Pidgin.",
+      "description": "Browser calculators for tokenization, engineering, everyday measurements and developer workflows.",
       "destination": "https://adiguntokencalculator.hephzibahbehulah.com/",
       "source": "https://adiguntokencalculator.hephzibahbehulah.com/",
       "sourceKind": "verified-recording",
@@ -490,6 +490,116 @@
           }
         ],
         "recordedAt": "2026-12-05T16:41:05.219Z"
+      }
+    },
+    {
+      "id": "product-adiguntokencalculator-tokens",
+      "productId": "product-adiguntokencalculator",
+      "title": "Count text tokens and copy their IDs",
+      "brand": "AI",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/token-count-72805f7887f3.mp4",
+      "poster": "/assets/film-campaigns/token-count-0c13823c1b1d.jpg",
+      "captions": "/assets/film-campaigns/token-count-e8e2c7de7cf8.en.vtt",
+      "duration": 14.666667,
+      "story": [
+        "Start a token calculation.",
+        "Write the text you want to measure.",
+        "Select o200k_base and calculate locally.",
+        "Read the count and copy the token IDs."
+      ],
+      "description": "Choose an encoding, count supplied text locally and copy the token IDs.",
+      "destination": "https://adiguntokencalculator.hephzibahbehulah.com/",
+      "source": "https://adiguntokencalculator.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "72805f7887f3bd2bc8b4628c3ba964075feffb0e68e64285506621eb816ddeec",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "sourceCommit": "942c60e40a2a6fbc669b201379184b40028ca429",
+        "encodedSize": {
+          "width": 1280,
+          "height": 800
+        },
+        "steps": [
+          {
+            "start": 0.00012122200000019845,
+            "end": 2.2995115140000006,
+            "text": "Start a token calculation."
+          },
+          {
+            "start": 2.2995115140000006,
+            "end": 7.234790176000001,
+            "text": "Write the text you want to measure."
+          },
+          {
+            "start": 7.234790176000001,
+            "end": 10.164502187,
+            "text": "Select o200k_base and calculate locally."
+          },
+          {
+            "start": 10.164502187,
+            "end": 14.695444600000002,
+            "text": "Read the count and copy the token IDs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "product-adiguntokencalculator-pressure",
+      "productId": "product-adiguntokencalculator",
+      "title": "Double the water depth. Compare the pressure.",
+      "brand": "AI",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/hydrostatic-pressure-50fa2825eaca.mp4",
+      "poster": "/assets/film-campaigns/hydrostatic-pressure-f7ee062c6d12.jpg",
+      "captions": "/assets/film-campaigns/hydrostatic-pressure-31acd9be5541.en.vtt",
+      "duration": 13.833333,
+      "story": [
+        "Find the hydrostatic pressure calculator.",
+        "Use water at a depth of ten metres.",
+        "Double the depth and compare gauge pressure."
+      ],
+      "description": "Calculate hydrostatic gauge pressure for uniform-density water at rest, then compare ten and twenty metres.",
+      "destination": "https://adiguntokencalculator.hephzibahbehulah.com/",
+      "source": "https://adiguntokencalculator.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "50fa2825eacafffd96642f139382a9925365cd04b957528c45c7d123a7a044fb",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "sourceCommit": "942c60e40a2a6fbc669b201379184b40028ca429",
+        "encodedSize": {
+          "width": 1280,
+          "height": 800
+        },
+        "steps": [
+          {
+            "start": 0.00013209899999910846,
+            "end": 3.860633421,
+            "text": "Find the hydrostatic pressure calculator."
+          },
+          {
+            "start": 3.860633421,
+            "end": 8.092312874000001,
+            "text": "Use water at a depth of ten metres."
+          },
+          {
+            "start": 8.092312874000001,
+            "end": 13.804703658000001,
+            "text": "Double the depth and compare gauge pressure."
+          }
+        ]
       }
     },
     {
