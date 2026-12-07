@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+HB Elektroniker. Fundamental 120° RMS currents at power factor 1. Fixed-neutral model; no harmonics or floating-neutral voltages.
+
+00:00:05.000 --> 00:00:10.451
+Three equal 10 A currents cancel in the neutral.
+
+00:00:10.451 --> 00:00:14.276
+Change L1 to 20 A. Keep L2 and L3 at 10 A.
+
+00:00:14.276 --> 00:00:18.866
+Inspect the vectors: 10 A neutral, not the 40 A scalar sum.
+
+00:00:18.866 --> 00:00:22.958
+Export the fixed-neutral teaching experiment.
+
+00:00:22.958 --> 00:00:26.958
+Explore the teaching model at adigunpowerlab.hephzibahbehulah.com/#POWERGRID.

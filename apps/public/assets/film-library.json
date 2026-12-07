@@ -5,35 +5,35 @@
     {
       "id": "Elektroniker",
       "slug": "elektroniker",
-      "icon": "⚡",
+      "icon": "\u26a1",
       "color": "#22d3ee",
       "tagline": "Engineering the possibilities."
     },
     {
       "id": "Trading",
       "slug": "trading",
-      "icon": "📈",
+      "icon": "\ud83d\udcc8",
       "color": "#63d297",
       "tagline": "A new perspective on markets."
     },
     {
       "id": "AI",
       "slug": "ai",
-      "icon": "🤖",
+      "icon": "\ud83e\udd16",
       "color": "#a78bfa",
       "tagline": "Curiosity, amplified."
     },
     {
       "id": "Evangelist",
       "slug": "evangelist",
-      "icon": "✝️",
+      "icon": "\u271d\ufe0f",
       "color": "#d4af37",
       "tagline": "Faith opens new perspectives."
     },
     {
       "id": "Politics",
       "slug": "politics",
-      "icon": "🏛️",
+      "icon": "\ud83c\udfdb\ufe0f",
       "color": "#fb923c",
       "tagline": "Ideas that shape our world."
     }
@@ -1042,6 +1042,217 @@
       ],
       "description": "Engineering, software, data and security.",
       "destination": "/products"
+    },
+    {
+      "id": "brand-elektroniker-neutral-experiment",
+      "title": "Three phases. One vector sum.",
+      "brand": "Elektroniker",
+      "kind": "brand",
+      "status": "available",
+      "src": "/assets/film-campaigns/brand-elektroniker-neutral-experiment-190124376a48.mp4",
+      "poster": "/assets/film-campaigns/brand-elektroniker-neutral-experiment-320aadd93b28.jpg",
+      "captions": "/assets/film-campaigns/brand-elektroniker-neutral-experiment-cd138c4da8e5.en.vtt",
+      "duration": 26.958333,
+      "story": [
+        "HB Elektroniker. Fundamental 120\u00b0 RMS currents at power factor 1. Fixed-neutral model; no harmonics or floating-neutral voltages.",
+        "Three equal 10 A currents cancel in the neutral.",
+        "Change L1 to 20 A. Keep L2 and L3 at 10 A.",
+        "Inspect the vectors: 10 A neutral, not the 40 A scalar sum.",
+        "Export the fixed-neutral teaching experiment.",
+        "Explore the teaching model at adigunpowerlab.hephzibahbehulah.com/#POWERGRID."
+      ],
+      "description": "AdigunPowerLab: compare balanced and unequal phase currents in the fixed-neutral teaching model, inspect the phasors and export the result.",
+      "destination": "https://adigunpowerlab.hephzibahbehulah.com/#POWERGRID",
+      "source": "https://adigunpowerlab.hephzibahbehulah.com/#POWERGRID",
+      "sourceKind": "verified-recording",
+      "sha256": "190124376a48836182cb80c5642d10e0f1999646ede90e6122ce150d9c963d86",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "sourceCommit": "70f5124748330b124efb39ac14798e45d865f007",
+        "encodedSize": {
+          "width": 1920,
+          "height": 1080
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "HB Elektroniker. Fundamental 120\u00b0 RMS currents at power factor 1. Fixed-neutral model; no harmonics or floating-neutral voltages."
+          },
+          {
+            "start": 5.000174251999999,
+            "end": 10.451086055000001,
+            "text": "Three equal 10 A currents cancel in the neutral."
+          },
+          {
+            "start": 10.451086055000001,
+            "end": 14.276239853,
+            "text": "Change L1 to 20 A. Keep L2 and L3 at 10 A."
+          },
+          {
+            "start": 14.276239853,
+            "end": 18.865546332999998,
+            "text": "Inspect the vectors: 10 A neutral, not the 40 A scalar sum."
+          },
+          {
+            "start": 18.865546332999998,
+            "end": 22.958333333333332,
+            "text": "Export the fixed-neutral teaching experiment."
+          },
+          {
+            "start": 22.958333333333332,
+            "end": 26.958333333333332,
+            "text": "Explore the teaching model at adigunpowerlab.hephzibahbehulah.com/#POWERGRID."
+          }
+        ]
+      }
+    },
+    {
+      "id": "product-adigunfreedoceditor-engineering-note",
+      "productId": "product-adigunfreedoceditor",
+      "title": "Create and export an engineering note",
+      "brand": "Company-wide utility",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigunfreedoceditor-engineering-note-5c809304295c.mp4",
+      "poster": "/assets/film-campaigns/product-adigunfreedoceditor-engineering-note-819e176f8837.jpg",
+      "captions": "/assets/film-campaigns/product-adigunfreedoceditor-engineering-note-a2c03441db10.en.vtt",
+      "duration": 20.133333,
+      "story": [
+        "Open the Studio. Start a four-minute guest session.",
+        "Create a blank document.",
+        "Write a synthetic engineering note.",
+        "Format the note with the native font controls.",
+        "Export the finished note as a Word document.",
+        "Your file is downloaded. Keep working in the Studio."
+      ],
+      "description": "AdigunFreeDocEditor: Write and format a synthetic engineering note, then download the finished Word document.",
+      "destination": "https://adigunfreedoceditor.hephzibahbehulah.com/",
+      "source": "https://adigunfreedoceditor.hephzibahbehulah.com/#studio",
+      "sourceKind": "verified-recording",
+      "sha256": "5c809304295c02f3259dee125ddcc2a394ae3eab469bf37a0297e73d806f244c",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sourceCommit": "fdffa273faa575e49ead609f4f3f48bc624e2370",
+        "encodedSize": {
+          "width": 1280,
+          "height": 896
+        },
+        "steps": [
+          {
+            "start": 1.647,
+            "end": 3.645,
+            "text": "Open the Studio. Start a four-minute guest session."
+          },
+          {
+            "start": 3.645,
+            "end": 6.842,
+            "text": "Create a blank document."
+          },
+          {
+            "start": 6.842,
+            "end": 11.975,
+            "text": "Write a synthetic engineering note."
+          },
+          {
+            "start": 11.975,
+            "end": 13.688,
+            "text": "Format the note with the native font controls."
+          },
+          {
+            "start": 13.688,
+            "end": 16.996,
+            "text": "Export the finished note as a Word document."
+          },
+          {
+            "start": 16.996,
+            "end": 20.133333,
+            "text": "Your file is downloaded. Keep working in the Studio."
+          }
+        ]
+      },
+      "relatedBrands": []
+    },
+    {
+      "id": "product-adigunfreedoceditor-load-workbook",
+      "productId": "product-adigunfreedoceditor",
+      "title": "Build and export a load workbook",
+      "brand": "Company-wide utility",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigunfreedoceditor-load-workbook-c17d9197d480.mp4",
+      "poster": "/assets/film-campaigns/product-adigunfreedoceditor-load-workbook-ee723be56be9.jpg",
+      "captions": "/assets/film-campaigns/product-adigunfreedoceditor-load-workbook-8a7344601fdf.en.vtt",
+      "duration": 25.8,
+      "story": [
+        "Open the Studio. Start a four-minute guest session.",
+        "Create a blank spreadsheet.",
+        "Enter two synthetic electrical loads.",
+        "Calculate the total with a real spreadsheet formula.",
+        "Export the calculated workbook as an Excel file.",
+        "Your file is downloaded. Keep working in the Studio."
+      ],
+      "description": "AdigunFreeDocEditor: Calculate two synthetic loads with a real SUM formula, then export the finished spreadsheet.",
+      "destination": "https://adigunfreedoceditor.hephzibahbehulah.com/",
+      "source": "https://adigunfreedoceditor.hephzibahbehulah.com/#studio",
+      "sourceKind": "verified-recording",
+      "sha256": "c17d9197d480ab33aab5750245a9cabf1c6d77973735f07f6ab1452fc9576e62",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sourceCommit": "fdffa273faa575e49ead609f4f3f48bc624e2370",
+        "encodedSize": {
+          "width": 1280,
+          "height": 896
+        },
+        "steps": [
+          {
+            "start": 1.337,
+            "end": 3.177,
+            "text": "Open the Studio. Start a four-minute guest session."
+          },
+          {
+            "start": 3.177,
+            "end": 5.649,
+            "text": "Create a blank spreadsheet."
+          },
+          {
+            "start": 5.649,
+            "end": 11.659,
+            "text": "Enter two synthetic electrical loads."
+          },
+          {
+            "start": 11.659,
+            "end": 19.236,
+            "text": "Calculate the total with a real spreadsheet formula."
+          },
+          {
+            "start": 19.236,
+            "end": 22.798,
+            "text": "Export the calculated workbook as an Excel file."
+          },
+          {
+            "start": 22.798,
+            "end": 25.8,
+            "text": "Your file is downloaded. Keep working in the Studio."
+          }
+        ]
+      },
+      "relatedBrands": []
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."

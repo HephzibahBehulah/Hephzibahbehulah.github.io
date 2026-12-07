@@ -116,7 +116,7 @@
     matches = data.films.filter(film => {
       if (brand !== 'All' && (brand === 'Company' ? data.brands.some(item => item.id === film.brand) : !related(film, brand))) return false;
       if (kind.value !== 'all' && (kind.value === 'coming-soon' ? film.status !== 'coming-soon' : kind.value === 'story' ? !['story', 'company'].includes(film.kind) : film.kind !== kind.value)) return false;
-      const text = [film.title, film.brand, film.description, ...film.story].join(' ').toLowerCase();
+      const text = [film.id, film.productId, film.title, film.brand, film.description, ...film.story].join(' ').toLowerCase();
       return words.every(word => text.includes(word));
     });
     for (const button of tabs.querySelectorAll('button')) button.setAttribute('aria-pressed', String(button.dataset.brand === brand));
@@ -204,3 +204,4 @@
     restore();
   }).catch(() => { document.getElementById('filmLoading').textContent = 'The film library could not load. The featured film above is still available; reload to try again.'; });
 })();
+
