@@ -509,7 +509,7 @@
         "Select o200k_base and calculate locally.",
         "Read the count and copy the token IDs."
       ],
-      "description": "Choose an encoding, count supplied text locally and copy the token IDs.",
+      "description": "AdigunTokenCalculator: Choose an encoding, count supplied text locally and copy the token IDs.",
       "destination": "https://adiguntokencalculator.hephzibahbehulah.com/",
       "source": "https://adiguntokencalculator.hephzibahbehulah.com/",
       "sourceKind": "verified-recording",
@@ -566,7 +566,7 @@
         "Use water at a depth of ten metres.",
         "Double the depth and compare gauge pressure."
       ],
-      "description": "Calculate hydrostatic gauge pressure for uniform-density water at rest, then compare ten and twenty metres.",
+      "description": "AdigunTokenCalculator: Calculate hydrostatic gauge pressure for uniform-density water at rest, then compare ten and twenty metres.",
       "destination": "https://adiguntokencalculator.hephzibahbehulah.com/",
       "source": "https://adiguntokencalculator.hephzibahbehulah.com/",
       "sourceKind": "verified-recording",
