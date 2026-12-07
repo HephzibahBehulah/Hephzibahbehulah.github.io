@@ -198,7 +198,7 @@
       button.addEventListener('click', () => { brand = item.id; writeURL(); render(); }); tabs.append(button);
     }
     document.getElementById('filmTotal').textContent = data.films.length;
-    document.getElementById('filmProductTotal').textContent = data.films.filter(film => film.kind === 'product').length;
+    document.getElementById('filmProductTotal').textContent = new Set(data.films.filter(film => film.kind === 'product').map(film => film.productId || film.id)).size;
     document.getElementById('filmLoading').hidden = true;
     form.hidden = false; tabs.hidden = false;
     restore();
