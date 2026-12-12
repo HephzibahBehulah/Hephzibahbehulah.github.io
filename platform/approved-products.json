@@ -26,7 +26,10 @@
       "division": "Evangelist",
       "status": "published",
       "url": "https://adigunbible.hephzibahbehulah.com/",
-      "publicChangedAt": "2026-12-06T22:47:14.006Z"
+      "publicChangedAt": "2026-12-06T22:47:14.006Z",
+      "desc": "Read the original Bible edition with named source editions, contextual word glosses, chapter navigation and saved verses in a fixed reading Studio.",
+      "capture": "assets/film-campaigns/product-adigunbible-native-study.jpg",
+      "captureAlt": "Complete actual native AdigunBible Studio and its operating controls."
     },
     {
       "repository": "HephzibahBehulahHQ/adiguncabinlighting",
@@ -116,7 +119,10 @@
       "division": "AI",
       "status": "published",
       "url": "https://adigunmachinelearning.hephzibahbehulah.com/",
-      "publicChangedAt": "2026-12-06T21:50:01.954Z"
+      "publicChangedAt": "2026-12-06T21:50:01.954Z",
+      "desc": "Reviewed sales and SQL study resources, local CSV analysis and native regression experiments with held-out metrics and CSV/SVG exports.",
+      "capture": "assets/film-campaigns/product-adigunmachinelearning-native-studio.jpg",
+      "captureAlt": "Complete actual native AdigunMachineLearning Studio and its operating controls."
     },
     {
       "repository": "HephzibahBehulahHQ/adigunmultieditor",
