@@ -43,18 +43,20 @@
     {
       "repository": "HephzibahBehulahHQ/adiguncyberspace",
       "name": "AdigunCyberSpace",
-      "description": "Browser evidence, access-control, network and SHA-256 labs, a fixture terminal and searchable educational library with a downloadable Linux guide.",
+      "description": "Practise evidence analysis, local access-rule decisions, network-layer diagnosis and real SHA-256 integrity checks; explore fixture-terminal commands and a reviewed educational library.",
       "division": "AI",
       "status": "published",
       "url": "https://adiguncyberspace.hephzibahbehulah.com/",
-      "publicChangedAt": "2026-12-06T21:13:45.805Z"
+      "publicChangedAt": "2026-12-06T21:13:45.805Z",
+      "capture": "assets/film-campaigns/product-adiguncyberspace-native-studio.jpg",
+      "captureAlt": "Complete actual CyberSpace Studio showing its native practice tools and evidence."
     },
     {
       "repository": "HephzibahBehulahHQ/AdigunDrawSheet",
       "name": "AdigunDrawSheet",
       "description": "Map systems, workflows, and decisions in Diagram Studio.",
       "captureAlt": "AdigunDrawSheet Diagram Studio showing a request path from API gateway to service and database.",
-      "division": "Elektroniker",
+      "division": "Trading",
       "status": "published",
       "url": "https://adigundrawsheet.hephzibahbehulah.com/"
     },
@@ -80,7 +82,7 @@
       "repository": "HephzibahBehulahHQ/adigunfreedoceditor",
       "name": "Adigun FreeDocEditor",
       "description": "Browser-based document workspace with local saving, common document imports, PDF viewing and local export.",
-      "division": "AI",
+      "division": "Trading",
       "status": "published",
       "url": "https://adigunfreedoceditor.hephzibahbehulah.com/",
       "publicChangedAt": "2026-12-05T20:53:43.801Z"
@@ -99,7 +101,7 @@
       "name": "AdigunIoT",
       "description": "Browse the AdigunIoT portfolio and open interactive engineering and learning projects.",
       "captureAlt": "AdigunIoT portfolio showing its project directory, search and collections.",
-      "division": "Elektroniker",
+      "division": "Trading",
       "status": "published",
       "url": "https://adiguniot.hephzibahbehulah.com/"
     },

@@ -665,7 +665,7 @@
     {
       "id": "product-adigunfreedoceditor",
       "title": "Adigun FreeDocEditor",
-      "brand": "Company-wide utility",
+      "brand": "Trading",
       "kind": "product",
       "status": "available",
       "src": "/assets/film-campaigns/product-adigunfreedoceditor-v2.mp4",
@@ -849,59 +849,53 @@
       "brand": "AI",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adiguncyberspace-walkthrough-20261206.mp4",
-      "poster": "/assets/film-campaigns/product-adiguncyberspace-walkthrough-20261206.jpg",
-      "captions": "/assets/film-campaigns/product-adiguncyberspace-walkthrough-20261206.en.vtt",
-      "duration": 17.1,
+      "src": "/assets/film-campaigns/product-adiguncyberspace-native-studio.mp4",
+      "poster": "/assets/film-campaigns/product-adiguncyberspace-native-studio.jpg",
+      "captions": "/assets/film-campaigns/product-adiguncyberspace-native-studio.en.vtt",
+      "duration": 14.875,
       "story": [
-        "Explore a fictional browser-only access-control model.",
-        "Another user receives 403 without the note contents.",
-        "A guest receives 401.",
-        "Compare real SHA-256 digests of the bundled training fixture.",
-        "Changing the bytes changes the digest."
+        "Open the real CyberSpace practice studio.",
+        "Switch identities: denied requests reveal no private note.",
+        "Change DNS conditions and inspect the first failed connection layer.",
+        "Edit the fictional fixture and compare its real SHA-256 digest."
       ],
-      "description": "Four browser practice labs for evidence, access-control models, connection traces and SHA-256 integrity, plus a fixture-only terminal.",
+      "description": "Practise evidence analysis, local access-rule decisions, network-layer diagnosis and real SHA-256 integrity checks; explore fixture-terminal commands and a reviewed educational library.",
       "destination": "https://adiguncyberspace.hephzibahbehulah.com/",
-      "source": "https://adiguncyberspace.hephzibahbehulah.com/",
+      "source": "https://adiguncyberspace.hephzibahbehulah.com/media/cyberspace-walkthrough.mp4",
       "sourceKind": "verified-recording",
-      "sha256": "e0ee7b94e6cac32acd33b26314b80ccbf8dfe4de1d46f153739caa5018ad96b6",
+      "sha256": "464033892e5ad6492f34a99ea4de3647cd3d17d8ec1430bd9eb96a9b5d3ecbd8",
       "relatedBrands": [],
       "demonstration": {
         "completed": true,
         "visibleCursor": true,
         "viewport": {
-          "width": 1440,
-          "height": 900
+          "width": 1280,
+          "height": 800
         },
+        "sourceCommit": "afc5aeeafbe0a87d5a701c76062448b6db7e37fd",
         "steps": [
           {
-            "start": 1.001,
-            "end": 2.704,
-            "text": "Explore a fictional browser-only access-control model."
+            "start": 0.0,
+            "end": 3.0,
+            "text": "Open the real CyberSpace practice studio."
           },
           {
-            "start": 2.704,
-            "end": 5.529,
-            "text": "Another user receives 403 without the note contents."
+            "start": 3.0,
+            "end": 7.0,
+            "text": "Switch identities: denied requests reveal no private note."
           },
           {
-            "start": 5.529,
-            "end": 10.131,
-            "text": "A guest receives 401."
+            "start": 7.0,
+            "end": 11.0,
+            "text": "Change DNS conditions and inspect the first failed connection layer."
           },
           {
-            "start": 10.131,
-            "end": 15.373,
-            "text": "Compare real SHA-256 digests of the bundled training fixture."
-          },
-          {
-            "start": 15.373,
-            "end": 17.1,
-            "text": "Changing the bytes changes the digest."
+            "start": 11.0,
+            "end": 14.875,
+            "text": "Edit the fictional fixture and compare its real SHA-256 digest."
           }
         ],
-        "recordedAt": "2026-12-06T20:53:58.228931+00:00",
-        "dataScope": "Original educational/synthetic signals, datasets or fixtures; no customer data."
+        "dataScope": "Original fictional training fixtures; local Web Crypto SHA-256; no customer data or network scans."
       }
     },
     {
@@ -961,7 +955,7 @@
     {
       "id": "product-adigundrawsheet",
       "title": "AdigunDrawSheet",
-      "brand": "Elektroniker",
+      "brand": "Trading",
       "kind": "product",
       "status": "available",
       "src": "/assets/film-campaigns/product-adigundrawsheet-v2.mp4",
@@ -983,7 +977,7 @@
     {
       "id": "product-adiguniot",
       "title": "AdigunIoT",
-      "brand": "Elektroniker",
+      "brand": "Trading",
       "kind": "product",
       "status": "available",
       "src": "/assets/film-campaigns/product-adiguniot-v2.mp4",
@@ -1146,7 +1140,7 @@
       "id": "product-adigunfreedoceditor-engineering-note",
       "productId": "product-adigunfreedoceditor",
       "title": "Create and export an engineering note",
-      "brand": "Company-wide utility",
+      "brand": "Trading",
       "kind": "product",
       "status": "available",
       "src": "/assets/film-campaigns/product-adigunfreedoceditor-engineering-note-5c809304295c.mp4",
@@ -1217,7 +1211,7 @@
       "id": "product-adigunfreedoceditor-load-workbook",
       "productId": "product-adigunfreedoceditor",
       "title": "Build and export a load workbook",
-      "brand": "Company-wide utility",
+      "brand": "Trading",
       "kind": "product",
       "status": "available",
       "src": "/assets/film-campaigns/product-adigunfreedoceditor-load-workbook-c17d9197d480.mp4",
