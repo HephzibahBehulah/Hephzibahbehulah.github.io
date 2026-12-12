@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.389
+Open the actual Siemens DOL starter template in the native Studio.
+
+00:00:06.389 --> 00:00:09.444
+Inspect the complete editable circuit and its individually connected terminals.
+
+00:00:09.444 --> 00:00:11.715
+Operate the real START input through native runtime properties.
+
+00:00:11.715 --> 00:00:16.242
+The connected nominal motor model reports 1470 rpm and 7.5 kW.
+
+00:00:16.242 --> 00:00:18.998
+Pause retains runtime state; Stop restores the original design.
+
+00:00:18.998 --> 00:00:20.411
+Save the native project and export its complete editable JSON document.
+
+00:00:20.411 --> 00:00:22.720
+Export the actual native schematic SVG. This is a nominal educational model.
