@@ -5,35 +5,35 @@
     {
       "id": "Elektroniker",
       "slug": "elektroniker",
-      "icon": "\u26a1",
+      "icon": "⚡",
       "color": "#22d3ee",
       "tagline": "Engineering the possibilities."
     },
     {
       "id": "Trading",
       "slug": "trading",
-      "icon": "\ud83d\udcc8",
+      "icon": "📈",
       "color": "#63d297",
       "tagline": "A new perspective on markets."
     },
     {
       "id": "AI",
       "slug": "ai",
-      "icon": "\ud83e\udd16",
+      "icon": "🤖",
       "color": "#a78bfa",
       "tagline": "Curiosity, amplified."
     },
     {
       "id": "Evangelist",
       "slug": "evangelist",
-      "icon": "\u271d\ufe0f",
+      "icon": "✝️",
       "color": "#d4af37",
       "tagline": "Faith opens new perspectives."
     },
     {
       "id": "Politics",
       "slug": "politics",
-      "icon": "\ud83c\udfdb\ufe0f",
+      "icon": "🏛️",
       "color": "#fb923c",
       "tagline": "Ideas that shape our world."
     }
@@ -608,58 +608,57 @@
       "brand": "Elektroniker",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adigunoscilloscope-walkthrough-20261206.mp4",
-      "poster": "/assets/film-campaigns/product-adigunoscilloscope-walkthrough-20261206.jpg",
-      "captions": "/assets/film-campaigns/product-adigunoscilloscope-walkthrough-20261206.en.vtt",
-      "duration": 14.8,
+      "src": "/assets/film-campaigns/product-adigunoscilloscope-studio.mp4",
+      "poster": "/assets/film-campaigns/product-adigunoscilloscope-studio.jpg",
+      "captions": "/assets/film-campaigns/product-adigunoscilloscope-studio.en.vtt",
+      "duration": 22.8,
       "story": [
-        "Generate a synthetic signal.",
-        "Watch the sampled frequency and voltage measurements update.",
-        "A 500 Hz source sampled at 800 S/s appears near 300 Hz.",
-        "Restore a suitable sample rate and timebase.",
-        "Export the actual generated samples."
+        "A synthetic signal lab: the full Studio stays on one screen.",
+        "Change the generated signal to 2,000 Hz and inspect the sampled trace.",
+        "Change the timebase without changing the source frequency.",
+        "Aliasing: a 500 Hz source sampled at 800 S/s appears near 300 Hz.",
+        "Restore the 1 kHz experiment. Open Tools and download the actual sample CSV."
       ],
       "description": "A browser-based synthetic signal lab with sampling, timebase, triggering, cursor measurements and CSV/PNG exports.",
       "destination": "https://adigunoscilloscope.hephzibahbehulah.com/",
       "source": "https://adigunoscilloscope.hephzibahbehulah.com/",
       "sourceKind": "verified-recording",
-      "sha256": "eec6562703d296270005438fce6fda3d5216dfda524a4a80d0033f177c10ed85",
+      "sha256": "a0e2af62965cc43366f3e56c1f4ff5f0baa94b22482a875c89660ce25629c544",
       "relatedBrands": [],
       "demonstration": {
         "completed": true,
         "visibleCursor": true,
         "viewport": {
-          "width": 1440,
-          "height": 900
+          "width": 1280,
+          "height": 720
         },
         "steps": [
           {
-            "start": 1.001,
-            "end": 4.734,
-            "text": "Generate a synthetic signal."
+            "start": 0,
+            "end": 2.4,
+            "text": "A synthetic signal lab: the full Studio stays on one screen."
           },
           {
-            "start": 4.734,
-            "end": 7.526,
-            "text": "Watch the sampled frequency and voltage measurements update."
+            "start": 2.4,
+            "end": 5.8,
+            "text": "Change the generated signal to 2,000 Hz and inspect the sampled trace."
           },
           {
-            "start": 7.526,
-            "end": 11.433,
-            "text": "A 500 Hz source sampled at 800 S/s appears near 300 Hz."
+            "start": 5.8,
+            "end": 10,
+            "text": "Change the timebase without changing the source frequency."
           },
           {
-            "start": 11.433,
-            "end": 13.495,
-            "text": "Restore a suitable sample rate and timebase."
+            "start": 10,
+            "end": 14,
+            "text": "Aliasing: a 500 Hz source sampled at 800 S/s appears near 300 Hz."
           },
           {
-            "start": 13.495,
-            "end": 14.8,
-            "text": "Export the actual generated samples."
+            "start": 14,
+            "end": 22.8,
+            "text": "Restore the 1 kHz experiment. Open Tools and download the actual sample CSV."
           }
         ],
-        "recordedAt": "2026-12-06T20:53:58.400072+00:00",
         "dataScope": "Original educational/synthetic signals, datasets or fixtures; no customer data."
       }
     },
@@ -1054,7 +1053,7 @@
       "captions": "/assets/film-campaigns/brand-elektroniker-neutral-experiment-cd138c4da8e5.en.vtt",
       "duration": 26.958333,
       "story": [
-        "HB Elektroniker. Fundamental 120\u00b0 RMS currents at power factor 1. Fixed-neutral model; no harmonics or floating-neutral voltages.",
+        "HB Elektroniker. Fundamental 120° RMS currents at power factor 1. Fixed-neutral model; no harmonics or floating-neutral voltages.",
         "Three equal 10 A currents cancel in the neutral.",
         "Change L1 to 20 A. Keep L2 and L3 at 10 A.",
         "Inspect the vectors: 10 A neutral, not the 40 A scalar sum.",
@@ -1082,7 +1081,7 @@
           {
             "start": 0,
             "end": 5,
-            "text": "HB Elektroniker. Fundamental 120\u00b0 RMS currents at power factor 1. Fixed-neutral model; no harmonics or floating-neutral voltages."
+            "text": "HB Elektroniker. Fundamental 120° RMS currents at power factor 1. Fixed-neutral model; no harmonics or floating-neutral voltages."
           },
           {
             "start": 5.000174251999999,
