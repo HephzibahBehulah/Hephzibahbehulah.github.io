@@ -773,21 +773,53 @@
       "brand": "Evangelist",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adigunbible-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adigunbible-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adigunbible-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/product-adigunbible-native-study.mp4",
+      "poster": "/assets/film-campaigns/product-adigunbible-native-study.jpg",
+      "captions": "/assets/film-campaigns/product-adigunbible-native-study.en.vtt",
+      "duration": 23.902,
       "story": [
-        "Read. Reflect. Rediscover.",
-        "Scripture for a new generation.",
-        "Open AdigunBible."
+        "Open your reading Studio.",
+        "Ask Adigun BOT to find a chapter.",
+        "Save a verse you want to keep.",
+        "Return to your saved verse."
       ],
-      "description": "An original Bible edition written for a new generation.",
+      "description": "Read the original Bible edition with named source editions, contextual word glosses, chapter navigation and saved verses in a fixed reading Studio.",
       "destination": "https://adigunbible.hephzibahbehulah.com/",
       "source": "apps/public/assets/showroom/adigunbible-film.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "fe6f5e7ab5197c894af7d08968092fbf7d4865cf3768d11b9cd2dce1edcfb297",
-      "relatedBrands": []
+      "sourceKind": "verified-recording",
+      "sha256": "3d6ec7d344eadb7e77dd6dbfc8e006e041dfd1ecb4b0f97e8eb7d5ee63baa7f1",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0.0,
+            "end": 10.404,
+            "text": "Open your reading Studio."
+          },
+          {
+            "start": 10.404,
+            "end": 17.961,
+            "text": "Ask Adigun BOT to find a chapter."
+          },
+          {
+            "start": 17.961,
+            "end": 20.705,
+            "text": "Save a verse you want to keep."
+          },
+          {
+            "start": 20.705,
+            "end": 23.902,
+            "text": "Return to your saved verse."
+          }
+        ],
+        "dataScope": "Original reviewed product content and synthetic educational data; no customer account data."
+      }
     },
     {
       "id": "product-adigunaibible",
@@ -878,53 +910,52 @@
       "brand": "AI",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adigunmachinelearning-walkthrough-20261206.mp4",
-      "poster": "/assets/film-campaigns/product-adigunmachinelearning-walkthrough-20261206.jpg",
-      "captions": "/assets/film-campaigns/product-adigunmachinelearning-walkthrough-20261206.en.vtt",
-      "duration": 15.55,
+      "src": "/assets/film-campaigns/product-adigunmachinelearning-native-studio.mp4",
+      "poster": "/assets/film-campaigns/product-adigunmachinelearning-native-studio.jpg",
+      "captions": "/assets/film-campaigns/product-adigunmachinelearning-native-studio.en.vtt",
+      "duration": 18.2,
       "story": [
-        "Generate original synthetic curved observations.",
-        "Fit a straight line using the training partition.",
-        "Compare a quadratic model on the same held-out observations.",
-        "Inspect residuals and export the chart you produced."
+        "Choose curved synthetic observations with zero added noise.",
+        "Fit a linear model using training rows.",
+        "Refit with a quadratic model and compare held-out performance.",
+        "Inspect the test metrics and the remaining residuals in the native studio."
       ],
-      "description": "An original synthetic-data regression lab with training/held-out comparison, residuals, numerical explanations, and CSV/chart exports.",
+      "description": "Reviewed sales and SQL study resources, local CSV analysis and native regression experiments with held-out metrics and CSV/SVG exports.",
       "destination": "https://adigunmachinelearning.hephzibahbehulah.com/",
       "source": "https://adigunmachinelearning.hephzibahbehulah.com/",
       "sourceKind": "verified-recording",
-      "sha256": "9e423383df9b6e6c62669136e831892c0ec3ddbf83e01422e28d178eaf44e90f",
+      "sha256": "35112ccff05940ba5618670d7e68255e50d907d4b66f0a5aba93916165a12c7b",
       "relatedBrands": [],
       "demonstration": {
         "completed": true,
         "visibleCursor": true,
         "viewport": {
-          "width": 1440,
-          "height": 900
+          "width": 1280,
+          "height": 800
         },
         "steps": [
           {
-            "start": 1.731,
-            "end": 7.173,
-            "text": "Generate original synthetic curved observations."
+            "start": 0.0,
+            "end": 4.0,
+            "text": "Choose curved synthetic observations with zero added noise."
           },
           {
-            "start": 7.173,
-            "end": 10.87,
-            "text": "Fit a straight line using the training partition."
+            "start": 4.0,
+            "end": 7.5,
+            "text": "Fit a linear model using training rows."
           },
           {
-            "start": 10.87,
-            "end": 14.084,
-            "text": "Compare a quadratic model on the same held-out observations."
+            "start": 7.5,
+            "end": 11.5,
+            "text": "Refit with a quadratic model and compare held-out performance."
           },
           {
-            "start": 14.084,
-            "end": 15.55,
-            "text": "Inspect residuals and export the chart you produced."
+            "start": 11.5,
+            "end": 20.0,
+            "text": "Inspect the test metrics and the remaining residuals in the native studio."
           }
         ],
-        "recordedAt": "2026-12-06T20:53:58.320945+00:00",
-        "dataScope": "Original educational/synthetic signals, datasets or fixtures; no customer data."
+        "dataScope": "Original reviewed product content and synthetic educational data; no customer account data."
       }
     },
     {
@@ -1252,6 +1283,70 @@
         ]
       },
       "relatedBrands": []
+    },
+    {
+      "id": "product-adigunbible-portrait",
+      "title": "AdigunBible · Read on your phone",
+      "brand": "Evangelist",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigunbible-native-study-portrait.mp4",
+      "poster": "/assets/film-campaigns/product-adigunbible-native-study-portrait.jpg",
+      "captions": "/assets/film-campaigns/product-adigunbible-native-study-portrait.en.vtt",
+      "duration": 24.83,
+      "story": [
+        "Open your reading Studio.",
+        "Choose a book and chapter on your phone.",
+        "Make the reading size comfortable.",
+        "Save a verse you want to keep.",
+        "Return to your saved verse."
+      ],
+      "description": "Read the original Bible edition with named source editions, contextual word glosses, chapter navigation and saved verses in a fixed reading Studio.",
+      "destination": "https://adigunbible.hephzibahbehulah.com/",
+      "source": "apps/public/assets/showroom/adigunbible-film.mp4",
+      "sourceKind": "verified-recording",
+      "sha256": "a03323853cd842d5dcb123fb66e39318ee8e139efb390e3ed756542737722245",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 450,
+          "height": 800
+        },
+        "steps": [
+          {
+            "start": 0.0,
+            "end": 12.275,
+            "text": "Open your reading Studio."
+          },
+          {
+            "start": 12.275,
+            "end": 18.204,
+            "text": "Choose a book and chapter on your phone."
+          },
+          {
+            "start": 18.204,
+            "end": 19.363,
+            "text": "Make the reading size comfortable."
+          },
+          {
+            "start": 19.363,
+            "end": 21.763,
+            "text": "Save a verse you want to keep."
+          },
+          {
+            "start": 21.763,
+            "end": 24.83,
+            "text": "Return to your saved verse."
+          }
+        ],
+        "dataScope": "Original reviewed product content and synthetic educational data; no customer account data.",
+        "outputViewport": {
+          "width": 720,
+          "height": 1280
+        }
+      }
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."
