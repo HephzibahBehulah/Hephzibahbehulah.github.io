@@ -1274,21 +1274,90 @@
       "brand": "Trading",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adigundrawsheet-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adigundrawsheet-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adigundrawsheet-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/drawsheet-native-workflow.mp4",
+      "poster": "/assets/film-campaigns/drawsheet-native-studio-04350f3f9347.png",
+      "captions": "/assets/film-campaigns/drawsheet-native-workflow.vtt",
+      "duration": 101.96,
       "story": [
-        "Make the connections visible.",
-        "Map systems, workflows and decisions.",
-        "Open Diagram Studio."
+        "Follow an API request, then open the actual editable architecture.",
+        "The native Studio contains four editable shapes and three real connectors.",
+        "Drag the API gateway: its attached connectors follow the real shape.",
+        "Edit the service label, then undo and redo the real edit.",
+        "Choose German and dark appearance; diagram content remains unchanged.",
+        "Save the real diagram in this browser using the native command search.",
+        "Download actual native JSON, draw.io XML and SVG files.",
+        "This local-first editor has no online sign-in; local continuation is real.",
+        "Return to the learning page, then resume the same native diagram.",
+        "Reload and reopen the saved diagram from actual browser storage."
       ],
-      "description": "Map systems, workflows, and decisions in Diagram Studio.",
+      "description": "Edit a real connected architecture, move its gateway, save and reopen the diagram locally, and download native JSON, draw.io XML and SVG. Online sign-in is currently unavailable.",
       "destination": "https://adigundrawsheet.hephzibahbehulah.com/",
       "source": "apps/public/assets/product-captures/live/adigundrawsheet.webp",
-      "sourceKind": "capture",
-      "sha256": "5f265b93b8c2d6839a9aac406bff80785e55d483cf5d4afee74243ef41e663f8",
-      "relatedBrands": []
+      "sourceKind": "verified-recording",
+      "sha256": "827ed11768d833a1d92284cc674ecc325bc8e35074e5d9f2094a4b06f4c9aa28",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "sourceCommit": "a61d22210900289cbdd658b1948b9479df8d96d9",
+        "steps": [
+          {
+            "start": 0.688,
+            "end": 31.286,
+            "text": "Follow an API request, then open the actual editable architecture."
+          },
+          {
+            "start": 31.286,
+            "end": 37.362,
+            "text": "The native Studio contains four editable shapes and three real connectors."
+          },
+          {
+            "start": 37.362,
+            "end": 45.578,
+            "text": "Drag the API gateway: its attached connectors follow the real shape."
+          },
+          {
+            "start": 45.578,
+            "end": 62.866,
+            "text": "Edit the service label, then undo and redo the real edit."
+          },
+          {
+            "start": 62.866,
+            "end": 66.462,
+            "text": "Choose German and dark appearance; diagram content remains unchanged."
+          },
+          {
+            "start": 66.462,
+            "end": 71.398,
+            "text": "Save the real diagram in this browser using the native command search."
+          },
+          {
+            "start": 71.398,
+            "end": 79.282,
+            "text": "Download actual native JSON, draw.io XML and SVG files."
+          },
+          {
+            "start": 79.282,
+            "end": 82.786,
+            "text": "This local-first editor has no online sign-in; local continuation is real."
+          },
+          {
+            "start": 82.786,
+            "end": 89.646,
+            "text": "Return to the learning page, then resume the same native diagram."
+          },
+          {
+            "start": 89.646,
+            "end": 101.96000000000001,
+            "text": "Reload and reopen the saved diagram from actual browser storage."
+          }
+        ],
+        "dataScope": "Real native local-first diagram with four shapes and three attached connectors; actual local storage and exports; no customer data or online account simulation."
+      }
     },
     {
       "id": "product-adiguniot",

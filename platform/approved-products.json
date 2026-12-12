@@ -57,10 +57,11 @@
       "repository": "HephzibahBehulahHQ/AdigunDrawSheet",
       "name": "AdigunDrawSheet",
       "description": "Map systems, workflows, and decisions in Diagram Studio.",
-      "captureAlt": "AdigunDrawSheet Diagram Studio showing a request path from API gateway to service and database.",
+      "captureAlt": "Actual complete DrawSheet native Studio showing four editable architecture shapes and three attached connectors.",
       "division": "Trading",
       "status": "published",
-      "url": "https://adigundrawsheet.hephzibahbehulah.com/"
+      "url": "https://adigundrawsheet.hephzibahbehulah.com/",
+      "capture": "assets/film-campaigns/drawsheet-native-studio-04350f3f9347.png"
     },
     {
       "repository": "HephzibahBehulahHQ/adigunelectrocad",
