@@ -456,21 +456,72 @@
       "brand": "Elektroniker",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adigunelectrocad-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adigunelectrocad-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adigunelectrocad-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/electrocad-native-studio-dd8589c513dd.mp4",
+      "poster": "/assets/film-campaigns/electrocad-native-studio-fba34f671c96.jpg",
+      "captions": "/assets/film-campaigns/electrocad-native-studio-2e3452a8d933.en.vtt",
+      "duration": 22.72,
       "story": [
-        "From symbol to system.",
-        "Arrange and connect components.",
-        "Explore electrical design."
+        "Open the actual Siemens DOL starter template in the native Studio.",
+        "Inspect the complete editable circuit and its individually connected terminals.",
+        "Operate the real START input through native runtime properties.",
+        "The connected nominal motor model reports 1470 rpm and 7.5 kW.",
+        "Pause retains runtime state; Stop restores the original design.",
+        "Save the native project and export its complete editable JSON document.",
+        "Export the actual native schematic SVG. This is a nominal educational model."
       ],
-      "description": "IEC-oriented electrical design workspace with a component library, schematic tools, simulation controls and Adigun BOT.",
-      "destination": "https://adigunelectrocad.hephzibahbehulah.com/",
-      "source": "apps/public/assets/showroom/adigunelectrocad-film.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "b87efee1669da1f331de539fcbe9ff03f62bf29a6b9c576b069de7ca727357b2",
-      "relatedBrands": []
+      "description": "Load the native starter project, inspect its nine connected components, operate START and see the nominal motor model report 1470 rpm and 7.5 kW. Pause, stop, save and export the actual editable project and schematic.",
+      "destination": "https://adigunelectrocad.hephzibahbehulah.com/#studio",
+      "source": "https://adigunelectrocad.hephzibahbehulah.com/#studio",
+      "sourceKind": "verified-recording",
+      "sha256": "dd8589c513dd4259bb3c35c3e53279026db78c247000c86203a7c574fa2631ea",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1600,
+          "height": 1000
+        },
+        "sourceCommit": "ef24217809dcef3cb11a19a09ac6188d4010633d",
+        "steps": [
+          {
+            "start": 0,
+            "end": 6.389,
+            "text": "Open the actual Siemens DOL starter template in the native Studio."
+          },
+          {
+            "start": 6.389,
+            "end": 9.444,
+            "text": "Inspect the complete editable circuit and its individually connected terminals."
+          },
+          {
+            "start": 9.444,
+            "end": 11.715,
+            "text": "Operate the real START input through native runtime properties."
+          },
+          {
+            "start": 11.715,
+            "end": 16.242,
+            "text": "The connected nominal motor model reports 1470 rpm and 7.5 kW."
+          },
+          {
+            "start": 16.242,
+            "end": 18.998,
+            "text": "Pause retains runtime state; Stop restores the original design."
+          },
+          {
+            "start": 18.998,
+            "end": 20.411,
+            "text": "Save the native project and export its complete editable JSON document."
+          },
+          {
+            "start": 20.411,
+            "end": 22.72,
+            "text": "Export the actual native schematic SVG. This is a nominal educational model."
+          }
+        ],
+        "dataScope": "Complete actual native product viewport and source-backed nominal operating-point model; no physical outputs, transient analysis or safety certification. Reviewed workflow matches current production. New responsive/theme control follow-up is separately held for required CI."
+      }
     },
     {
       "id": "product-adigunpowerlab",
