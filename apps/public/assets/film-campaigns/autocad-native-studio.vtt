@@ -1,0 +1,26 @@
+WEBVTT
+
+1
+00:00:01.425 --> 00:00:04.784
+Open the real S7-1200 loopback drawing in the native CAD Studio.
+
+2
+00:00:04.804 --> 00:00:09.044
+Select the existing A2 digital input module.
+
+3
+00:00:09.064 --> 00:00:11.192
+Move the module one step: the attached electrical wire follows its terminal.
+
+4
+00:00:11.212 --> 00:00:13.416
+Save the editable native project, including the moved component and wire attachments.
+
+5
+00:00:13.436 --> 00:00:15.463
+Export the PLC I/O CSV calculated from the actual connected project.
+
+6
+00:00:15.483 --> 00:00:18.280
+Return to the educational overview. The source example is unchanged.
+
