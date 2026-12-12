@@ -267,12 +267,12 @@
         "sourceCommit": "baa34525f924fa87e6d0de1a48c5618960b2151d",
         "steps": [
           {
-            "start": 0.0,
-            "end": 4.0,
+            "start": 0,
+            "end": 4,
             "text": "Start with the native editable indicator circuit template."
           },
           {
-            "start": 4.0,
+            "start": 4,
             "end": 6.723,
             "text": "Create an independent editable project from the selected example."
           },
@@ -301,21 +301,66 @@
       "brand": "Elektroniker",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adigunsimulator-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adigunsimulator-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adigunsimulator-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/simulator-native-studio-18ccb67f96c0.mp4",
+      "poster": "/assets/film-campaigns/simulator-native-studio-1dca76ad5685.jpg",
+      "captions": "/assets/film-campaigns/simulator-native-studio-b4e1249d7b44.en.vtt",
+      "duration": 37.28,
       "story": [
-        "Ideas you can test.",
-        "Circuit. Breadboard. PCB.",
-        "Explore supported circuit models."
+        "Open the real native Studio and a reviewed DC voltage-divider example.",
+        "Inspect the same connected circuit in Breadboard, Schematic and PCB previews.",
+        "Change the source to 12 V using the native component properties.",
+        "The analytical DC model gives 8 V output, 4 mA current and 48 mW source power.",
+        "Save the native project and download the complete project file.",
+        "Export the native simulation report. Preview geometry does not itself certify manufacture."
       ],
-      "description": "Local-first breadboard, schematic and PCB workspace with documented circuit analysis.",
+      "description": "Inspect one connected circuit in three native views, change its source to 12 V, calculate the analytical DC result and export the saved project and report.",
       "destination": "https://adigunsimulator.hephzibahbehulah.com/",
       "source": "apps/public/assets/showroom/adigunsimulator-film.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "8edf72672750c26c55cf6a6f030109bfd6a6cbc77c093b0f72b29e807e496664",
-      "relatedBrands": []
+      "sourceKind": "verified-recording",
+      "sha256": "18ccb67f96c03357694f33a53f31e1995256c3da60c70f15528be2291ba76895",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1600,
+          "height": 1100
+        },
+        "sourceCommit": "697221644ffcec6f498bcefd1cc0400c4941a3d4",
+        "steps": [
+          {
+            "start": 0,
+            "end": 10.642,
+            "text": "Open the real native Studio and a reviewed DC voltage-divider example."
+          },
+          {
+            "start": 10.642,
+            "end": 19.897,
+            "text": "Inspect the same connected circuit in Breadboard, Schematic and PCB previews."
+          },
+          {
+            "start": 19.897,
+            "end": 25.782,
+            "text": "Change the source to 12 V using the native component properties."
+          },
+          {
+            "start": 25.782,
+            "end": 29.591,
+            "text": "The analytical DC model gives 8 V output, 4 mA current and 48 mW source power."
+          },
+          {
+            "start": 29.591,
+            "end": 34.585,
+            "text": "Save the native project and download the complete project file."
+          },
+          {
+            "start": 34.585,
+            "end": 37.28,
+            "text": "Export the native simulation report. Preview geometry does not itself certify manufacture."
+          }
+        ],
+        "dataScope": "Actual native product workflow captured in an isolated guest browser; no customer data."
+      }
     },
     {
       "id": "product-adigunlightdesign",
@@ -768,21 +813,102 @@
       "brand": "Trading",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adigunfreedoceditor-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adigunfreedoceditor-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adigunfreedoceditor-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/freedoceditor-native-workflow.mp4",
+      "poster": "/assets/film-campaigns/verified-native-studio.png",
+      "captions": "/assets/film-campaigns/freedoceditor-native-workflow.vtt",
+      "duration": 43.92,
       "story": [
-        "Your words. Your workspace.",
-        "Create and export documents.",
-        "Make space for your next idea."
+        "The real AdigunFreeDocEditor Studio uses the existing native account guest lease.",
+        "Open a real DOCX file: editable paragraphs, images, tables and lists.",
+        "Type in the native Docs editor, then undo and redo the edit.",
+        "Choose German navigation and a dark interface; the document content stays unchanged.",
+        "Search the real native controls, focus Save and open the actual account flow.",
+        "Export an actual DOCX file for independent inspection.",
+        "Reopen the exported DOCX and verify the edited text.",
+        "Calculate a budget in native Sheets: 120 plus 80 equals 200.",
+        "Change the first value to 150: the SUM formula recalculates to 230.",
+        "Download a real XLSX budget workbook and return to the retained Docs tab.",
+        "Return to the public learning landing while retaining the open document.",
+        "Re-enter Studio: the edited document remains open."
       ],
-      "description": "Browser-based document workspace with local saving, common document imports, PDF viewing and local export.",
+      "description": "Edit and reopen an actual document, export DOCX, calculate a live spreadsheet total and export XLSX.",
       "destination": "https://adigunfreedoceditor.hephzibahbehulah.com/",
       "source": "apps/public/assets/showroom/adigun-freedoceditor-film.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "1c34703a5a10a4cb96f3a1876e4e2af87ba677692dca7758a1b941d8c10c6469",
-      "relatedBrands": []
+      "sourceKind": "verified-recording",
+      "sha256": "01ed6dccb0ceb8fbe5ca91e8bfb47f25eeb7e5590924035a5b56cecb99e4bbc7",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "sourceCommit": "84b90fea8ed7aeaca9e4e43c3c84a8562b7737ef",
+        "steps": [
+          {
+            "start": 1.238,
+            "end": 4.239,
+            "text": "The real AdigunFreeDocEditor Studio uses the existing native account guest lease."
+          },
+          {
+            "start": 4.239,
+            "end": 7.353,
+            "text": "Open a real DOCX file: editable paragraphs, images, tables and lists."
+          },
+          {
+            "start": 7.353,
+            "end": 14.188,
+            "text": "Type in the native Docs editor, then undo and redo the edit."
+          },
+          {
+            "start": 14.188,
+            "end": 17.816,
+            "text": "Choose German navigation and a dark interface; the document content stays unchanged."
+          },
+          {
+            "start": 17.816,
+            "end": 21.308,
+            "text": "Search the real native controls, focus Save and open the actual account flow."
+          },
+          {
+            "start": 21.308,
+            "end": 24.494,
+            "text": "Export an actual DOCX file for independent inspection."
+          },
+          {
+            "start": 24.494,
+            "end": 27.363,
+            "text": "Reopen the exported DOCX and verify the edited text."
+          },
+          {
+            "start": 27.363,
+            "end": 31.225,
+            "text": "Calculate a budget in native Sheets: 120 plus 80 equals 200."
+          },
+          {
+            "start": 31.225,
+            "end": 33.972,
+            "text": "Change the first value to 150: the SUM formula recalculates to 230."
+          },
+          {
+            "start": 33.972,
+            "end": 37.1,
+            "text": "Download a real XLSX budget workbook and return to the retained Docs tab."
+          },
+          {
+            "start": 37.1,
+            "end": 40.003,
+            "text": "Return to the public learning landing while retaining the open document."
+          },
+          {
+            "start": 40.003,
+            "end": 43.92,
+            "text": "Re-enter Studio: the edited document remains open."
+          }
+        ],
+        "dataScope": "Actual native product workflow captured in an isolated guest browser; no customer data."
+      }
     },
     {
       "id": "product-adigungamesbank",
@@ -790,21 +916,72 @@
       "brand": "Trading",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adigungamesbank-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adigungamesbank-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adigungamesbank-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/market-duel-session-0f6ce79be533.mp4",
+      "poster": "/assets/film-campaigns/market-duel-session-36f73fb9b6c8.jpg",
+      "captions": "/assets/film-campaigns/market-duel-session-2a0c83a36f0a.vtt",
+      "duration": 47.88,
       "story": [
-        "Learn through play.",
-        "Explore challenges and games.",
-        "Choose your next challenge."
+        "Play. Think. Build. Find your next challenge.",
+        "Find Market Duel in the game library.",
+        "Open a fictional market. Practise without real money.",
+        "Buy 10 fictional shares and inspect the filled order.",
+        "Advance the simulated days and watch your portfolio change.",
+        "Day 30 closed. Compare the actual final portfolios.",
+        "Try it at adigungamesbank.hephzibahbehulah.com"
       ],
-      "description": "Browser-game collection featuring electrical commissioning, World Football and AI Arena.",
+      "description": "Buy fictional shares, advance the complete 30-day simulated market and compare the final portfolios.",
       "destination": "https://adigungamesbank.hephzibahbehulah.com/",
       "source": "apps/public/assets/showroom/adigun-gamesbank-film.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "c01951bef9ace72005cd12fb18667c383e315f82275fd4b6b74b3eeed0737205",
-      "relatedBrands": []
+      "sourceKind": "verified-recording",
+      "sha256": "0f6ce79be533cdc2302aa78d6bf36b750d5f6c187e30d09180777f6415b5130b",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 668
+        },
+        "sourceCommit": "bb9a09c9d0375c4032b1478b8062b05c5c5434a4",
+        "steps": [
+          {
+            "start": 0.08,
+            "end": 1.688,
+            "text": "Play. Think. Build. Find your next challenge."
+          },
+          {
+            "start": 1.688,
+            "end": 10.484,
+            "text": "Find Market Duel in the game library."
+          },
+          {
+            "start": 10.484,
+            "end": 15.033,
+            "text": "Open a fictional market. Practise without real money."
+          },
+          {
+            "start": 15.033,
+            "end": 17.519,
+            "text": "Buy 10 fictional shares and inspect the filled order."
+          },
+          {
+            "start": 17.519,
+            "end": 43.917,
+            "text": "Advance the simulated days and watch your portfolio change."
+          },
+          {
+            "start": 43.917,
+            "end": 45.758,
+            "text": "Day 30 closed. Compare the actual final portfolios."
+          },
+          {
+            "start": 45.758,
+            "end": 47.88,
+            "text": "Try it at adigungamesbank.hephzibahbehulah.com"
+          }
+        ],
+        "dataScope": "Actual native product workflow captured in an isolated guest browser; no customer data."
+      }
     },
     {
       "id": "product-cyberlearning",
@@ -898,7 +1075,7 @@
         },
         "steps": [
           {
-            "start": 0.0,
+            "start": 0,
             "end": 10.404,
             "text": "Open your reading Studio."
           },
@@ -954,7 +1131,7 @@
         "sourceCommit": "5d785728ed36eb1c764000eb1f2459454c060c5d",
         "steps": [
           {
-            "start": 0.0,
+            "start": 0,
             "end": 3.055,
             "text": "Read John 3 in the named World English Bible source."
           },
@@ -1014,22 +1191,22 @@
         "sourceCommit": "afc5aeeafbe0a87d5a701c76062448b6db7e37fd",
         "steps": [
           {
-            "start": 0.0,
-            "end": 3.0,
+            "start": 0,
+            "end": 3,
             "text": "Open the real CyberSpace practice studio."
           },
           {
-            "start": 3.0,
-            "end": 7.0,
+            "start": 3,
+            "end": 7,
             "text": "Switch identities: denied requests reveal no private note."
           },
           {
-            "start": 7.0,
-            "end": 11.0,
+            "start": 7,
+            "end": 11,
             "text": "Change DNS conditions and inspect the first failed connection layer."
           },
           {
-            "start": 11.0,
+            "start": 11,
             "end": 14.875,
             "text": "Edit the fictional fixture and compare its real SHA-256 digest."
           }
@@ -1068,12 +1245,12 @@
         },
         "steps": [
           {
-            "start": 0.0,
-            "end": 4.0,
+            "start": 0,
+            "end": 4,
             "text": "Choose curved synthetic observations with zero added noise."
           },
           {
-            "start": 4.0,
+            "start": 4,
             "end": 7.5,
             "text": "Fit a linear model using training rows."
           },
@@ -1449,7 +1626,7 @@
         },
         "steps": [
           {
-            "start": 0.0,
+            "start": 0,
             "end": 12.275,
             "text": "Open your reading Studio."
           },
@@ -1481,6 +1658,80 @@
         }
       },
       "productId": "product-adigunbible"
+    },
+    {
+      "id": "product-adigungamesbank-circuit-commissioning",
+      "title": "Commission a virtual circuit",
+      "brand": "Trading",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/electronicer-commissioning-048ad6d3a38d.mp4",
+      "poster": "/assets/film-campaigns/electronicer-commissioning-c7c4e51e540e.jpg",
+      "captions": "/assets/film-campaigns/electronicer-commissioning-f2fd53e15a59.vtt",
+      "duration": 24.24,
+      "story": [
+        "Play. Think. Build. Find your next challenge.",
+        "Find Electronicer in the game library.",
+        "Connect R1 and R2 through the real circuit controls.",
+        "Switch on the supply and read the measured current.",
+        "15.000 mA. The live readings confirm your circuit.",
+        "Level 1 commissioned. Continue to your next challenge.",
+        "Try it at adigungamesbank.hephzibahbehulah.com"
+      ],
+      "description": "Connect the game circuit, verify 15 mA and complete its first commissioning level.",
+      "destination": "https://adigungamesbank.hephzibahbehulah.com/",
+      "source": "apps/public/assets/showroom/adigun-gamesbank-film.mp4",
+      "sourceKind": "verified-recording",
+      "sha256": "048ad6d3a38d943146d8f08e97b6c0aba53ae10554bc5b2d3cec3f29b0d04e2b",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 668
+        },
+        "sourceCommit": "bb9a09c9d0375c4032b1478b8062b05c5c5434a4",
+        "steps": [
+          {
+            "start": 0.116,
+            "end": 2.958,
+            "text": "Play. Think. Build. Find your next challenge."
+          },
+          {
+            "start": 2.958,
+            "end": 9.589,
+            "text": "Find Electronicer in the game library."
+          },
+          {
+            "start": 9.589,
+            "end": 12.71,
+            "text": "Connect R1 and R2 through the real circuit controls."
+          },
+          {
+            "start": 12.71,
+            "end": 14.076,
+            "text": "Switch on the supply and read the measured current."
+          },
+          {
+            "start": 14.076,
+            "end": 17.376,
+            "text": "15.000 mA. The live readings confirm your circuit."
+          },
+          {
+            "start": 17.376,
+            "end": 22.117,
+            "text": "Level 1 commissioned. Continue to your next challenge."
+          },
+          {
+            "start": 22.117,
+            "end": 24.24,
+            "text": "Try it at adigungamesbank.hephzibahbehulah.com"
+          }
+        ],
+        "dataScope": "Actual native product workflow captured in an isolated guest browser; no customer data."
+      },
+      "productId": "product-adigungamesbank"
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."
