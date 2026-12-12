@@ -785,7 +785,7 @@
       ],
       "description": "Read the original Bible edition with named source editions, contextual word glosses, chapter navigation and saved verses in a fixed reading Studio.",
       "destination": "https://adigunbible.hephzibahbehulah.com/",
-      "source": "apps/public/assets/showroom/adigunbible-film.mp4",
+      "source": "https://adigunbible.hephzibahbehulah.com/studio-assets/media/adigunbible-study-landscape-3d6ec7d344ea.mp4",
       "sourceKind": "verified-recording",
       "sha256": "3d6ec7d344eadb7e77dd6dbfc8e006e041dfd1ecb4b0f97e8eb7d5ee63baa7f1",
       "relatedBrands": [],
@@ -922,7 +922,7 @@
       ],
       "description": "Reviewed sales and SQL study resources, local CSV analysis and native regression experiments with held-out metrics and CSV/SVG exports.",
       "destination": "https://adigunmachinelearning.hephzibahbehulah.com/",
-      "source": "https://adigunmachinelearning.hephzibahbehulah.com/",
+      "source": "https://adigunmachinelearning.hephzibahbehulah.com/media/data-lab-studio.mp4",
       "sourceKind": "verified-recording",
       "sha256": "35112ccff05940ba5618670d7e68255e50d907d4b66f0a5aba93916165a12c7b",
       "relatedBrands": [],
@@ -951,7 +951,7 @@
           },
           {
             "start": 11.5,
-            "end": 20.0,
+            "end": 18.2,
             "text": "Inspect the test metrics and the remaining residuals in the native studio."
           }
         ],
@@ -1303,7 +1303,7 @@
       ],
       "description": "Read the original Bible edition with named source editions, contextual word glosses, chapter navigation and saved verses in a fixed reading Studio.",
       "destination": "https://adigunbible.hephzibahbehulah.com/",
-      "source": "apps/public/assets/showroom/adigunbible-film.mp4",
+      "source": "https://adigunbible.hephzibahbehulah.com/studio-assets/media/adigunbible-study-portrait-a03323853cd8.mp4",
       "sourceKind": "verified-recording",
       "sha256": "a03323853cd842d5dcb123fb66e39318ee8e139efb390e3ed756542737722245",
       "relatedBrands": [],
@@ -1346,7 +1346,8 @@
           "width": 720,
           "height": 1280
         }
-      }
+      },
+      "productId": "product-adigunbible"
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."

@@ -9,5 +9,5 @@ Fit a linear model using training rows.
 00:00:07.500 --> 00:00:11.500
 Refit with a quadratic model and compare held-out performance.
 
-00:00:11.500 --> 00:00:20.000
+00:00:11.500 --> 00:00:18.200
 Inspect the test metrics and the remaining residuals in the native studio.
