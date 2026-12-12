@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.642
+Open the real native Studio and a reviewed DC voltage-divider example.
+
+00:00:10.642 --> 00:00:19.897
+Inspect the same connected circuit in Breadboard, Schematic and PCB previews.
+
+00:00:19.897 --> 00:00:25.782
+Change the source to 12 V using the native component properties.
+
+00:00:25.782 --> 00:00:29.591
+The analytical DC model gives 8 V output, 4 mA current and 48 mW source power.
+
+00:00:29.591 --> 00:00:34.585
+Save the native project and download the complete project file.
+
+00:00:34.585 --> 00:00:37.280
+Export the native simulation report. Preview geometry does not itself certify manufacture.
