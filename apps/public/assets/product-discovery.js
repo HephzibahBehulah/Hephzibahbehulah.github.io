@@ -28,7 +28,10 @@
     const line = document.createElementNS('http://www.w3.org/2000/svg', 'path');
     line.setAttribute('d', kind === 'play' ? 'M5 3 13 8 5 13Z' : 'M3 13 13 3M3 3h10v10'); line.setAttribute('fill', kind === 'play' ? 'currentColor' : 'none'); line.setAttribute('stroke', 'currentColor'); line.setAttribute('stroke-width', '1.5'); icon.append(line); return icon;
   };
-  const meta = product => discovery.products[key(product.name)] || { headline: product.name, pitch: product.desc, skills: [], steps: [], missions: [] };
+  const meta = product => {
+    const info = discovery.products[key(product.name)] || { headline: product.name, pitch: product.desc, skills: [], steps: [], missions: [] };
+    return { ...info, ...(info.locales?.[document.documentElement.lang] || {}) };
+  };
   const productBrands = product => [product.division, ...(product.relatedDivisions || [])];
   const destination = product => {
     const address = product.workspaceUrl || product.url;
@@ -75,7 +78,7 @@
     article.dataset.product = product.name;
     article.style.setProperty('--product-accent', brand?.colour || '#b7a0ff');
     const head = make('div', undefined, 'discovery-card-head');
-    head.append(make('span', (brand?.icon || '✦') + ' ' + (brand?.id || 'Across the company'), 'discovery-card-brand'), make('span', url ? 'Open workspace' : 'Coming soon', 'discovery-card-status'));
+    head.append(make('span', (brand?.icon || '✦') + ' ' + (brand?.id || 'Across the company'), 'discovery-card-brand'), make('span', url ? 'Open workspace' : (info.status || 'Coming soon'), 'discovery-card-status'));
     const media = make('div', undefined, 'discovery-media');
     const poster = product.capture || product.campaignArt || film?.poster;
     const picture = poster ? make('img') : make('div', brand?.icon || '✦', 'discovery-media-fallback');
@@ -103,10 +106,12 @@
       list.append(...info.steps.map(step => make('li', step))); details.append(summary, list); body.append(details);
     }
     const actions = make('div', undefined, 'discovery-card-actions');
-    const launch = make('a', url ? 'Open workspace' : 'Explore brand', 'discovery-launch');
+    const launch = make('a', url ? 'Open workspace' : (info.brandLabel || 'Explore brand'), 'discovery-launch');
     launch.href = url || (brand ? '/brands/' + brand.slug : '/brands'); launch.append(graphic()); actions.append(launch);
-    const filmLink = make('a', film?.status === 'coming-soon' ? 'Film coming soon' : 'View film', 'discovery-film-link');
-    filmLink.href = '/films#product-' + key(product.name); actions.append(filmLink);
+    if (film) {
+      const filmLink = make('a', film.status === 'coming-soon' ? 'Film coming soon' : 'View film', 'discovery-film-link');
+      filmLink.href = '/films#product-' + key(product.name); actions.append(filmLink);
+    }
     body.append(actions); article.append(head, media, body); return article;
   }
   function render() {
@@ -130,6 +135,7 @@
     if (brand) { link.href = '/brands/' + brand.slug; link.textContent = 'Explore ' + brand.id + ' ↗'; }
     document.getElementById('discoveryEmptyText').textContent = brand && !products.some(p => productBrands(p).includes(brand.id)) ? 'New product experiences are on the horizon for ' + brand.id + '. Explore the brand, or try another world.' : 'Try another mission or clear the filters.';
   }
+  new MutationObserver(() => { if (ready) render(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   form.addEventListener('submit', event => { event.preventDefault(); if (!ready) return; writeURL(); render(); });
   let searchTimer;
   fields.q.addEventListener('input', () => { clearTimeout(searchTimer); searchTimer = setTimeout(() => { if (ready) { writeURL(true); render(); } }, 180); });

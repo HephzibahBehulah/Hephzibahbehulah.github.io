@@ -11,9 +11,11 @@ const key=name=>name.toLowerCase().replace(/[^a-z0-9]/g,'');
 test('film library covers every product and brand and validates additional task films',()=>{
  const context={window:{}};vm.runInNewContext(read('apps/public/assets/phase0-public-catalog.js'),context);
  const approved=Object.values(JSON.parse(read('apps/public/assets/product-discovery.json')).products);
- const names=new Set([...context.window.HB_PHASE0_CATALOG.products,...approved].map(p=>key(p.name)));
+ const announcements=new Set(context.window.HB_PHASE0_CATALOG.products.filter(p=>p.teaser&&!p.url&&!p.workspaceUrl).map(p=>key(p.name)));
+ const names=new Set([...context.window.HB_PHASE0_CATALOG.products,...approved].filter(p=>!announcements.has(key(p.name))).map(p=>key(p.name)));
  const products=library.films.filter(f=>f.kind==='product');
  const primary=products.filter(f=>!f.productId);
+ for(const id of announcements)assert.ok(!primary.some(f=>key(f.title)===id),id+' has no fabricated native film before an application exists');
  assert.deepEqual(new Set(primary.map(f=>key(f.title))),names);
  assert.equal(primary.length,names.size);
  const primaryById=new Map(primary.map(f=>[f.id,f]));
@@ -87,4 +89,3 @@ test('released education products expose real workspaces and verified walkthroug
  }
  for(const film of library.films.filter(f=>f.kind==='product'))assert.equal(film.status,'available',film.title);
 });
-

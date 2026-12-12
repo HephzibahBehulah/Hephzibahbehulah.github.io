@@ -395,6 +395,61 @@
         "Explore the component and diagram tools.",
         "Develop a small design and inspect its properties."
       ]
+    },
+    "adigunpanelmaster": {
+      "name": "AdigunPanelMaster",
+      "missions": [
+        "design"
+      ],
+      "headline": "Coming soon",
+      "pitch": "A planned Elektroniker product. No application or native Studio is released. No release date is announced.",
+      "skills": [
+        "Electrical panels",
+        "Product planning"
+      ],
+      "steps": [],
+      "locales": {
+        "en": {
+          "status": "Coming soon",
+          "headline": "Coming soon",
+          "pitch": "A planned Elektroniker product. No application or native Studio is released. No release date is announced.",
+          "brandLabel": "Explore brand",
+          "skills": [
+            "Electrical panels",
+            "Product planning"
+          ]
+        },
+        "de": {
+          "status": "Demnächst",
+          "headline": "Demnächst",
+          "pitch": "Ein geplantes Produkt von Elektroniker. Es gibt noch keine veröffentlichte Anwendung und kein natives Studio. Ein Veröffentlichungstermin ist nicht angekündigt.",
+          "brandLabel": "Marke entdecken",
+          "skills": [
+            "Schalttafeln",
+            "Produktplanung"
+          ]
+        },
+        "yo": {
+          "status": "Ó ń bọ̀",
+          "headline": "Ó ń bọ̀",
+          "pitch": "Ọjà Elektroniker tí a ń gbero. Kò sí ohun èlò tàbí Studio abinibi tí a ti tú síta. A kò tíì kéde ọjọ́ ìtúsílẹ̀.",
+          "brandLabel": "Ṣàwárí ẹ̀ka",
+          "skills": [
+            "Àpótí ẹ̀rọ iná",
+            "Ìmúrasílẹ̀ ọjà"
+          ]
+        },
+        "pcm": {
+          "status": "E dey come",
+          "headline": "E dey come",
+          "pitch": "Na Elektroniker product wey we dey plan. No app or native Studio don come out yet. We never announce release date.",
+          "brandLabel": "Explore this brand",
+          "skills": [
+            "Electrical panel",
+            "Product wey dey plan"
+          ]
+        }
+      }
     }
   }
 }
