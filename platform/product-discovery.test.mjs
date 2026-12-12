@@ -31,3 +31,11 @@ test('new automated listings use the existing honest description-only fallback',
  assert.ok(script.includes('headline: product.name, pitch: product.desc, skills: [], steps: [], missions: []'));
  assert.ok(script.includes("get('/assets/approved-products.json')"));
 });
+
+test('unreleased PanelMaster remains a four-language announcement without a fictitious app or film',()=>{
+ const product=products.get('adigunpanelmaster'),profile=data.products.adigunpanelmaster;
+ assert.equal(product.division,'Elektroniker');assert.equal(product.teaser,true);assert.ok(!product.url&&!product.workspaceUrl&&!product.capture&&!product.campaignArt);
+ assert.equal(profile.steps.length,0);assert.deepEqual(Object.keys(profile.locales),['en','de','yo','pcm']);
+ for(const locale of Object.values(profile.locales))for(const field of ['status','headline','pitch','brandLabel'])assert.ok(typeof locale[field]==='string'&&locale[field].trim().length>0);
+ const films=JSON.parse(read('apps/public/assets/film-library.json')).films;assert.ok(!films.some(f=>f.id==='product-adigunpanelmaster'));
+});
