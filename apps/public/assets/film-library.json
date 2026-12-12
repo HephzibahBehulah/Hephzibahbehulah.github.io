@@ -440,8 +440,8 @@
       "status": "available",
       "src": "/assets/film-campaigns/product-adiguntokencalculator-demo-ea4aa25801.mp4",
       "poster": "/assets/film-campaigns/product-adiguntokencalculator-demo-ea4aa25801.jpg",
-      "captions": "/assets/film-campaigns/product-adiguntokencalculator-demo-ea4aa25801.en.vtt",
-      "duration": 29.243773121,
+      "captions": "/assets/film-campaigns/product-adiguntokencalculator-demo-ea4aa25801-aligned-a07c824e3e23.en.vtt",
+      "duration": 29.24,
       "story": [
         "Count your prompt before you use it.",
         "Enter the text you want to measure.",
@@ -485,11 +485,15 @@
           },
           {
             "start": 23.170717601,
-            "end": 29.243773121,
+            "end": 29.24,
             "text": "Clear the input and start your next calculation."
           }
         ],
-        "recordedAt": "2026-12-05T16:41:05.219Z"
+        "recordedAt": "2026-12-05T16:41:05.219Z",
+        "outputViewport": {
+          "width": 1920,
+          "height": 1080
+        }
       }
     },
     {
