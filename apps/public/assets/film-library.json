@@ -827,21 +827,60 @@
       "brand": "Evangelist",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adigunaibible-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adigunaibible-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adigunaibible-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/product-adigun-aibible-native-source-study.mp4",
+      "poster": "/assets/film-campaigns/product-adigun-aibible-native-source-study.jpg",
+      "captions": "/assets/film-campaigns/product-adigun-aibible-native-source-study.en.vtt",
+      "duration": 32.12,
       "story": [
-        "Make room for deeper study.",
-        "Compare passages and editions.",
-        "Explore Scripture with Adigun-AiBible."
+        "Read John 3 in the named World English Bible source.",
+        "Choose Adigun Edition. Read its own named verse text.",
+        "Return to the World English Bible source edition.",
+        "Open Parallel versions to compare both named source texts.",
+        "Continue to John 4 while keeping the source reference."
       ],
-      "description": "Scripture study app with 29 named text editions across 18 source languages, passage comparison, local study, and a word-and-phrase concordance.",
+      "description": "Read named Bible source editions, compare parallel verse texts, navigate referenced chapters and keep your study in the native reading Studio.",
       "destination": "https://adigun-aibible.hephzibahbehulah.com/",
-      "source": "apps/public/assets/showroom/adigun-aibible-film.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "8d83e47f13a8891564873bef65ae884265ca2fd795ad8929ba137d11f2d649c5",
-      "relatedBrands": []
+      "source": "https://adigun-aibible.hephzibahbehulah.com/media/adigun-aibible-source-study.mp4",
+      "sourceKind": "verified-recording",
+      "sha256": "b05cf81070ae1a66613c205945ea7ea3b6865d112cbc03fc4e1a25ee08c8f87d",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "sourceCommit": "5d785728ed36eb1c764000eb1f2459454c060c5d",
+        "steps": [
+          {
+            "start": 0.0,
+            "end": 3.055,
+            "text": "Read John 3 in the named World English Bible source."
+          },
+          {
+            "start": 3.055,
+            "end": 8.319,
+            "text": "Choose Adigun Edition. Read its own named verse text."
+          },
+          {
+            "start": 8.319,
+            "end": 11.561,
+            "text": "Return to the World English Bible source edition."
+          },
+          {
+            "start": 11.561,
+            "end": 24.593,
+            "text": "Open Parallel versions to compare both named source texts."
+          },
+          {
+            "start": 24.593,
+            "end": 32.12,
+            "text": "Continue to John 4 while keeping the source reference."
+          }
+        ],
+        "dataScope": "Reviewed named Bible source editions and synthetic local study state; no customer data."
+      }
     },
     {
       "id": "product-adiguncyberspace",
