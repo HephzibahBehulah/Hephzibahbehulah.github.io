@@ -240,21 +240,60 @@
       "brand": "Elektroniker",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adiguneplanai-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adiguneplanai-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adiguneplanai-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/product-adiguneplanai-native-project.mp4",
+      "poster": "/assets/film-campaigns/product-adiguneplanai-native-project.jpg",
+      "captions": "/assets/film-campaigns/product-adiguneplanai-native-project.en.vtt",
+      "duration": 15.96,
       "story": [
-        "Clarity in every connection.",
-        "Explore electrical drawings.",
-        "Open the CAD workspace."
+        "Start with the native editable indicator circuit template.",
+        "Create an independent editable project from the selected example.",
+        "Select the native indicator sheet to open its actual components and wires.",
+        "Hide the print frame and fit the native wiring diagram for inspection.",
+        "Save the finished native project as an editable local project file."
       ],
-      "description": "Electrical CAD workspace for viewing and working with engineering drawings.",
-      "destination": "https://adiguneplanai.hephzibahbehulah.com/",
-      "source": "apps/public/assets/showroom/adiguneplanai-film.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "e7c3653c6bb3a35f3e324adf03510f7f36c5abf2cf2c71641657efdb8185dcea",
-      "relatedBrands": []
+      "description": "Create an editable indicator circuit project, inspect its native components and connected terminals, fit the diagram and save the complete local project file.",
+      "destination": "https://adiguneplanai.hephzibahbehulah.com/#studio",
+      "source": "https://adiguneplanai.hephzibahbehulah.com/#studio/indicator",
+      "sourceKind": "verified-recording",
+      "sha256": "a2296d063ebf580256637c2b46f052931c95171df1ce2076c65e015b01a92e2b",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "sourceCommit": "baa34525f924fa87e6d0de1a48c5618960b2151d",
+        "steps": [
+          {
+            "start": 0.0,
+            "end": 4.0,
+            "text": "Start with the native editable indicator circuit template."
+          },
+          {
+            "start": 4.0,
+            "end": 6.723,
+            "text": "Create an independent editable project from the selected example."
+          },
+          {
+            "start": 6.723,
+            "end": 8.951,
+            "text": "Select the native indicator sheet to open its actual components and wires."
+          },
+          {
+            "start": 8.951,
+            "end": 13.47,
+            "text": "Hide the print frame and fit the native wiring diagram for inspection."
+          },
+          {
+            "start": 13.47,
+            "end": 15.96,
+            "text": "Save the finished native project as an editable local project file."
+          }
+        ],
+        "dataScope": "Original production native project created in an isolated guest browser; nine actual native objects and editable local export, no customer data."
+      }
     },
     {
       "id": "product-adigunsimulator",
