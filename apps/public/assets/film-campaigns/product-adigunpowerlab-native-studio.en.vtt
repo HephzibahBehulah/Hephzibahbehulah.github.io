@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:01.068 --> 00:00:06.105
+Open the existing PowerLab Studio.
+
+00:00:06.105 --> 00:00:09.389
+Engineering Toolbox: find the native T01 Ohm’s law worksheet.
+
+00:00:09.389 --> 00:00:12.362
+Enter 230 volts and 23 ohms, then calculate.
+
+00:00:12.362 --> 00:00:14.586
+The native worksheet calculates 10 amperes.
+
+00:00:14.586 --> 00:00:17.300
+Double the resistance to 46 ohms at the same voltage.
+
+00:00:17.300 --> 00:00:19.797
+The calculated current falls to 5 amperes.
+
+00:00:19.797 --> 00:00:22.154
+Export the real worksheet inputs and calculated results as JSON.
+
+00:00:22.154 --> 00:00:26.320
+Return to the free educational landing.

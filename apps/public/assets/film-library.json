@@ -394,21 +394,78 @@
       "brand": "Elektroniker",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adigunpowerlab-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adigunpowerlab-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adigunpowerlab-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/product-adigunpowerlab-native-studio.mp4",
+      "poster": "/assets/film-campaigns/product-adigunpowerlab-native-studio.png",
+      "captions": "/assets/film-campaigns/product-adigunpowerlab-native-studio.en.vtt",
+      "duration": 26.32,
       "story": [
-        "Follow the current.",
-        "Explore the journey of electricity.",
-        "Try POWERGRID in AdigunPowerLab."
+        "Open the existing PowerLab Studio.",
+        "Engineering Toolbox: find the native T01 Ohm’s law worksheet.",
+        "Enter 230 volts and 23 ohms, then calculate.",
+        "The native worksheet calculates 10 amperes.",
+        "Double the resistance to 46 ohms at the same voltage.",
+        "The calculated current falls to 5 amperes.",
+        "Export the real worksheet inputs and calculated results as JSON.",
+        "Return to the free educational landing."
       ],
-      "description": "Local-first engineering workspace for explainable load studies, energy planning, 51 worksheets, estimates and printable bills.",
-      "destination": "https://adigunpowerlab.hephzibahbehulah.com/#POWERGRID",
-      "source": "apps/public/assets/showroom/powergrid-ad.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "25be1279e9a03d127fdf2931e35b8f981f7eaef6dfaafea4bb4ead2ca57adeff",
-      "relatedBrands": []
+      "description": "Use the real T01 worksheet: calculate 10 A from 230 V and 23 Ω, double resistance to 46 Ω to obtain 5 A, then export the actual worksheet inputs and results.",
+      "destination": "https://adigunpowerlab.hephzibahbehulah.com/#/diagram",
+      "source": "https://adigunpowerlab.hephzibahbehulah.com/media/powerlab-native-studio.mp4",
+      "sourceKind": "verified-recording",
+      "sha256": "d690a5c2dd75912397d39d9800d82d70f27c5935bbdec69dbbc935445f5e9ab9",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "sourceCommit": "70f5124748330b124efb39ac14798e45d865f007",
+        "steps": [
+          {
+            "start": 1.068,
+            "end": 6.105,
+            "text": "Open the existing PowerLab Studio."
+          },
+          {
+            "start": 6.105,
+            "end": 9.389,
+            "text": "Engineering Toolbox: find the native T01 Ohm’s law worksheet."
+          },
+          {
+            "start": 9.389,
+            "end": 12.362,
+            "text": "Enter 230 volts and 23 ohms, then calculate."
+          },
+          {
+            "start": 12.362,
+            "end": 14.586,
+            "text": "The native worksheet calculates 10 amperes."
+          },
+          {
+            "start": 14.586,
+            "end": 17.3,
+            "text": "Double the resistance to 46 ohms at the same voltage."
+          },
+          {
+            "start": 17.3,
+            "end": 19.797,
+            "text": "The calculated current falls to 5 amperes."
+          },
+          {
+            "start": 19.797,
+            "end": 22.154,
+            "text": "Export the real worksheet inputs and calculated results as JSON."
+          },
+          {
+            "start": 22.154,
+            "end": 26.32,
+            "text": "Return to the free educational landing."
+          }
+        ],
+        "dataScope": "Synthetic educational worksheet inputs and actual native calculation; no customer data."
+      }
     },
     {
       "id": "product-adigunaiautocad",
