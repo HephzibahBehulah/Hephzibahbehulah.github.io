@@ -154,7 +154,9 @@
       "division": "Elektroniker",
       "status": "published",
       "url": "https://adigunpowerlab.hephzibahbehulah.com/",
-      "publicChangedAt": "2026-12-06T00:33:42.741Z"
+      "publicChangedAt": "2026-12-06T00:33:42.741Z",
+      "capture": "assets/film-campaigns/product-adigunpowerlab-native-studio.png",
+      "captureAlt": "Complete actual PowerLab Studio with its engineering worksheet and real calculated results."
     },
     {
       "repository": "HephzibahBehulahHQ/adigunsimulator",
