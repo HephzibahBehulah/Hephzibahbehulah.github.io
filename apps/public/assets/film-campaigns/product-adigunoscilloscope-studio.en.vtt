@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.400
+A synthetic signal lab: the full Studio stays on one screen.
+
+00:00:02.400 --> 00:00:05.800
+Change the generated signal to 2,000 Hz and inspect the sampled trace.
+
+00:00:05.800 --> 00:00:10.000
+Change the timebase without changing the source frequency.
+
+00:00:10.000 --> 00:00:14.000
+Aliasing: a 500 Hz source sampled at 800 S/s appears near 300 Hz.
+
+00:00:14.000 --> 00:00:22.800
+Restore the 1 kHz experiment. Open Tools and download the actual sample CSV.
