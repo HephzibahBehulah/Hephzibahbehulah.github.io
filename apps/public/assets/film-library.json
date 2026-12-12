@@ -557,21 +557,66 @@
       "brand": "Elektroniker",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adigunaiautocad-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adigunaiautocad-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adigunaiautocad-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/autocad-native-studio.mp4",
+      "poster": "/assets/film-campaigns/autocad-native-studio-poster.png",
+      "captions": "/assets/film-campaigns/autocad-native-studio.vtt",
+      "duration": 18.28,
       "story": [
-        "A clearer design language.",
-        "Explore authored engineering examples.",
-        "Open the design workspace."
+        "Open the real S7-1200 loopback drawing in the native CAD Studio.",
+        "Select the existing A2 digital input module.",
+        "Move the module one step: the attached electrical wire follows its terminal.",
+        "Save the editable native project, including the moved component and wire attachments.",
+        "Export the PLC I/O CSV calculated from the actual connected project.",
+        "Return to the educational overview. The source example is unchanged."
       ],
-      "description": "Electrical CAD workspace with authored engineering example sheets and a native example project.",
+      "description": "Open the actual S7-1200 loopback drawing, move an editable input module with its attached wire, save the native project and export the connected PLC I/O CSV.",
       "destination": "https://adigunaiautocad.hephzibahbehulah.com/",
       "source": "apps/public/assets/showroom/adigunaiautocad-film.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "bb7ea7929482ccf6e52e11629567a6a4a35d3a0b2ed8eeaeb4020b8c89de6c31",
-      "relatedBrands": []
+      "sourceKind": "verified-recording",
+      "sha256": "46de0c813cc881e84f6bc9eacac389a106a3b7725737c64d746b136637b279e4",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "sourceCommit": "31d0cc14f229103b18bb474f3061b1e6c94a5b40",
+        "steps": [
+          {
+            "start": 1.425,
+            "end": 4.784,
+            "text": "Open the real S7-1200 loopback drawing in the native CAD Studio."
+          },
+          {
+            "start": 4.804,
+            "end": 9.044,
+            "text": "Select the existing A2 digital input module."
+          },
+          {
+            "start": 9.064,
+            "end": 11.192,
+            "text": "Move the module one step: the attached electrical wire follows its terminal."
+          },
+          {
+            "start": 11.212,
+            "end": 13.416,
+            "text": "Save the editable native project, including the moved component and wire attachments."
+          },
+          {
+            "start": 13.436,
+            "end": 15.463,
+            "text": "Export the PLC I/O CSV calculated from the actual connected project."
+          },
+          {
+            "start": 15.483,
+            "end": 18.28,
+            "text": "Return to the educational overview. The source example is unchanged."
+          }
+        ],
+        "dataScope": "Real locally served reviewed native product candidate; native engine/example preserved in production release221a6f3c. Actual editable project and PLC I/O CSV, no customer data. Formal client project-library expansion remains unfinished."
+      }
     },
     {
       "id": "product-adiguntokencalculator",
