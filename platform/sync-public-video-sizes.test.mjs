@@ -6,8 +6,8 @@ import path from 'node:path';
 import {syncPublicVideoSizes} from './sync-public-video-sizes.mjs';
 test('release sizes come from exact owned files and refresh automatically',()=>{
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'hb-video-sizes-'));
- try {const input=path.join(root,'videos');fs.mkdirSync(input);const output=path.join(root,'sizes.mjs');fs.writeFileSync(path.join(input,'native.mp4'),new Uint8Array(37));fs.writeFileSync(path.join(input,'poster.jpg'),'image');fs.writeFileSync(path.join(input,'product-adigunspice-v2.mp4'),'excluded');
- assert.deepEqual(syncPublicVideoSizes(input,output),{'/assets/film-campaigns/native.mp4':37});assert.match(fs.readFileSync(output,'utf8'),/37/);
+ try {const input=path.join(root,'videos');fs.mkdirSync(input);const output=path.join(root,'sizes.mjs');fs.writeFileSync(path.join(input,'native.mp4'),new Uint8Array(37));fs.writeFileSync(path.join(input,'poster.jpg'),'image');fs.writeFileSync(path.join(input,'product-adigunspice-v2.mp4'),'native');
+ assert.deepEqual(syncPublicVideoSizes(input,output),{'/assets/film-campaigns/native.mp4':37,'/assets/film-campaigns/product-adigunspice-v2.mp4':6});assert.match(fs.readFileSync(output,'utf8'),/37/);
  fs.writeFileSync(path.join(input,'new.mp4'),new Uint8Array(51));assert.equal(syncPublicVideoSizes(input,output)['/assets/film-campaigns/new.mp4'],51);
  } finally {fs.rmSync(root,{recursive:true,force:true});}
 });

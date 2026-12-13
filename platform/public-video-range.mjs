@@ -3,7 +3,7 @@ const campaignVideo = /^\/assets\/film-campaigns\/[^/]+\.mp4$/;
 function matchesCampaign(request) {
   const url = new URL(request.url);
   return ['hephzibahbehulah.com', 'www.hephzibahbehulah.com'].includes(url.hostname) &&
-    campaignVideo.test(url.pathname) && !/adigunspice/i.test(url.pathname) && ['GET', 'HEAD'].includes(request.method);
+    campaignVideo.test(url.pathname) && ['GET', 'HEAD'].includes(request.method);
 }
 export function publicVideoRequest(request) {
   if (!matchesCampaign(request)) return request;

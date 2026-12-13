@@ -4,7 +4,7 @@ import {fileURLToPath} from 'node:url';
 export function syncPublicVideoSizes(directory, output) {
   const sizes = {};
   for (const entry of fs.readdirSync(directory, {withFileTypes:true}).sort((a,b)=>a.name < b.name ? -1 : a.name > b.name ? 1 : 0)) {
-    if (!entry.name.endsWith('.mp4') || /adigunspice/i.test(entry.name)) continue;
+    if (!entry.name.endsWith('.mp4')) continue;
     if (!entry.isFile() || entry.isSymbolicLink()) throw Error('Campaign video must be a regular source file');
     const size = fs.statSync(path.join(directory,entry.name)).size;
     if (!Number.isSafeInteger(size) || size < 1) throw Error('Campaign video must have a positive safe byte length');
