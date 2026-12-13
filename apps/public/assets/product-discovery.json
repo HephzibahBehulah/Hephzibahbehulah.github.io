@@ -450,6 +450,25 @@
           ]
         }
       }
+    },
+    "adigunspice": {
+      "name": "AdigunSpice",
+      "missions": [
+        "build",
+        "design"
+      ],
+      "headline": "Two circuits. A measurable difference.",
+      "pitch": "Compare real native SPICE operating-point results and export the circuit netlist. Hosted account and cloud services are unavailable.",
+      "skills": [
+        "SPICE circuit analysis",
+        "Voltage dividers",
+        "Local netlist export"
+      ],
+      "steps": [
+        "Open the 5 V circuit with two 1 kohm resistors and calculate the native 2.5 V output.",
+        "Open the second native circuit with R2 = 2 kohm and compare the calculated 3.333 V output.",
+        "Export the actual SPICE netlist from the native File menu."
+      ]
     }
   }
 }
