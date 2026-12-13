@@ -63,41 +63,203 @@
       "brand": "Elektroniker",
       "kind": "brand",
       "status": "available",
-      "src": "/assets/film-campaigns/brand-elektroniker-v2.mp4",
-      "poster": "/assets/film-campaigns/brand-elektroniker-v2.jpg",
-      "captions": "/assets/film-campaigns/brand-elektroniker-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/brand-elektroniker-native-caa4ee7dfdd4.mp4",
+      "poster": "/assets/film-campaigns/brand-elektroniker-native-42ed268ebe77.jpg",
+      "captions": "/assets/film-campaigns/brand-elektroniker-native-02482d75c44f.en.vtt",
+      "duration": 30.32,
       "story": [
-        "Engineering the possibilities.",
-        "Design. Simulate. Discover.",
-        "Explore Elektroniker at Hephzibah Behulah."
+        "Hephzibah Behulah · Elektroniker · adigunpowerlab",
+        "Open the existing PowerLab Studio.",
+        "Engineering Toolbox: find the native T01 Ohm’s law worksheet.",
+        "Enter 230 volts and 23 ohms, then calculate.",
+        "The native worksheet calculates 10 amperes.",
+        "Double the resistance to 46 ohms at the same voltage.",
+        "The calculated current falls to 5 amperes.",
+        "Export the real worksheet inputs and calculated results as JSON.",
+        "Return to the free educational landing.",
+        "Explore Elektroniker at hephzibahbehulah.com/brands/elektroniker"
       ],
-      "description": "Engineering the possibilities.",
-      "destination": "/brands/elektroniker",
-      "source": "apps/public/assets/showroom/elektroniker-trailer.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "a882ef910389c150c3de786ac3020535abfce21955adf97f074d0b04ad622cf9"
+      "description": "Use the real T01 worksheet: calculate 10 A from 230 V and 23 Ω, double resistance to 46 Ω to obtain 5 A, then export the actual worksheet inputs and results.",
+      "destination": "https://hephzibahbehulah.com/products?brand=Elektroniker",
+      "source": "/assets/film-campaigns/product-adigunpowerlab-native-studio.mp4",
+      "sourceKind": "verified-recording",
+      "sha256": "caa4ee7dfdd474c9e98ec4319bf29b0d86edadd9dbfacdd8833a066ba7a34e3d",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "steps": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "Hephzibah Behulah · Elektroniker · adigunpowerlab"
+          },
+          {
+            "start": 3.068,
+            "end": 8.105,
+            "text": "Open the existing PowerLab Studio."
+          },
+          {
+            "start": 8.105,
+            "end": 11.389,
+            "text": "Engineering Toolbox: find the native T01 Ohm’s law worksheet."
+          },
+          {
+            "start": 11.389,
+            "end": 14.362,
+            "text": "Enter 230 volts and 23 ohms, then calculate."
+          },
+          {
+            "start": 14.362,
+            "end": 16.586,
+            "text": "The native worksheet calculates 10 amperes."
+          },
+          {
+            "start": 16.586,
+            "end": 19.3,
+            "text": "Double the resistance to 46 ohms at the same voltage."
+          },
+          {
+            "start": 19.3,
+            "end": 21.797,
+            "text": "The calculated current falls to 5 amperes."
+          },
+          {
+            "start": 21.797,
+            "end": 24.154,
+            "text": "Export the real worksheet inputs and calculated results as JSON."
+          },
+          {
+            "start": 24.154,
+            "end": 28.32,
+            "text": "Return to the free educational landing."
+          },
+          {
+            "start": 28.32,
+            "end": 30.32,
+            "text": "Explore Elektroniker at hephzibahbehulah.com/brands/elektroniker"
+          }
+        ],
+        "dataScope": "Derived from the complete verified AdigunPowerLab native recording, preserved at original speed with company identity cards and captions outside the native viewport. Synthetic educational worksheet inputs and actual native calculation; no customer data.",
+        "sourceSha256": "d690a5c2dd75912397d39d9800d82d70f27c5935bbdec69dbbc935445f5e9ab9"
+      }
     },
     {
       "id": "brand-trading",
       "title": "Trading",
       "brand": "Trading",
       "kind": "brand",
-      "status": "coming-soon",
-      "src": "/assets/film-campaigns/brand-trading-v2.mp4",
-      "poster": "/assets/film-campaigns/brand-trading-v2.jpg",
-      "captions": "/assets/film-campaigns/brand-trading-v2.en.vtt",
-      "duration": 10,
+      "status": "available",
+      "src": "/assets/film-campaigns/brand-trading-native-fe48ae16033f.mp4",
+      "poster": "/assets/film-campaigns/brand-trading-native-ce06928f2b5b.jpg",
+      "captions": "/assets/film-campaigns/brand-trading-native-56d483b47387.en.vtt",
+      "duration": 47.92,
       "story": [
-        "A new perspective on markets.",
-        "Brand campaigns are coming soon.",
-        "COMING SOON"
+        "Hephzibah Behulah · Trading · adigunfreedoceditor",
+        "The real AdigunFreeDocEditor Studio uses the existing native account guest lease.",
+        "Open a real DOCX file: editable paragraphs, images, tables and lists.",
+        "Type in the native Docs editor, then undo and redo the edit.",
+        "Choose German navigation and a dark interface; the document content stays unchanged.",
+        "Search the real native controls, focus Save and open the actual account flow.",
+        "Export an actual DOCX file for independent inspection.",
+        "Reopen the exported DOCX and verify the edited text.",
+        "Calculate a budget in native Sheets: 120 plus 80 equals 200.",
+        "Change the first value to 150: the SUM formula recalculates to 230.",
+        "Download a real XLSX budget workbook and return to the retained Docs tab.",
+        "Return to the public learning landing while retaining the open document.",
+        "Re-enter Studio: the edited document remains open.",
+        "Explore Trading at hephzibahbehulah.com/brands/trading"
       ],
-      "description": "A new perspective on markets.",
-      "destination": "/brands/trading",
-      "source": "apps/public/assets/showroom/trading-trailer.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "34e8f00603fffaab25ce19862bc642ad26e4f29466bfbe4f0bf4d59f77d9b035"
+      "description": "Edit and reopen an actual document, export DOCX, calculate a live spreadsheet total and export XLSX.",
+      "destination": "https://hephzibahbehulah.com/products?brand=Trading",
+      "source": "/assets/film-campaigns/freedoceditor-native-workflow.mp4",
+      "sourceKind": "verified-recording",
+      "sha256": "fe48ae16033fb944b9bc6e06bf72d504510dce56066e4e5b7edb217af38dd74e",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "steps": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "Hephzibah Behulah · Trading · adigunfreedoceditor"
+          },
+          {
+            "start": 3.238,
+            "end": 6.239,
+            "text": "The real AdigunFreeDocEditor Studio uses the existing native account guest lease."
+          },
+          {
+            "start": 6.239,
+            "end": 9.353,
+            "text": "Open a real DOCX file: editable paragraphs, images, tables and lists."
+          },
+          {
+            "start": 9.353,
+            "end": 16.188,
+            "text": "Type in the native Docs editor, then undo and redo the edit."
+          },
+          {
+            "start": 16.188,
+            "end": 19.816,
+            "text": "Choose German navigation and a dark interface; the document content stays unchanged."
+          },
+          {
+            "start": 19.816,
+            "end": 23.308,
+            "text": "Search the real native controls, focus Save and open the actual account flow."
+          },
+          {
+            "start": 23.308,
+            "end": 26.494,
+            "text": "Export an actual DOCX file for independent inspection."
+          },
+          {
+            "start": 26.494,
+            "end": 29.363,
+            "text": "Reopen the exported DOCX and verify the edited text."
+          },
+          {
+            "start": 29.363,
+            "end": 33.225,
+            "text": "Calculate a budget in native Sheets: 120 plus 80 equals 200."
+          },
+          {
+            "start": 33.225,
+            "end": 35.972,
+            "text": "Change the first value to 150: the SUM formula recalculates to 230."
+          },
+          {
+            "start": 35.972,
+            "end": 39.1,
+            "text": "Download a real XLSX budget workbook and return to the retained Docs tab."
+          },
+          {
+            "start": 39.1,
+            "end": 42.003,
+            "text": "Return to the public learning landing while retaining the open document."
+          },
+          {
+            "start": 42.003,
+            "end": 45.92,
+            "text": "Re-enter Studio: the edited document remains open."
+          },
+          {
+            "start": 45.92,
+            "end": 47.92,
+            "text": "Explore Trading at hephzibahbehulah.com/brands/trading"
+          }
+        ],
+        "dataScope": "Derived from the complete verified Adigun FreeDocEditor native recording, preserved at original speed with company identity cards and captions outside the native viewport. Actual native product workflow captured in an isolated guest browser; no customer data.",
+        "sourceSha256": "01ed6dccb0ceb8fbe5ca91e8bfb47f25eeb7e5590924035a5b56cecb99e4bbc7"
+      }
     },
     {
       "id": "brand-ai",
@@ -105,20 +267,65 @@
       "brand": "AI",
       "kind": "brand",
       "status": "available",
-      "src": "/assets/film-campaigns/brand-ai-v2.mp4",
-      "poster": "/assets/film-campaigns/brand-ai-v2.jpg",
-      "captions": "/assets/film-campaigns/brand-ai-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/brand-ai-native-83bb3239412b.mp4",
+      "poster": "/assets/film-campaigns/brand-ai-native-0c3b2a84a299.jpg",
+      "captions": "/assets/film-campaigns/brand-ai-native-70eb8f51843c.en.vtt",
+      "duration": 22.2,
       "story": [
-        "Curiosity, amplified.",
-        "Practical tools. New perspectives.",
-        "Explore AI at Hephzibah Behulah."
+        "Hephzibah Behulah · AI · adigunmachinelearning",
+        "Choose curved synthetic observations with zero added noise.",
+        "Fit a linear model using training rows.",
+        "Refit with a quadratic model and compare held-out performance.",
+        "Inspect the test metrics and the remaining residuals in the native studio.",
+        "Explore AI at hephzibahbehulah.com/brands/ai"
       ],
-      "description": "Curiosity, amplified.",
-      "destination": "/brands/ai",
-      "source": "apps/public/assets/showroom/ai-trailer.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "026d012a5b40e60f5a25f18370b4315dd0c489fb10e1296ebe7303d1957fd912"
+      "description": "Reviewed sales and SQL study resources, local CSV analysis and native regression experiments with held-out metrics and CSV/SVG exports.",
+      "destination": "https://hephzibahbehulah.com/products?brand=AI",
+      "source": "/assets/film-campaigns/product-adigunmachinelearning-native-studio.mp4",
+      "sourceKind": "verified-recording",
+      "sha256": "83bb3239412b5491e0c39e4367d2927d58e21af79b4cf19e9f09cee1f7ff4901",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "steps": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "Hephzibah Behulah · AI · adigunmachinelearning"
+          },
+          {
+            "start": 2.0,
+            "end": 6.0,
+            "text": "Choose curved synthetic observations with zero added noise."
+          },
+          {
+            "start": 6.0,
+            "end": 9.5,
+            "text": "Fit a linear model using training rows."
+          },
+          {
+            "start": 9.5,
+            "end": 13.5,
+            "text": "Refit with a quadratic model and compare held-out performance."
+          },
+          {
+            "start": 13.5,
+            "end": 20.2,
+            "text": "Inspect the test metrics and the remaining residuals in the native studio."
+          },
+          {
+            "start": 20.2,
+            "end": 22.2,
+            "text": "Explore AI at hephzibahbehulah.com/brands/ai"
+          }
+        ],
+        "dataScope": "Derived from the complete verified AdigunMachineLearning native recording, preserved at original speed with company identity cards and captions outside the native viewport. Original reviewed product content and synthetic educational data; no customer account data.",
+        "sourceSha256": "35112ccff05940ba5618670d7e68255e50d907d4b66f0a5aba93916165a12c7b"
+      }
     },
     {
       "id": "brand-evangelist",
@@ -126,41 +333,92 @@
       "brand": "Evangelist",
       "kind": "brand",
       "status": "available",
-      "src": "/assets/film-campaigns/brand-evangelist-v2.mp4",
-      "poster": "/assets/film-campaigns/brand-evangelist-v2.jpg",
-      "captions": "/assets/film-campaigns/brand-evangelist-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/brand-evangelist-native-eba7e8e029ec.mp4",
+      "poster": "/assets/film-campaigns/brand-evangelist-native-ed04772eeae1.jpg",
+      "captions": "/assets/film-campaigns/brand-evangelist-native-d635fa1bb4cf.en.vtt",
+      "duration": 36.12,
       "story": [
-        "Faith opens new perspectives.",
-        "Read. Reflect. Explore.",
-        "Explore Evangelist at Hephzibah Behulah."
+        "Hephzibah Behulah · Evangelist · adigunaibible",
+        "Read John 3 in the named World English Bible source.",
+        "Choose Adigun Edition. Read its own named verse text.",
+        "Return to the World English Bible source edition.",
+        "Open Parallel versions to compare both named source texts.",
+        "Continue to John 4 while keeping the source reference.",
+        "Explore Evangelist at hephzibahbehulah.com/brands/evangelist"
       ],
-      "description": "Faith opens new perspectives.",
-      "destination": "/brands/evangelist",
-      "source": "apps/public/assets/showroom/evangelist-trailer.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "75cf71c2846742639bf9cc7a96ea2613134ce64609c01dfcbf7905013d3c9d62"
+      "description": "Read named Bible source editions, compare parallel verse texts, navigate referenced chapters and keep your study in the native reading Studio.",
+      "destination": "https://hephzibahbehulah.com/products?brand=Evangelist",
+      "source": "/assets/film-campaigns/product-adigun-aibible-native-source-study.mp4",
+      "sourceKind": "verified-recording",
+      "sha256": "eba7e8e029ec82aa34cb2e2c18f3fa1faa61bfc3d76b710038259ab0bc13f927",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "steps": [
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "text": "Hephzibah Behulah · Evangelist · adigunaibible"
+          },
+          {
+            "start": 2.0,
+            "end": 5.055,
+            "text": "Read John 3 in the named World English Bible source."
+          },
+          {
+            "start": 5.055,
+            "end": 10.319,
+            "text": "Choose Adigun Edition. Read its own named verse text."
+          },
+          {
+            "start": 10.319,
+            "end": 13.561,
+            "text": "Return to the World English Bible source edition."
+          },
+          {
+            "start": 13.561,
+            "end": 26.593,
+            "text": "Open Parallel versions to compare both named source texts."
+          },
+          {
+            "start": 26.593,
+            "end": 34.12,
+            "text": "Continue to John 4 while keeping the source reference."
+          },
+          {
+            "start": 34.12,
+            "end": 36.12,
+            "text": "Explore Evangelist at hephzibahbehulah.com/brands/evangelist"
+          }
+        ],
+        "dataScope": "Derived from the complete verified Adigun-AiBible native recording, preserved at original speed with company identity cards and captions outside the native viewport. Reviewed named Bible source editions and synthetic local study state; no customer data.",
+        "sourceSha256": "b05cf81070ae1a66613c205945ea7ea3b6865d112cbc03fc4e1a25ee08c8f87d"
+      }
     },
     {
       "id": "brand-politics",
       "title": "Politics",
       "brand": "Politics",
       "kind": "brand",
-      "status": "coming-soon",
-      "src": "/assets/film-campaigns/brand-politics-v2.mp4",
-      "poster": "/assets/film-campaigns/brand-politics-v2.jpg",
-      "captions": "/assets/film-campaigns/brand-politics-v2.en.vtt",
-      "duration": 10,
+      "status": "available",
+      "src": "/assets/film-campaigns/brand-politics-native-2ad90e3b2bda.mp4",
+      "poster": "/assets/film-campaigns/brand-politics-native-2f14fc0d51b8.jpg",
+      "captions": "/assets/film-campaigns/brand-politics-native-d8aa2b51e696.en.vtt",
+      "duration": 10.0,
       "story": [
-        "Ideas that shape our world.",
-        "Brand campaigns are coming soon.",
-        "COMING SOON"
+        "Politics · Hephzibah Behulah.",
+        "Public Politics product / Studio coming soon. This is a brand announcement.",
+        "Follow company updates at hephzibahbehulah.com/brands/politics."
       ],
-      "description": "Ideas that shape our world.",
-      "destination": "/brands/politics",
-      "source": "apps/public/assets/showroom/politics-trailer.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "5398971ad03eb3481aaff780d700127f0311e5781678b104ad9448e8d018682b"
+      "description": "Hephzibah Behulah Politics: a company brand announcement. A public product and Studio are coming soon; no release date is announced.",
+      "destination": "https://hephzibahbehulah.com/products?brand=Politics",
+      "source": "Official owned Hephzibah Behulah identity and original typography.",
+      "sourceKind": "owned-brand-announcement",
+      "sha256": "2ad90e3b2bda95dfc7d8d45f86d99ad106f40e390ddd8c2c67e20299db604082"
     },
     {
       "id": "product-adigunsps",
