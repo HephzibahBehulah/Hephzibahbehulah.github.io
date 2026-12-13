@@ -2363,6 +2363,97 @@
         ],
         "dataScope": "Actual published native Rust/WASM Studio recording. Two actual native circuit files are opened, not an Inspector edit. Ideal-device calculation, no physical hardware or hosted account/cloud/BOT claim. Responsive landing completion is a separate release."
       }
+    },
+    {
+      "id": "product-adigunpanelmaster",
+      "title": "AdigunPanelMaster",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/panel-native-movie-58c247bb62cb.mp4",
+      "poster": "/assets/film-campaigns/panel-native-poster-8da72c4f262c.png",
+      "captions": "/assets/film-campaigns/panel-native-en-e93d7e86ed28.vtt",
+      "duration": 78.68,
+      "story": [
+        "Design an editable electrical panel.",
+        "Open the real Studio and load the native cabinet.",
+        "Place a real two-pole sample breaker and rotate it 90°.",
+        "Fit the original native camera; geometry stays in millimetres.",
+        "Search the placed instance and inspect original native properties.",
+        "Download the original native project ZIP with persistent identities.",
+        "Visit the landing page and return: the same work remains.",
+        "Reopen the downloaded ZIP in a fresh native Studio.",
+        "Native geometry and persistent identities match exactly.",
+        "Export actual geometry JSON. Physical sample only; no electrical rating."
+      ],
+      "description": "Native CAD preview. Place and rotate native panel components, inspect their properties, and save and reopen editable projects with persistent identities. Online accounts, server trials and AI services are unavailable. No industrial electrical rating or certification is claimed.",
+      "destination": "https://adigunpanelmaster.hephzibahbehulah.com/#studio",
+      "source": "https://adigunpanelmaster.hephzibahbehulah.com/#studio",
+      "sourceKind": "verified-recording",
+      "sha256": "58c247bb62cb7f9251891ea7c2e334b21932f2c3bf5f1089bd2cf6a35a91714c",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "sourceCommit": "c1c38df178b6bdc9398c07cc7dff707d45ae0468",
+        "steps": [
+          {
+            "start": 0.0,
+            "end": 3.0,
+            "text": "Design an editable electrical panel."
+          },
+          {
+            "start": 3.0,
+            "end": 10.0,
+            "text": "Open the real Studio and load the native cabinet."
+          },
+          {
+            "start": 10.0,
+            "end": 22.0,
+            "text": "Place a real two-pole sample breaker and rotate it 90°."
+          },
+          {
+            "start": 22.0,
+            "end": 28.0,
+            "text": "Fit the original native camera; geometry stays in millimetres."
+          },
+          {
+            "start": 28.0,
+            "end": 39.0,
+            "text": "Search the placed instance and inspect original native properties."
+          },
+          {
+            "start": 39.0,
+            "end": 50.0,
+            "text": "Download the original native project ZIP with persistent identities."
+          },
+          {
+            "start": 50.0,
+            "end": 60.0,
+            "text": "Visit the landing page and return: the same work remains."
+          },
+          {
+            "start": 60.0,
+            "end": 68.0,
+            "text": "Reopen the downloaded ZIP in a fresh native Studio."
+          },
+          {
+            "start": 68.0,
+            "end": 74.0,
+            "text": "Native geometry and persistent identities match exactly."
+          },
+          {
+            "start": 74.0,
+            "end": 78.68,
+            "text": "Export actual geometry JSON. Physical sample only; no electrical rating."
+          }
+        ],
+        "dataScope": "Actual original native cabinet, sample component, rotation, UUID search, original ZIP save/reopen and geometry export. Recording provenance retains its exact historical source. No electrical rating, certification, account, trial or AI result."
+      }
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."

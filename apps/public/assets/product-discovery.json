@@ -399,55 +399,81 @@
     "adigunpanelmaster": {
       "name": "AdigunPanelMaster",
       "missions": [
-        "design"
+        "design",
+        "build"
       ],
-      "headline": "Coming soon",
-      "pitch": "A planned Elektroniker product. No application or native Studio is released. No release date is announced.",
+      "headline": "Native preview · Plan real panels in millimetres.",
+      "pitch": "Place and rotate native components. Save and reopen original project files, or try the free sizing lesson. Online accounts, server trials and AI services are unavailable.",
       "skills": [
-        "Electrical panels",
-        "Product planning"
+        "Native panel CAD",
+        "Millimetre geometry",
+        "Editable project files"
       ],
-      "steps": [],
+      "steps": [
+        "Open the native cabinet and place the actual two-pole sample component.",
+        "Rotate the component, search its persistent identity and inspect its native properties.",
+        "Download the original native project ZIP and reopen the same editable work."
+      ],
       "locales": {
         "en": {
-          "status": "Coming soon",
-          "headline": "Coming soon",
-          "pitch": "A planned Elektroniker product. No application or native Studio is released. No release date is announced.",
-          "brandLabel": "Explore brand",
+          "headline": "Native preview · Plan real panels in millimetres.",
+          "pitch": "Place and rotate native components. Save and reopen original project files, or try the free sizing lesson. Online accounts, server trials and AI services are unavailable.",
           "skills": [
-            "Electrical panels",
-            "Product planning"
-          ]
+            "Open native cabinet example",
+            "Place sample 2-pole breaker",
+            "Download native project ZIP"
+          ],
+          "steps": [
+            "Open native cabinet example",
+            "Place sample 2-pole breaker",
+            "Open native project ZIP"
+          ],
+          "status": "Native preview"
         },
         "de": {
-          "status": "Demnächst",
-          "headline": "Demnächst",
-          "pitch": "Ein geplantes Produkt von Elektroniker. Es gibt noch keine veröffentlichte Anwendung und kein natives Studio. Ein Veröffentlichungstermin ist nicht angekündigt.",
-          "brandLabel": "Marke entdecken",
+          "headline": "Native Vorschau · Schaltschränke in Millimetern planen.",
+          "pitch": "Native Bauteile platzieren und drehen. Originaldateien speichern und öffnen oder die kostenlose Dimensionierung üben. Online-Konten, serverseitige Testzugänge und KI-Dienste sind nicht verfügbar.",
           "skills": [
-            "Schalttafeln",
-            "Produktplanung"
-          ]
+            "Natives Schaltschrankbeispiel öffnen",
+            "2-poligen Beispielschalter platzieren",
+            "Natives Projekt-ZIP herunterladen"
+          ],
+          "steps": [
+            "Natives Schaltschrankbeispiel öffnen",
+            "2-poligen Beispielschalter platzieren",
+            "Natives Projekt-ZIP öffnen"
+          ],
+          "status": "Native Vorschau"
         },
         "yo": {
-          "status": "Ó ń bọ̀",
-          "headline": "Ó ń bọ̀",
-          "pitch": "Ọjà Elektroniker tí a ń gbero. Kò sí ohun èlò tàbí Studio abinibi tí a ti tú síta. A kò tíì kéde ọjọ́ ìtúsílẹ̀.",
-          "brandLabel": "Ṣàwárí ẹ̀ka",
+          "headline": "Àyẹ̀wò CAD abinibi · Ṣètò pánẹ́ẹ̀lì ní milimita.",
+          "pitch": "Gbé àwọn ẹ̀yà gidi sílẹ̀, kí o sì yí wọn. Fi fáìlì iṣẹ́ pamọ́, tún ṣí i, tàbí dán ẹ̀kọ́ ìṣirò ọ̀fẹ́ wò. Àkọọlẹ̀ orí ayélujára, ìdánwò lórí server àti iṣẹ́ AI kò sí.",
           "skills": [
-            "Àpótí ẹ̀rọ iná",
-            "Ìmúrasílẹ̀ ọjà"
-          ]
+            "Ṣí àpẹẹrẹ pánẹ́ẹ̀lì gidi",
+            "Gbé àpẹẹrẹ asopọ̀ onípó méjì sílẹ̀",
+            "Gba ZIP iṣẹ́ CAD gidi"
+          ],
+          "steps": [
+            "Ṣí àpẹẹrẹ pánẹ́ẹ̀lì gidi",
+            "Gbé àpẹẹrẹ asopọ̀ onípó méjì sílẹ̀",
+            "Ṣí ZIP iṣẹ́ CAD gidi"
+          ],
+          "status": "Àyẹ̀wò CAD abinibi"
         },
         "pcm": {
-          "status": "E dey come",
-          "headline": "E dey come",
-          "pitch": "Na Elektroniker product wey we dey plan. No app or native Studio don come out yet. We never announce release date.",
-          "brandLabel": "Explore this brand",
+          "headline": "Native preview · Plan real panels for millimetres.",
+          "pitch": "Place and rotate native parts. Save di original project files and open dem again, or try di free sizing lesson. Online account, server trial and AI service no dey available.",
           "skills": [
-            "Electrical panel",
-            "Product wey dey plan"
-          ]
+            "Open di real cabinet example",
+            "Place di sample 2-pole breaker",
+            "Download di native project ZIP"
+          ],
+          "steps": [
+            "Open di real cabinet example",
+            "Place di sample 2-pole breaker",
+            "Open di native project ZIP"
+          ],
+          "status": "Native preview"
         }
       }
     },
