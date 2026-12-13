@@ -51,6 +51,6 @@ test('campaign fetches request identity encoding and preserve range and validato
  const request=new Request(url,{headers:{'accept-encoding':'gzip, br',range:'bytes=2-10','if-range':'"native-version"',cookie:'existing=value'}});
  const next=publicVideoRequest(request);assert.equal(next.headers.get('accept-encoding'),'identity');for(const name of ['range','if-range','cookie'])assert.equal(next.headers.get(name),request.headers.get(name));
  const other=new Request('https://hephzibahbehulah.com/films');assert.equal(publicVideoRequest(other),other);
- const excluded=new Request('https://hephzibahbehulah.com/assets/film-campaigns/product-adigunspice-v2.mp4');assert.equal(publicVideoRequest(excluded),excluded);
- const original=asset().response;assert.equal(publicVideoRange(excluded,original),original);original.body.cancel();
+ const spice=new Request('https://hephzibahbehulah.com/assets/film-campaigns/product-adigunspice-v2.mp4',{headers:{range:'bytes=2-10'}});assert.equal(publicVideoRequest(spice).headers.get('accept-encoding'),'identity');
+ const original=asset().response;const ranged=publicVideoRange(spice,original);assert.equal(ranged.status,206);assert.equal(ranged.headers.get('content-range'),'bytes 2-10/20');ranged.body.cancel();
 });

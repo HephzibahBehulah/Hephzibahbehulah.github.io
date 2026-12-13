@@ -202,6 +202,16 @@
       "status": "published",
       "url": "https://adiguntokencalculator.hephzibahbehulah.com/",
       "publicChangedAt": "2026-12-06T19:50:08.286Z"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/adigunspice",
+      "name": "AdigunSpice",
+      "description": "Open two real SPICE circuit files, compare native operating-point results of 2.5 V and 3.333 V, then export the circuit netlist.",
+      "division": "Elektroniker",
+      "status": "published",
+      "url": "https://adigunspice.hephzibahbehulah.com/",
+      "capture": "assets/film-campaigns/spice-native-e042c2142122.jpg",
+      "captureAlt": "Complete actual AdigunSpice native Studio showing the 5 V divider and calculated 3.333 V operating point."
     }
   ]
 }

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.800
+Use the real Adigun Spice Studio to compare two 5 V divider circuits.
+
+00:00:01.800 --> 00:00:04.200
+Open the native circuit file: R1 = 1 kohm and R2 = 1 kohm.
+
+00:00:04.200 --> 00:00:08.400
+Run the native operating-point analysis: V OUT = 2.5 V.
+
+00:00:08.400 --> 00:00:10.400
+Open the second circuit file with R2 = 2 kohm; keep R1 = 1 kohm.
+
+00:00:10.400 --> 00:00:14.700
+Solve again: V OUT = 3.333 V. Compare the result before building hardware.
+
+00:00:14.700 --> 00:00:16.500
+Download the actual SPICE netlist to inspect or reuse the circuit.

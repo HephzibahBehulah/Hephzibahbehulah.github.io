@@ -93,8 +93,8 @@
         },
         "steps": [
           {
-            "start": 0.0,
-            "end": 2.0,
+            "start": 0,
+            "end": 2,
             "text": "Hephzibah Behulah · Elektroniker · adigunpowerlab"
           },
           {
@@ -187,8 +187,8 @@
         },
         "steps": [
           {
-            "start": 0.0,
-            "end": 2.0,
+            "start": 0,
+            "end": 2,
             "text": "Hephzibah Behulah · Trading · adigunfreedoceditor"
           },
           {
@@ -293,17 +293,17 @@
         },
         "steps": [
           {
-            "start": 0.0,
-            "end": 2.0,
+            "start": 0,
+            "end": 2,
             "text": "Hephzibah Behulah · AI · adigunmachinelearning"
           },
           {
-            "start": 2.0,
-            "end": 6.0,
+            "start": 2,
+            "end": 6,
             "text": "Choose curved synthetic observations with zero added noise."
           },
           {
-            "start": 6.0,
+            "start": 6,
             "end": 9.5,
             "text": "Fit a linear model using training rows."
           },
@@ -360,12 +360,12 @@
         },
         "steps": [
           {
-            "start": 0.0,
-            "end": 2.0,
+            "start": 0,
+            "end": 2,
             "text": "Hephzibah Behulah · Evangelist · adigunaibible"
           },
           {
-            "start": 2.0,
+            "start": 2,
             "end": 5.055,
             "text": "Read John 3 in the named World English Bible source."
           },
@@ -408,7 +408,7 @@
       "src": "/assets/film-campaigns/brand-politics-native-2ad90e3b2bda.mp4",
       "poster": "/assets/film-campaigns/brand-politics-native-2f14fc0d51b8.jpg",
       "captions": "/assets/film-campaigns/brand-politics-native-d8aa2b51e696.en.vtt",
-      "duration": 10.0,
+      "duration": 10,
       "story": [
         "Politics · Hephzibah Behulah.",
         "Public Politics product / Studio coming soon. This is a brand announcement.",
@@ -654,7 +654,7 @@
         "sourceCommit": "d6e9b55915c0b84bc327e447750055b9589465b0",
         "steps": [
           {
-            "start": 0.0,
+            "start": 0,
             "end": 3.42,
             "text": "Open the genuine native Studio and its editable Studio Mood room."
           },
@@ -1791,7 +1791,7 @@
         "sourceCommit": "a63c2d573a06c5cb4df932eeb9ea963553a4b4ac",
         "steps": [
           {
-            "start": 0.0,
+            "start": 0,
             "end": 1.8,
             "text": "Open AdigunIoT Studio from the real landing page."
           },
@@ -1802,16 +1802,16 @@
           },
           {
             "start": 4.8,
-            "end": 7.0,
+            "end": 7,
             "text": "The native activity calculates 6 V / 300 ohms = 20 mA."
           },
           {
-            "start": 7.0,
-            "end": 10.0,
+            "start": 7,
+            "end": 10,
             "text": "Advance to the next test, then restart the experience."
           },
           {
-            "start": 10.0,
+            "start": 10,
             "end": 14.533,
             "text": "Search the existing catalogue and open Sensor Sensitivity Desk."
           }
@@ -2296,6 +2296,73 @@
         "dataScope": "Actual native product workflow captured in an isolated guest browser; no customer data."
       },
       "productId": "product-adigungamesbank"
+    },
+    {
+      "id": "product-adigunspice",
+      "title": "AdigunSpice",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/spice-native-97a277a847c7.mp4",
+      "poster": "/assets/film-campaigns/spice-native-e042c2142122.jpg",
+      "captions": "/assets/film-campaigns/spice-native-11949c674c86.en.vtt",
+      "duration": 16.5,
+      "story": [
+        "Use the real Adigun Spice Studio to compare two 5 V divider circuits.",
+        "Open the native circuit file: R1 = 1 kohm and R2 = 1 kohm.",
+        "Run the native operating-point analysis: V OUT = 2.5 V.",
+        "Open the second circuit file with R2 = 2 kohm; keep R1 = 1 kohm.",
+        "Solve again: V OUT = 3.333 V. Compare the result before building hardware.",
+        "Download the actual SPICE netlist to inspect or reuse the circuit."
+      ],
+      "description": "Open two real SPICE circuit files, compare native operating-point results of 2.5 V and 3.333 V, then export the circuit netlist.",
+      "destination": "https://adigunspice.hephzibahbehulah.com/#studio",
+      "source": "https://adigunspice.hephzibahbehulah.com/#studio",
+      "sourceKind": "verified-recording",
+      "sha256": "97a277a847c7fc7bbbb1b168a926e0345a42a0b84d974fff618b75427477bb47",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "sourceCommit": "ef908d3f8231efefde24d1a03e4ca754469c7f37",
+        "steps": [
+          {
+            "start": 0,
+            "end": 1.8,
+            "text": "Use the real Adigun Spice Studio to compare two 5 V divider circuits."
+          },
+          {
+            "start": 1.8,
+            "end": 4.2,
+            "text": "Open the native circuit file: R1 = 1 kohm and R2 = 1 kohm."
+          },
+          {
+            "start": 4.2,
+            "end": 8.4,
+            "text": "Run the native operating-point analysis: V OUT = 2.5 V."
+          },
+          {
+            "start": 8.4,
+            "end": 10.4,
+            "text": "Open the second circuit file with R2 = 2 kohm; keep R1 = 1 kohm."
+          },
+          {
+            "start": 10.4,
+            "end": 14.7,
+            "text": "Solve again: V OUT = 3.333 V. Compare the result before building hardware."
+          },
+          {
+            "start": 14.7,
+            "end": 16.5,
+            "text": "Download the actual SPICE netlist to inspect or reuse the circuit."
+          }
+        ],
+        "dataScope": "Actual published native Rust/WASM Studio recording. Two actual native circuit files are opened, not an Inspector edit. Ideal-device calculation, no physical hardware or hosted account/cloud/BOT claim. Responsive landing completion is a separate release."
+      }
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."
