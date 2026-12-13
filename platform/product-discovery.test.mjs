@@ -32,10 +32,23 @@ test('new automated listings use the existing honest description-only fallback',
  assert.ok(script.includes("get('/assets/approved-products.json')"));
 });
 
-test('unreleased PanelMaster remains a four-language announcement without a fictitious app or film',()=>{
+test('released PanelMaster uses its native Elektroniker workspace, four-language learning and genuine full-screen film',()=>{
  const product=products.get('adigunpanelmaster'),profile=data.products.adigunpanelmaster;
- assert.equal(product.division,'Elektroniker');assert.equal(product.teaser,true);assert.ok(!product.url&&!product.workspaceUrl&&!product.capture&&!product.campaignArt);
- assert.equal(profile.steps.length,0);assert.deepEqual(Object.keys(profile.locales),['en','de','yo','pcm']);
- for(const locale of Object.values(profile.locales))for(const field of ['status','headline','pitch','brandLabel'])assert.ok(typeof locale[field]==='string'&&locale[field].trim().length>0);
- const films=JSON.parse(read('apps/public/assets/film-library.json')).films;assert.ok(!films.some(f=>f.id==='product-adigunpanelmaster'));
+ assert.equal(product.division,'Elektroniker');assert.equal(product.teaser,false);
+ assert.equal(product.url,'https://adigunpanelmaster.hephzibahbehulah.com/');
+ assert.equal(product.workspaceUrl,product.url+'#studio');assert.ok(product.capture.includes('panel-native-poster-'));
+ assert.equal(profile.steps.length,3);assert.deepEqual(Object.keys(profile.locales),['en','de','yo','pcm']);
+ assert.match(profile.headline,/Native preview/);assert.match(profile.pitch,/accounts, server trials and AI services are unavailable/);
+ assert.match(product.story,/Online accounts, server trials and AI services are unavailable/);
+ for(const locale of Object.values(profile.locales)){
+  assert.ok(locale.headline&&locale.pitch);assert.ok(locale.skills.length>=2);assert.equal(locale.steps.length,3);
+  assert.ok(!/coming soon|no application|not released/i.test(locale.headline+' '+locale.pitch));
+ }
+ const film=JSON.parse(read('apps/public/assets/film-library.json')).films.find(f=>f.id==='product-adigunpanelmaster');
+ assert.equal(film.brand,'Elektroniker');assert.equal(film.status,'available');assert.equal(film.destination,product.workspaceUrl);
+ assert.equal(film.sourceKind,'verified-recording');assert.equal(film.duration,78.68);
+ assert.equal(film.sha256,'58c247bb62cb7f9251891ea7c2e334b21932f2c3bf5f1089bd2cf6a35a91714c');
+ assert.deepEqual(film.demonstration.viewport,{width:1440,height:900});assert.equal(film.demonstration.visibleCursor,true);
+ assert.ok(film.story.some(s=>/ZIP/.test(s)));assert.ok(film.story.some(s=>/properties/i.test(s)));
+ assert.equal(film.demonstration.steps.at(-1).end,film.duration);
 });
