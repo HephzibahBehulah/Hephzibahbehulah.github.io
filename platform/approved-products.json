@@ -110,13 +110,14 @@
       "captureAlt": "Complete actual Adigun GamesBank native Studio and working product controls."
     },
     {
-      "repository": "HephzibahBehulahHQ/AdigunIoT",
+      "repository": "HephzibahBehulahHQ/adiguniot",
       "name": "AdigunIoT",
       "description": "Browse the AdigunIoT portfolio and open interactive engineering and learning projects.",
       "captureAlt": "AdigunIoT portfolio showing its project directory, search and collections.",
-      "division": "Trading",
+      "division": "Elektroniker",
       "status": "published",
-      "url": "https://adiguniot.hephzibahbehulah.com/"
+      "url": "https://adiguniot.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-13T00:15:42.899Z"
     },
     {
       "repository": "HephzibahBehulahHQ/adigunlightdesign",
