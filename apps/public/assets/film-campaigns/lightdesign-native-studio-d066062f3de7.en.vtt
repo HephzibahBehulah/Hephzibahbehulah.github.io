@@ -1,0 +1,20 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.420
+Open the genuine native Studio and its editable Studio Mood room.
+
+00:00:03.420 --> 00:00:06.765
+Select the actual RGB strip and reduce its dimmer from 255 to 128.
+
+00:00:06.765 --> 00:00:08.546
+The native virtual DMX monitor reports channel 59 at 128; physical output remains disabled.
+
+00:00:08.546 --> 00:00:13.568
+Play the real three-cue timeline and inspect its advancing virtual channel output.
+
+00:00:13.568 --> 00:00:22.358
+Stop playback, then save the complete editable native project locally.
+
+00:00:22.358 --> 00:00:29.720
+Export the native project JSON, fixture patch CSV and cue timing CSV.
+

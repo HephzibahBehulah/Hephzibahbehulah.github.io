@@ -126,7 +126,9 @@
       "division": "Elektroniker",
       "status": "published",
       "url": "https://adigunlightdesign.hephzibahbehulah.com/",
-      "publicChangedAt": "2026-12-06T00:49:47.588Z"
+      "publicChangedAt": "2026-12-06T00:49:47.588Z",
+      "capture": "assets/film-campaigns/lightdesign-native-studio-990731cfb205.jpg",
+      "captureAlt": "Complete actual AdigunLightDesign native Studio, with editable controls and real task results."
     },
     {
       "repository": "HephzibahBehulahHQ/adigunmachinelearning",
@@ -144,11 +146,12 @@
       "repository": "HephzibahBehulahHQ/adigunmultieditor",
       "name": "AdigunMultiEditor",
       "description": "Draw electrical schematics, wire PLC inputs, and map networks in the studio.",
-      "captureAlt": "AdigunMultiEditor schematic canvas with its component toolbar and diagram properties.",
+      "captureAlt": "Complete actual AdigunMultiEditor native Studio, with editable controls and real task results.",
       "division": "Elektroniker",
       "status": "published",
       "url": "https://adigunmultieditor.hephzibahbehulah.com/",
-      "publicChangedAt": "2026-12-06T21:18:08.770Z"
+      "publicChangedAt": "2026-12-06T21:18:08.770Z",
+      "capture": "assets/film-campaigns/multieditor-native-studio-poster.png"
     },
     {
       "repository": "HephzibahBehulahHQ/adigunoscilloscope",

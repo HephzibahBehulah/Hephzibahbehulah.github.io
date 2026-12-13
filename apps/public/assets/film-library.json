@@ -368,21 +368,66 @@
       "brand": "Elektroniker",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adigunlightdesign-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adigunlightdesign-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adigunlightdesign-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/lightdesign-native-studio-61230b040b92.mp4",
+      "poster": "/assets/film-campaigns/lightdesign-native-studio-990731cfb205.jpg",
+      "captions": "/assets/film-campaigns/lightdesign-native-studio-d066062f3de7.en.vtt",
+      "duration": 29.72,
       "story": [
-        "Light shapes the experience.",
-        "Colour, cues and fixtures.",
-        "Explore your lighting studio."
+        "Open the genuine native Studio and its editable Studio Mood room.",
+        "Select the actual RGB strip and reduce its dimmer from 255 to 128.",
+        "The native virtual DMX monitor reports channel 59 at 128; physical output remains disabled.",
+        "Play the real three-cue timeline and inspect its advancing virtual channel output.",
+        "Stop playback, then save the complete editable native project locally.",
+        "Export the native project JSON, fixture patch CSV and cue timing CSV."
       ],
-      "description": "Lighting design studio with color palettes, 3D preview, fixture and DMX controls, cue timelines, and exports.",
-      "destination": "https://adigunlightdesign.hephzibahbehulah.com/",
-      "source": "apps/public/assets/showroom/adigunlightdesign-film.mp4",
-      "sourceKind": "existing-film",
-      "sha256": "983ed8d8af314c5a7f6fec744967ebe91970b9d3096178c28ca73803e3ba2ac9",
-      "relatedBrands": []
+      "description": "Shape a native lighting scene, adjust a real fixture dimmer, inspect virtual DMX channel output, play three cues and export your editable project.",
+      "destination": "https://adigunlightdesign.hephzibahbehulah.com/#AdigunStudio",
+      "source": "https://adigunlightdesign.hephzibahbehulah.com/#AdigunStudio",
+      "sourceKind": "verified-recording",
+      "sha256": "61230b040b929156a2317dbb414613b3a03541ab7253e4b048e36f10ecf3c254",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1754,
+          "height": 1000
+        },
+        "sourceCommit": "d6e9b55915c0b84bc327e447750055b9589465b0",
+        "steps": [
+          {
+            "start": 0.0,
+            "end": 3.42,
+            "text": "Open the genuine native Studio and its editable Studio Mood room."
+          },
+          {
+            "start": 3.42,
+            "end": 6.765,
+            "text": "Select the actual RGB strip and reduce its dimmer from 255 to 128."
+          },
+          {
+            "start": 6.765,
+            "end": 8.546,
+            "text": "The native virtual DMX monitor reports channel 59 at 128; physical output remains disabled."
+          },
+          {
+            "start": 8.546,
+            "end": 13.568,
+            "text": "Play the real three-cue timeline and inspect its advancing virtual channel output."
+          },
+          {
+            "start": 13.568,
+            "end": 22.358,
+            "text": "Stop playback, then save the complete editable native project locally."
+          },
+          {
+            "start": 22.358,
+            "end": 29.72,
+            "text": "Export the native project JSON, fixture patch CSV and cue timing CSV."
+          }
+        ],
+        "dataScope": "Actual native Studio recording with nine fixtures and virtual DMX channels. Artistic WebGL preview, local project saving and native exports; physical output disabled."
+      }
     },
     {
       "id": "product-adiguncabinlighting",
@@ -520,7 +565,7 @@
             "text": "Export the actual native schematic SVG. This is a nominal educational model."
           }
         ],
-        "dataScope": "Complete actual native product viewport and source-backed nominal operating-point model; no physical outputs, transient analysis or safety certification. Reviewed workflow matches current production. New responsive/theme control follow-up is separately held for required CI."
+        "dataScope": "Complete actual native product viewport and source-backed nominal operating-point model; no physical outputs, transient analysis or safety certification. Reviewed workflow matches current production."
       }
     },
     {
@@ -1483,21 +1528,78 @@
       "brand": "Elektroniker",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adigunmultieditor-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adigunmultieditor-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adigunmultieditor-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/multieditor-native-studio.mp4",
+      "poster": "/assets/film-campaigns/multieditor-native-studio-poster.png",
+      "captions": "/assets/film-campaigns/multieditor-native-studio.vtt",
+      "duration": 23.28,
       "story": [
-        "One studio. Many ways to build.",
-        "Schematics and network diagrams.",
-        "Explore your design studio."
+        "Open the editable native 5-volt, 100-ohm DC example.",
+        "Original resistor, source and ground symbols at 100% engineering scale.",
+        "Run the real native solver: the resistor current magnitude is 50 milliamperes.",
+        "Change the actual resistor value from 100 to 200 ohms.",
+        "Run again: the native current magnitude falls to 25 milliamperes.",
+        "Save the real project in the existing local Browser workspace.",
+        "Download the editable native JSON backup with all components and terminal wires.",
+        "Return to the educational landing. Saved projects remain in this browser."
       ],
-      "description": "Draw electrical schematics, wire PLC inputs, and map networks in the studio.",
-      "destination": "https://adigunmultieditor.hephzibahbehulah.com/",
-      "source": "apps/public/assets/product-captures/live/adigunmultieditor.webp",
-      "sourceKind": "capture",
-      "sha256": "ce43f4a3cebbda4e3f7bf943605e9f30e06ef465de4b412ec211d95dc8b0afb4",
-      "relatedBrands": []
+      "description": "Build an editable DC loop, run the native solver, double the resistance and compare 50 mA with 25 mA. Save locally and export the complete project.",
+      "destination": "https://adigunmultieditor.hephzibahbehulah.com/#studio",
+      "source": "https://adigunmultieditor.hephzibahbehulah.com/#studio",
+      "sourceKind": "verified-recording",
+      "sha256": "578c3a3ba21b23680faf9cc07443fcf49d1e07bd0c193bc226e940ba017fd26f",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "sourceCommit": "127360ac0f9035511a626e0422c18af9b89acd85",
+        "steps": [
+          {
+            "start": 0.491,
+            "end": 7.776,
+            "text": "Open the editable native 5-volt, 100-ohm DC example."
+          },
+          {
+            "start": 7.796,
+            "end": 10.028,
+            "text": "Original resistor, source and ground symbols at 100% engineering scale."
+          },
+          {
+            "start": 10.048,
+            "end": 12.652,
+            "text": "Run the real native solver: the resistor current magnitude is 50 milliamperes."
+          },
+          {
+            "start": 12.672,
+            "end": 14.854,
+            "text": "Change the actual resistor value from 100 to 200 ohms."
+          },
+          {
+            "start": 14.874,
+            "end": 17.238,
+            "text": "Run again: the native current magnitude falls to 25 milliamperes."
+          },
+          {
+            "start": 17.258,
+            "end": 19.37,
+            "text": "Save the real project in the existing local Browser workspace."
+          },
+          {
+            "start": 19.39,
+            "end": 21.553,
+            "text": "Download the editable native JSON backup with all components and terminal wires."
+          },
+          {
+            "start": 21.573,
+            "end": 23.28,
+            "text": "Return to the educational landing. Saved projects remain in this browser."
+          }
+        ],
+        "dataScope": "Recorded from the locally served reviewed candidate using the actual native renderer and solver. Browser-local save and editable JSON export; online account sign-in is unavailable."
+      }
     },
     {
       "id": "powergrid-walkthrough",
