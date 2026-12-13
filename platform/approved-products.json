@@ -164,6 +164,16 @@
       "publicChangedAt": "2026-12-06T20:12:02.652Z"
     },
     {
+      "repository": "HephzibahBehulahHQ/adigunpanelmaster",
+      "name": "AdigunPanelMaster",
+      "description": "Native CAD preview. Design editable panels in native CAD, place and rotate components, search placed instances, and save or reopen original project ZIPs. Includes a free motor-sizing lesson. Online accounts, server trials and AI services are unavailable. No industrial electrical rating or certification is claimed.",
+      "division": "Elektroniker",
+      "status": "published",
+      "url": "https://adigunpanelmaster.hephzibahbehulah.com/",
+      "capture": "assets/film-campaigns/panel-native-poster-8da72c4f262c.png",
+      "captureAlt": "Complete actual AdigunPanelMaster native Studio with an editable cabinet and rotated two-pole sample component."
+    },
+    {
       "repository": "HephzibahBehulahHQ/adigunpowerlab",
       "name": "AdigunPowerLab",
       "description": "Local-first engineering workspace for explainable load studies, energy planning, 51 worksheets, estimates and printable bills.",
@@ -213,16 +223,6 @@
       "status": "published",
       "url": "https://adiguntokencalculator.hephzibahbehulah.com/",
       "publicChangedAt": "2026-12-06T19:50:08.286Z"
-    },
-    {
-      "repository": "HephzibahBehulahHQ/adigunpanelmaster",
-      "name": "AdigunPanelMaster",
-      "description": "Native CAD preview. Design editable panels in native CAD, place and rotate components, search placed instances, and save or reopen original project ZIPs. Includes a free motor-sizing lesson. Online accounts, server trials and AI services are unavailable. No industrial electrical rating or certification is claimed.",
-      "division": "Elektroniker",
-      "status": "published",
-      "url": "https://adigunpanelmaster.hephzibahbehulah.com/",
-      "capture": "assets/film-campaigns/panel-native-poster-8da72c4f262c.png",
-      "captureAlt": "Complete actual AdigunPanelMaster native Studio with an editable cabinet and rotated two-pole sample component."
     }
   ]
 }
