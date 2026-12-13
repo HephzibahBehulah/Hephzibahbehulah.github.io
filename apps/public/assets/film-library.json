@@ -1764,21 +1764,60 @@
       "brand": "Trading",
       "kind": "product",
       "status": "available",
-      "src": "/assets/film-campaigns/product-adiguniot-v2.mp4",
-      "poster": "/assets/film-campaigns/product-adiguniot-v2.jpg",
-      "captions": "/assets/film-campaigns/product-adiguniot-v2.en.vtt",
-      "duration": 14,
+      "src": "/assets/film-campaigns/iot-native-076ff12c283c.mp4",
+      "poster": "/assets/film-campaigns/iot-native-a1a03ce991fd.jpg",
+      "captions": "/assets/film-campaigns/iot-native-d2130206166d.en.vtt",
+      "duration": 14.533333,
       "story": [
-        "Connect your next idea.",
-        "Explore projects and collections.",
-        "Find your next engineering project."
+        "Open AdigunIoT Studio from the real landing page.",
+        "In the ideal 6 V circuit, choose 300 ohms and power the circuit.",
+        "The native activity calculates 6 V / 300 ohms = 20 mA.",
+        "Advance to the next test, then restart the experience.",
+        "Search the existing catalogue and open Sensor Sensitivity Desk."
       ],
-      "description": "Browse the AdigunIoT portfolio and open interactive engineering and learning projects.",
-      "destination": "https://adiguniot.hephzibahbehulah.com/",
-      "source": "apps/public/assets/product-captures/live/adiguniot.webp",
-      "sourceKind": "capture",
-      "sha256": "b51eeb0650e4ffd944e52555da3b5ced323b582c4ec4125c7963e56373a4fcb6",
-      "relatedBrands": []
+      "description": "Power an ideal 6 V circuit, choose 300 ohms and observe the native 20 mA result. Restart the activity, then find and open the Sensor Sensitivity Desk.",
+      "destination": "https://adiguniot.hephzibahbehulah.com/#studio",
+      "source": "https://adiguniot.hephzibahbehulah.com/assets/demo/iot-studio-first-circuit.mp4",
+      "sourceKind": "verified-recording",
+      "sha256": "076ff12c283cdccfdbcbd43ff2301bea34ca4547538c5a937d16268f1d5774b4",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "sourceCommit": "a63c2d573a06c5cb4df932eeb9ea963553a4b4ac",
+        "steps": [
+          {
+            "start": 0.0,
+            "end": 1.8,
+            "text": "Open AdigunIoT Studio from the real landing page."
+          },
+          {
+            "start": 1.8,
+            "end": 4.8,
+            "text": "In the ideal 6 V circuit, choose 300 ohms and power the circuit."
+          },
+          {
+            "start": 4.8,
+            "end": 7.0,
+            "text": "The native activity calculates 6 V / 300 ohms = 20 mA."
+          },
+          {
+            "start": 7.0,
+            "end": 10.0,
+            "text": "Advance to the next test, then restart the experience."
+          },
+          {
+            "start": 10.0,
+            "end": 14.533,
+            "text": "Search the existing catalogue and open Sensor Sensitivity Desk."
+          }
+        ],
+        "dataScope": "Existing genuine full native recording from the reviewed candidate: ideal educational circuit and sensor activities, no physical-device claim or customer data. Online account sign-in is unavailable."
+      }
     },
     {
       "id": "product-adigunmultieditor",
