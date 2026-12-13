@@ -22,7 +22,7 @@ test('malformed, multipart and unsafe ranges retain complete representation',asy
  for(const range of ['bytes=-','items=0-2','bytes=0-2,4-6','bytes=999999999999999999999-']){const a=asset();const r=publicVideoRange(new Request(url,{headers:{range}}),a.response);assert.equal(r.status,200);assert.equal(r.headers.get('content-range'),null);assert.deepEqual(new Uint8Array(await r.arrayBuffer()),bytes);}
 });
 test('If-Range requires the current strong validator or unmodified date',async()=>{
- for(const [ifRange,status] of [['"native-version"',206],['"older"',200],['W/"native-version"',200],['Sat, 12 Dec 2026 10:00:00 GMT',206],['Fri, 11 Dec 2026 10:00:00 GMT',200]]){const a=asset();const r=publicVideoRange(new Request(url,{headers:{range:'bytes=0-2','if-range':ifRange}}),a.response);assert.equal(r.status,status);await r.arrayBuffer();}
+ for(const [ifRange,status] of [['"native-version"',206],['"older"',200],['W/"native-version"',200],['Sat, 12 Dec 2026 10:00:00 GMT',206],['Fri, 11 Dec 2026 10:00:00 GMT',200],['Sun, 13 Dec 2026 10:00:00 GMT',200]]){const a=asset();const r=publicVideoRange(new Request(url,{headers:{range:'bytes=0-2','if-range':ifRange}}),a.response);assert.equal(r.status,status);await r.arrayBuffer();}
 });
 test('full GET and HEAD advertise ranges without changing bytes or length',async()=>{
  const a=asset();const r=publicVideoRange(new Request(url),a.response);assert.equal(r.status,200);assert.equal(r.headers.get('content-length'),'20');assert.equal(r.headers.get('accept-ranges'),'bytes');assert.deepEqual(new Uint8Array(await r.arrayBuffer()),bytes);

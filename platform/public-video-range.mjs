@@ -23,7 +23,7 @@ export function publicVideoRange(request, response) {
     const requestedDate = Date.parse(ifRange);
     const modifiedDate = Date.parse(modified || '');
     const matches = ifRange.startsWith('"') ? etag === ifRange && !etag.startsWith('W/') :
-      !ifRange.startsWith('W/') && Number.isFinite(requestedDate) && Number.isFinite(modifiedDate) && modifiedDate <= requestedDate;
+      !ifRange.startsWith('W/') && Number.isFinite(requestedDate) && Number.isFinite(modifiedDate) && modifiedDate === requestedDate;
     if (!matches) return full();
   }
   const match = /^bytes=(\d*)-(\d*)$/.exec(request.headers.get('range').trim());
