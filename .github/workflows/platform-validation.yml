@@ -48,6 +48,10 @@ jobs:
       - name: Dry-run public Worker bundle
         run: npx wrangler deploy --dry-run --outdir /tmp/wrangler-dry
 
+      - name: Reject a superseded main commit before publication
+        if: ${{ github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event_name == 'push') }}
+        run: node platform/public-release-guards.mjs before
+
       - name: Deploy public Worker and assets to Cloudflare
         if: ${{ (github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event_name == 'push')) || startsWith(github.ref, 'refs/tags/deploy-') }}
         run: npx wrangler deploy --var "DEPLOYMENT_TIMESTAMP:${DEPLOYMENT_TIMESTAMP}"
@@ -57,7 +61,9 @@ jobs:
 
       - name: Verify production release and retired engineering routes
         if: ${{ (github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event_name == 'push')) || startsWith(github.ref, 'refs/tags/deploy-') }}
-        run: node platform/verify-admin-deployment.mjs
+        run: |
+          node platform/public-release-guards.mjs after
+          node platform/verify-admin-deployment.mjs
 
       - name: Preserve the production security and upgrade report
         if: ${{ always() && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/deploy-')) }}
