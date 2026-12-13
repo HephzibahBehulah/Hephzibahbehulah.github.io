@@ -94,3 +94,11 @@ test('standalone public preview works only when configured and rejects private a
   assert.equal((await worker.fetch(request(path),env)).status,404,path);
  }
 });
+
+
+test('public campaign range requests stream correct bytes even if the asset binding returns the whole film',async()=>{
+ const data=Uint8Array.from({length:20},(_,i)=>i);let receivedRange;
+ const worker=createPlatform({legacy:{fetch:async request=>{receivedRange=request.headers.get('range');return new Response(data,{headers:{'content-type':'video/mp4','content-length':'20'}});}}});
+ const response=await worker.fetch(new Request('https://'+root+'/assets/film-campaigns/native-film.mp4',{headers:{range:'bytes=5-9'}}),{});
+ assert.equal(receivedRange,'bytes=5-9');assert.equal(response.status,206);assert.equal(response.headers.get('content-range'),'bytes 5-9/20');assert.equal(response.headers.get('content-length'),'5');assert.equal(response.headers.get('accept-ranges'),'bytes');assert.equal(response.headers.get('cache-control'),'private, no-store');assert.deepEqual(new Uint8Array(await response.arrayBuffer()),Uint8Array.from([5,6,7,8,9]));
+});
