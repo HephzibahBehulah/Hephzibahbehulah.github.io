@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {publicVideoRange} from './public-video-range.mjs';
+import {publicVideoRange,publicVideoRequest} from './public-video-range.mjs';
 const url='https://hephzibahbehulah.com/assets/film-campaigns/native-film.mp4';
 const bytes=Uint8Array.from({length:20},(_,i)=>i);
 function asset({length=20,headers={},chunks=[bytes.subarray(0,3),bytes.subarray(3,9),bytes.subarray(9)]}={}) {
@@ -37,4 +37,20 @@ test('truncated representations error instead of fabricating missing bytes',asyn
 });
 test('downstream cancellation stops reading the original asset',async()=>{
  const a=asset();const r=publicVideoRange(new Request(url,{headers:{range:'bytes=5-19'}}),a.response);const reader=r.body.getReader();await reader.read();await reader.cancel();
+});
+
+
+test('known campaign lengths support binding responses without Content-Length',async()=>{
+ const data=bytes, sizes={'/assets/film-campaigns/native-film.mp4':20};
+ const source=()=>new Response(data,{headers:{'content-type':'video/mp4'}});
+ const result=publicVideoRange(new Request(url,{headers:{range:'bytes=5-10'}}),source(),sizes);
+ assert.equal(result.status,206);assert.equal(result.headers.get('content-range'),'bytes 5-10/20');assert.deepEqual(new Uint8Array(await result.arrayBuffer()),data.subarray(5,11));
+ const full=publicVideoRange(new Request(url),source(),sizes);assert.equal(full.headers.get('content-length'),'20');assert.equal(full.headers.get('accept-ranges'),'bytes');assert.deepEqual(new Uint8Array(await full.arrayBuffer()),data);
+});
+test('campaign fetches request identity encoding and preserve range and validators',()=>{
+ const request=new Request(url,{headers:{'accept-encoding':'gzip, br',range:'bytes=2-10','if-range':'"native-version"',cookie:'existing=value'}});
+ const next=publicVideoRequest(request);assert.equal(next.headers.get('accept-encoding'),'identity');for(const name of ['range','if-range','cookie'])assert.equal(next.headers.get(name),request.headers.get(name));
+ const other=new Request('https://hephzibahbehulah.com/films');assert.equal(publicVideoRequest(other),other);
+ const excluded=new Request('https://hephzibahbehulah.com/assets/film-campaigns/product-adigunspice-v2.mp4');assert.equal(publicVideoRequest(excluded),excluded);
+ const original=asset().response;assert.equal(publicVideoRange(excluded,original),original);original.body.cancel();
 });

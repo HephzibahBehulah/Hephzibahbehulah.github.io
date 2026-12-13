@@ -6,6 +6,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const run=(command,args,cwd=root)=>{const result=spawnSync(command,args,{cwd,stdio:'inherit',shell:process.platform==='win32'&&!path.isAbsolute(command)});if(result.error)throw result.error;if(result.status!==0)throw Error(command+' '+args.join(' ')+' failed with status '+result.status);};
 const node=(...args)=>run(process.execPath,args);
 node('platform/check-deployment-contract.mjs');
+node('platform/sync-public-video-sizes.mjs');
 const tests=fs.readdirSync(path.join(root,'platform')).filter(name=>name.endsWith('.test.mjs')).sort().map(name=>path.join('platform',name));
 node('--test',...tests);
 node('platform/check-browser-scripts.mjs');

@@ -1,4 +1,4 @@
-import {publicVideoRange} from './public-video-range.mjs';
+import {publicVideoRange,publicVideoRequest} from './public-video-range.mjs';
 import {publicAuth} from './public-auth.mjs';
 import {publicServiceWorker} from './public-sw.mjs';
 import {assetCacheHeaders} from './cache-policy.mjs';
@@ -84,7 +84,7 @@ export function createPlatform({legacy,cyberAI,publicAIService=publicAI,memberAu
         const landing=new URL(request.url);landing.pathname=route.path;
         legacyRequest=new Request(landing,request);
       }
-      const response=publicVideoRange(legacyRequest,await legacy.fetch(legacyRequest,env,ctx));
+      const response=publicVideoRange(legacyRequest,await legacy.fetch(publicVideoRequest(legacyRequest),env,ctx));
       const headers=assetCacheHeaders(response);headers.set('cache-control','private, no-store');if(visit?.cookie)headers.append('set-cookie',visit.cookie);
       if(headers.get('content-type')?.includes('text/html')){headers.delete('etag');headers.delete('last-modified');headers.delete('content-length');}
       let result=new Response(response.body,{status:response.status,headers});

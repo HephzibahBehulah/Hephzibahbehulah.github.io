@@ -1,19 +1,30 @@
+import {publicVideoSizes} from './public-video-sizes.mjs';
 const campaignVideo = /^\/assets\/film-campaigns\/[^/]+\.mp4$/;
+function matchesCampaign(request) {
+  const url = new URL(request.url);
+  return ['hephzibahbehulah.com', 'www.hephzibahbehulah.com'].includes(url.hostname) &&
+    campaignVideo.test(url.pathname) && !/adigunspice/i.test(url.pathname) && ['GET', 'HEAD'].includes(request.method);
+}
+export function publicVideoRequest(request) {
+  if (!matchesCampaign(request)) return request;
+  const headers = new Headers(request.headers);
+  headers.set('accept-encoding', 'identity');
+  return new Request(request, {headers});
+}
 
 // The asset binding may return a complete representation for a Range request.
 // Keep video seeking usable without buffering the complete film in the Worker.
-export function publicVideoRange(request, response) {
+export function publicVideoRange(request, response, videoSizes = publicVideoSizes) {
   const url = new URL(request.url);
-  if (!['hephzibahbehulah.com', 'www.hephzibahbehulah.com'].includes(url.hostname) ||
-      !campaignVideo.test(url.pathname) || !['GET', 'HEAD'].includes(request.method) ||
+  if (!matchesCampaign(request) ||
       response.status !== 200 || !/^video\/mp4(?:;|$)/i.test(response.headers.get('content-type') || '') ||
       !/^(?:identity)?$/i.test(response.headers.get('content-encoding') || '')) return response;
   const rawLength = response.headers.get('content-length');
-  if (!/^\d+$/.test(rawLength || '')) return response;
-  const total = Number(rawLength);
+  const total = /^\d+$/.test(rawLength || '') ? Number(rawLength) : videoSizes[url.pathname];
   if (!Number.isSafeInteger(total) || total < 1) return response;
   const headers = new Headers(response.headers);
   headers.set('accept-ranges', 'bytes');
+  headers.set('content-length', String(total));
   const full = () => new Response(response.body, {status: response.status, statusText: response.statusText, headers});
   if (request.method !== 'GET' || !request.headers.has('range')) return full();
   const ifRange = request.headers.get('if-range');
