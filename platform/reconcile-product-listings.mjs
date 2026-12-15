@@ -79,14 +79,17 @@ async function findListing(repository) {
       const text=await metadata.text();
       if(text.length>16384)return null;
       const entry=productMetadata(repository, JSON.parse(text));
-      if(!entry||entry.status==='unlisted')return entry;
+      if(!entry){console.warn(`${repository}: invalid public metadata; listing unchanged.`);return null;}
+      if(entry.status==='unlisted')return entry;
       const page=await request(url);
       if(!page.ok||!page.headers.get('content-type')?.includes('text/html'))return null;
       await page.body?.cancel();
       return entry;
     }
+    console.warn(`${repository}: public metadata unavailable (HTTP ${metadata?.status ?? 'request failed'}); listing unchanged.`);
     return null;
-  } catch {
+  } catch (error) {
+    console.warn(`${repository}: public metadata rejected (${error.name}); listing unchanged.`);
     return null;
   }
 }

@@ -178,7 +178,11 @@
     films = filmData.status === 'fulfilled' ? filmData.value.films : [];
     const merged = new Map(catalog.products.map(product => [key(product.name), product]));
     if (approved.status === 'fulfilled') for (const product of approved.value.products || []) {
-      if (product.approvedListing && !merged.has(key(product.name))) merged.set(key(product.name), product);
+      if (product.approvedListing) {
+        const existing = merged.get(key(product.name));
+        merged.set(key(product.name), existing ? { ...existing, name: product.name,
+          desc: product.desc, division: product.division, url: product.url, teaser: false } : product);
+      }
     }
     products = [...merged.values()];
     for (const mission of discovery.missions) {
