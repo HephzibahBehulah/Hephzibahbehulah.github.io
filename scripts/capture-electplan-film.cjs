@@ -2,6 +2,9 @@
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),assert=require('assert');
 (async()=>{
  const base=process.env.ELECTPLAN_CAPTURE_URL||'http://127.0.0.1:8766/';
+ const receipt=await (await fetch(new URL('release.json',base))).json();
+ assert.equal(receipt.source_commit,'e783e0550d60f1c15afba8f65905e40f2946ba8f','serve the pinned product release');
+ assert.equal(receipt.native_archive_sha256,'cd7566b419ca904e0990c7f00eb6e02800837ea6a281aa1d486207897e0d7cf3');
  const output=process.env.ELECTPLAN_CAPTURE_OUTPUT||'/tmp/electplan-film';fs.mkdirSync(output,{recursive:true});
  const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||'/usr/bin/chromium',args:['--no-sandbox','--enable-unsafe-swiftshader']});
  try{

@@ -6,6 +6,9 @@ parser.add_argument('--product-dir',type=Path,required=True)
 args=parser.parse_args()
 r=Path(__file__).resolve().parents[1];c=args.capture;d=json.loads((c/'capture.json').read_text());out=r/'apps/public/assets/film-campaigns'
 probe=lambda p:json.loads(subprocess.check_output(['ffprobe','-v','error','-show_format','-show_streams','-of','json',str(p)]))
+receipt=json.loads((args.product_dir/'dist/release.json').read_text())
+assert receipt['source_commit']=='e783e0550d60f1c15afba8f65905e40f2946ba8f', 'Use the pinned product distribution'
+assert receipt['native_archive_sha256']=='cd7566b419ca904e0990c7f00eb6e02800837ea6a281aa1d486207897e0d7cf3'
 source_duration=float(probe(d['recording'])['format']['duration']);lead=max(0,source_duration-d['duration']);cut_start=d['steps'][6]['start']+5;cut_end=d['steps'][6]['end']-2;removed=cut_end-cut_start
 movie=c/'electplan-native.mp4'
 filters=f'[0:v]trim=start={lead}:end={lead+cut_start},setpts=PTS-STARTPTS[a];[0:v]trim=start={lead+cut_end}:end={lead+d["duration"]},setpts=PTS-STARTPTS[b];[a][b]concat=n=2:v=1:a=0,fps=24,format=yuv420p[v]'
