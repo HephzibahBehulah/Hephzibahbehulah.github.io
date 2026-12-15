@@ -54,7 +54,7 @@
     const filmLink = document.createElement('a');
     filmLink.href = '/films#product-' + product.name.toLowerCase().replace(/[^a-z0-9]/g, '');
     filmLink.textContent = 'Watch product campaign';
-    card.append(filmLink);
+    if (!product.approvedListing) card.append(filmLink);
 
     if (product.name === 'AdigunPowerLab') {
       const experiment = document.createElement('a');
@@ -129,7 +129,10 @@
       for (const product of data.products) {
         if (!product?.approvedListing || typeof product.name !== 'string') continue;
         const key = listingKey(product.name);
-        if (!listings.has(key)) listings.set(key, product);
+        const existing = listings.get(key);
+        // Refresh public editorial fields while preserving authored media and lessons.
+        listings.set(key, existing ? { ...existing, name: product.name, desc: product.desc,
+          division: product.division, url: product.url, teaser: false } : product);
       }
       products = [...listings.values()];
       render();
