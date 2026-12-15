@@ -2454,6 +2454,92 @@
         ],
         "dataScope": "Actual original native cabinet, sample component, rotation, UUID search, original ZIP save/reopen and geometry export. Recording provenance retains its exact historical source. No electrical rating, certification, account, trial or AI result."
       }
+    },
+    {
+      "id": "product-adigunelectplan",
+      "title": "AdigunElectPlan",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/electplan-native-bf7fd50fd169.mp4",
+      "poster": "/assets/film-campaigns/electplan-native-01cbec5caeab.png",
+      "captions": "/assets/film-campaigns/electplan-native-3b7b0c1b89ce.en.vtt",
+      "duration": 51.58,
+      "story": [
+        "One project. Every connection. Explore the real conveyor example.",
+        "Follow the native control-circuit drawing.",
+        "Open the same project’s PLC input and output page.",
+        "Inspect its native bill-of-materials page.",
+        "Move from the drawing pages to the mounting layout.",
+        "Switch the actual cabinet from its mounting plate into 3D.",
+        "Orbit the native cabinet and inspect the same assembly.",
+        "Return home, then reopen Studio: the project stays mounted.",
+        "AdigunElectPlan. Explore the Studio. Built-in example; no live hardware."
+      ],
+      "description": "One project. Every connection. Follow the actual built-in conveyor project from its native drawings into a 3D cabinet.",
+      "destination": "https://adigunelectplan.hephzibahbehulah.com/#studio",
+      "source": "https://adigunelectplan.hephzibahbehulah.com/#studio",
+      "sourceKind": "verified-recording",
+      "sha256": "bf7fd50fd169e8136d47005153df0472563d0116dc0dcb5add02b9888fb282c3",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "sourceCommit": "e783e0550d60f1c15afba8f65905e40f2946ba8f",
+        "steps": [
+          {
+            "start": 0,
+            "end": 3.07,
+            "text": "One project. Every connection. Explore the real conveyor example."
+          },
+          {
+            "start": 3.07,
+            "end": 8.61,
+            "text": "Follow the native control-circuit drawing."
+          },
+          {
+            "start": 8.61,
+            "end": 14.63,
+            "text": "Open the same project’s PLC input and output page."
+          },
+          {
+            "start": 14.63,
+            "end": 19.63,
+            "text": "Inspect its native bill-of-materials page."
+          },
+          {
+            "start": 19.63,
+            "end": 29.93,
+            "text": "Move from the drawing pages to the mounting layout."
+          },
+          {
+            "start": 29.93,
+            "end": 37.32,
+            "text": "Switch the actual cabinet from its mounting plate into 3D."
+          },
+          {
+            "start": 37.32,
+            "end": 44.32,
+            "text": "Orbit the native cabinet and inspect the same assembly."
+          },
+          {
+            "start": 44.32,
+            "end": 48.63,
+            "text": "Return home, then reopen Studio: the project stays mounted."
+          },
+          {
+            "start": 48.63,
+            "end": 51.58,
+            "text": "AdigunElectPlan. Explore the Studio. Built-in example; no live hardware."
+          }
+        ],
+        "recordingEnvironment": "Local replay of the unmodified deployed product distribution; no customer projects, accounts or live hardware.",
+        "dataScope": "Actual packaged native editor: built-in Demo conveyor project, drawing-page navigation, bill-of-materials page, mounting layout, 3D orbit and project persistence through shell navigation. No hardware simulation, manufacturing certification or hosted collaboration claim."
+      }
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."

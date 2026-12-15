@@ -495,6 +495,87 @@
         "Open the second native circuit with R2 = 2 kohm and compare the calculated 3.333 V output.",
         "Export the actual SPICE netlist from the native File menu."
       ]
+    },
+    "adigunelectplan": {
+      "name": "AdigunElectPlan",
+      "missions": [
+        "design",
+        "build"
+      ],
+      "headline": "One project. Every connection.",
+      "pitch": "Follow a real conveyor project from its power and control drawings to the parts report and 3D cabinet.",
+      "skills": [
+        "Electrical drawings",
+        "Project navigation",
+        "3D panel layout"
+      ],
+      "steps": [
+        "Open Studio and choose the built-in Demo conveyor project.",
+        "Explore its control circuit, PLC page and parts report.",
+        "Open Panel layout, choose 3D view and orbit the actual cabinet."
+      ],
+      "locales": {
+        "en": {
+          "headline": "One project. Every connection.",
+          "pitch": "Follow a real conveyor project from its power and control drawings to the parts report and 3D cabinet.",
+          "skills": [
+            "Electrical drawings",
+            "Project navigation",
+            "3D panel layout"
+          ],
+          "steps": [
+            "Open Studio and choose the built-in Demo conveyor project.",
+            "Explore its control circuit, PLC page and parts report.",
+            "Open Panel layout, choose 3D view and orbit the actual cabinet."
+          ],
+          "status": "Open Studio"
+        },
+        "de": {
+          "headline": "Ein Projekt. Jede Verbindung.",
+          "pitch": "Ein echtes Förderbandprojekt erkunden: Stromlaufpläne, Steuerung, Stückliste und 3D-Schaltschrank.",
+          "skills": [
+            "Stromlaufpläne",
+            "Projektnavigation",
+            "3D-Schaltschrankplanung"
+          ],
+          "steps": [
+            "Studio öffnen und das integrierte Beispiel Demo conveyor auswählen.",
+            "Steuerung, SPS-Seite und Stückliste erkunden.",
+            "Panel layout öffnen, die 3D-Ansicht wählen und den Schaltschrank drehen."
+          ],
+          "status": "Studio öffnen"
+        },
+        "yo": {
+          "headline": "Iṣẹ́ kan. Gbogbo ìsopọ̀.",
+          "pitch": "Ṣàwárí iṣẹ́ conveyor gidi láti àwòrán agbára àti ìṣàkóso sí àkójọ ẹ̀yà àti pánẹ́ẹ̀lì 3D.",
+          "skills": [
+            "Àwòrán iná",
+            "Ṣí àwọn ojú ìwé iṣẹ́",
+            "Ètò pánẹ́ẹ̀lì 3D"
+          ],
+          "steps": [
+            "Ṣí Studio, kí o yan àpẹẹrẹ Demo conveyor tó wà nínú rẹ̀.",
+            "Ṣàyẹ̀wò àwòrán ìṣàkóso, ojú ìwé PLC àti àkójọ àwọn ẹ̀yà.",
+            "Ṣí Panel layout, yan ìwòran 3D, kí o sì yí pánẹ́ẹ̀lì náà ká."
+          ],
+          "status": "Ṣí Studio"
+        },
+        "pcm": {
+          "headline": "One project. Every connection.",
+          "pitch": "Follow real conveyor project from di power and control drawings to di parts report and 3D cabinet.",
+          "skills": [
+            "Electrical drawings",
+            "Move through project pages",
+            "3D panel layout"
+          ],
+          "steps": [
+            "Open Studio and choose di built-in Demo conveyor project.",
+            "Check di control circuit, PLC page and parts report.",
+            "Open Panel layout, choose 3D view and turn di real cabinet view."
+          ],
+          "status": "Open Studio"
+        }
+      }
     }
   }
 }

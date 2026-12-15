@@ -1,0 +1,68 @@
+{
+  "sourceRepository": "HephzibahBehulahHQ/AdigunElectPlan",
+  "sourceCommit": "e783e0550d60f1c15afba8f65905e40f2946ba8f",
+  "sourceUrl": "https://adigunelectplan.hephzibahbehulah.com/#studio",
+  "recordingEnvironment": "Local replay of the unmodified deployed product distribution; no customer projects, accounts or live hardware.",
+  "nativeRelease": "OpenECraft 0.1.6",
+  "nativeArchiveSha256": "cd7566b419ca904e0990c7f00eb6e02800837ea6a281aa1d486207897e0d7cf3",
+  "nativeWasmSha256": "0580fff4b225348b5972a88519f9d6cddebcf49abdba8a2f8aa4246cbd73db0a",
+  "sha256": "bf7fd50fd169e8136d47005153df0472563d0116dc0dcb5add02b9888fb282c3",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "duration": 51.58,
+  "steps": [
+    {
+      "start": 0,
+      "end": 3.07,
+      "text": "One project. Every connection. Explore the real conveyor example."
+    },
+    {
+      "start": 3.07,
+      "end": 8.61,
+      "text": "Follow the native control-circuit drawing."
+    },
+    {
+      "start": 8.61,
+      "end": 14.63,
+      "text": "Open the same project\u2019s PLC input and output page."
+    },
+    {
+      "start": 14.63,
+      "end": 19.63,
+      "text": "Inspect its native bill-of-materials page."
+    },
+    {
+      "start": 19.63,
+      "end": 29.93,
+      "text": "Move from the drawing pages to the mounting layout."
+    },
+    {
+      "start": 29.93,
+      "end": 37.32,
+      "text": "Switch the actual cabinet from its mounting plate into 3D."
+    },
+    {
+      "start": 37.32,
+      "end": 44.32,
+      "text": "Orbit the native cabinet and inspect the same assembly."
+    },
+    {
+      "start": 44.32,
+      "end": 48.63,
+      "text": "Return home, then reopen Studio: the project stays mounted."
+    },
+    {
+      "start": 48.63,
+      "end": 51.58,
+      "text": "AdigunElectPlan. Explore the Studio. Built-in example; no live hardware."
+    }
+  ],
+  "files": {
+    "src": "/assets/film-campaigns/electplan-native-bf7fd50fd169.mp4",
+    "poster": "/assets/film-campaigns/electplan-native-01cbec5caeab.png",
+    "captions": "/assets/film-campaigns/electplan-native-3b7b0c1b89ce.en.vtt"
+  },
+  "edit": "Initial loading removed; extended orbit shortened with a jump cut retaining actual start/end poses. No playback speed changes or fabricated controls."
+}
