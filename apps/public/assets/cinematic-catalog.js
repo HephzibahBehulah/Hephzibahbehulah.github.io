@@ -49,7 +49,14 @@
     title.textContent = product.name;
     const description = document.createElement('p');
     description.textContent = product.desc;
-    card.append(title, description);
+    card.append(title);
+    if (product.campaignHeadline) {
+      const headline = document.createElement('p');
+      headline.className = 'catalog-campaign-headline';
+      headline.textContent = product.campaignHeadline;
+      card.append(headline);
+    }
+    card.append(description);
 
     const filmLink = document.createElement('a');
     filmLink.href = '/films#product-' + product.name.toLowerCase().replace(/[^a-z0-9]/g, '');
