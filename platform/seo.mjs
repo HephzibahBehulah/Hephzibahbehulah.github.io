@@ -4,13 +4,13 @@ import {canonicalPublicPath} from '../apps/public/assets/company-routes.mjs';
 
 const MAIN='https://hephzibahbehulah.com';
 const DOMAIN='hephzibahbehulah.com';
-const APP_HOSTS={cyber:'https://cyber.hephzibahbehulah.com'};
+const APP_HOSTS={};
 const escape=value=>String(value).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const text=value=>String(value).replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&(?:nbsp|amp|quot|#39|lt|gt);/g,' ').replace(/\s+/g,' ').trim();
 
 function publicUrl(relative){
  const normalized=relative.replaceAll(path.sep,'/');
- if(normalized.startsWith('_hb/')||/^(?:portfolio|resources)\.html$/i.test(normalized)||/(^|\/)(?:admin|admin-tools|account|member)(?:\.html|\/|$)/i.test(normalized))return null;
+ if(normalized.startsWith('_apps/')||normalized.startsWith('_hb/')||/^(?:portfolio|resources)\.html$/i.test(normalized)||/(^|\/)(?:admin|admin-tools|account|member)(?:\.html|\/|$)/i.test(normalized))return null;
  let host=MAIN,route='/'+normalized;
  for(const [app,origin] of Object.entries(APP_HOSTS))if(normalized.startsWith(`_apps/${app}/`)){
   host=origin;route='/'+normalized.slice(`_apps/${app}/`.length);break;

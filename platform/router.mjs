@@ -5,7 +5,7 @@ import {assetCacheHeaders} from './cache-policy.mjs';
 import publicAI from './public-ai.mjs';
 import {publicPages,canonicalPublicPath} from '../apps/public/assets/company-routes.mjs';
 const ROOT='hephzibahbehulah.com';
-const PUBLIC=new Map([['engineering.'+ROOT,'engineering'],['cyber.'+ROOT,'cyber']]);
+const PUBLIC=new Map([['engineering.'+ROOT,'engineering']]);
 const WORKERS_DEV='hephzibahbehulah-github-io.hephzibah-behulah.workers.dev';
 const MAIN=new Set([ROOT,'www.'+ROOT]);
 const reply=(status,message)=>new Response(message,{status,headers:{'content-type':'text/plain; charset=utf-8','cache-control':'no-store','x-content-type-options':'nosniff'}});

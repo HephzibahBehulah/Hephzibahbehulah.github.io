@@ -78,7 +78,7 @@ test('requested product thumbnails exist, including the released Oscilloscope la
  }
 });
 test('released education products expose real workspaces and verified walkthroughs',()=>{
- const released=new Set(['adigunoscilloscope','adiguncyberspace','adigunmachinelearning','cyberlearning']);
+ const released=new Set(['adigunoscilloscope','adiguncyberspace','adigunmachinelearning']);
  const context={window:{}};vm.runInNewContext(read('apps/public/assets/phase0-public-catalog.js'),context);
  for(const id of released){
   const film=library.films.find(f=>f.id==='product-'+id);assert.equal(film.status,'available');

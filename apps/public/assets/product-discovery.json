@@ -3,27 +3,27 @@
   "missions": [
     {
       "id": "build",
-      "icon": "⚡",
+      "icon": "\u26a1",
       "title": "Build & simulate"
     },
     {
       "id": "design",
-      "icon": "✦",
+      "icon": "\u2726",
       "title": "Create & design"
     },
     {
       "id": "ai",
-      "icon": "⌘",
+      "icon": "\u2318",
       "title": "Explore AI & code"
     },
     {
       "id": "study",
-      "icon": "✝",
+      "icon": "\u271d",
       "title": "Study & reflect"
     },
     {
       "id": "play",
-      "icon": "◈",
+      "icon": "\u25c8",
       "title": "Learn through play"
     }
   ],
@@ -249,25 +249,6 @@
         "Observe the result and try a different approach."
       ]
     },
-    "cyberlearning": {
-      "name": "Cyber Learning",
-      "missions": [
-        "ai",
-        "play"
-      ],
-      "headline": "Build a conclusion you can explain.",
-      "pitch": "Guided cyber learning with three original courses and nine graded checkpoints, plus the existing learning paths.",
-      "skills": [
-        "Evidence interpretation",
-        "Network reasoning",
-        "Defensive web design"
-      ],
-      "steps": [
-        "Open guided checkpoints and choose an original course.",
-        "Answer each question and read the evidence-based feedback.",
-        "Complete the course and continue from saved browser progress."
-      ]
-    },
     "adigunbible": {
       "name": "AdigunBible",
       "missions": [
@@ -402,7 +383,7 @@
         "design",
         "build"
       ],
-      "headline": "Native preview · Plan real panels in millimetres.",
+      "headline": "Native preview \u00b7 Plan real panels in millimetres.",
       "pitch": "Place and rotate native components. Save and reopen original project files, or try the free sizing lesson. Online accounts, server trials and AI services are unavailable.",
       "skills": [
         "Native panel CAD",
@@ -416,7 +397,7 @@
       ],
       "locales": {
         "en": {
-          "headline": "Native preview · Plan real panels in millimetres.",
+          "headline": "Native preview \u00b7 Plan real panels in millimetres.",
           "pitch": "Place and rotate native components. Save and reopen original project files, or try the free sizing lesson. Online accounts, server trials and AI services are unavailable.",
           "skills": [
             "Open native cabinet example",
@@ -431,37 +412,37 @@
           "status": "Native preview"
         },
         "de": {
-          "headline": "Native Vorschau · Schaltschränke in Millimetern planen.",
-          "pitch": "Native Bauteile platzieren und drehen. Originaldateien speichern und öffnen oder die kostenlose Dimensionierung üben. Online-Konten, serverseitige Testzugänge und KI-Dienste sind nicht verfügbar.",
+          "headline": "Native Vorschau \u00b7 Schaltschr\u00e4nke in Millimetern planen.",
+          "pitch": "Native Bauteile platzieren und drehen. Originaldateien speichern und \u00f6ffnen oder die kostenlose Dimensionierung \u00fcben. Online-Konten, serverseitige Testzug\u00e4nge und KI-Dienste sind nicht verf\u00fcgbar.",
           "skills": [
-            "Natives Schaltschrankbeispiel öffnen",
+            "Natives Schaltschrankbeispiel \u00f6ffnen",
             "2-poligen Beispielschalter platzieren",
             "Natives Projekt-ZIP herunterladen"
           ],
           "steps": [
-            "Natives Schaltschrankbeispiel öffnen",
+            "Natives Schaltschrankbeispiel \u00f6ffnen",
             "2-poligen Beispielschalter platzieren",
-            "Natives Projekt-ZIP öffnen"
+            "Natives Projekt-ZIP \u00f6ffnen"
           ],
           "status": "Native Vorschau"
         },
         "yo": {
-          "headline": "Àyẹ̀wò CAD abinibi · Ṣètò pánẹ́ẹ̀lì ní milimita.",
-          "pitch": "Gbé àwọn ẹ̀yà gidi sílẹ̀, kí o sì yí wọn. Fi fáìlì iṣẹ́ pamọ́, tún ṣí i, tàbí dán ẹ̀kọ́ ìṣirò ọ̀fẹ́ wò. Àkọọlẹ̀ orí ayélujára, ìdánwò lórí server àti iṣẹ́ AI kò sí.",
+          "headline": "\u00c0y\u1eb9\u0300w\u00f2 CAD abinibi \u00b7 \u1e62\u00e8t\u00f2 p\u00e1n\u1eb9\u0301\u1eb9\u0300l\u00ec n\u00ed milimita.",
+          "pitch": "Gb\u00e9 \u00e0w\u1ecdn \u1eb9\u0300y\u00e0 gidi s\u00edl\u1eb9\u0300, k\u00ed o s\u00ec y\u00ed w\u1ecdn. Fi f\u00e1\u00ecl\u00ec i\u1e63\u1eb9\u0301 pam\u1ecd\u0301, t\u00fan \u1e63\u00ed i, t\u00e0b\u00ed d\u00e1n \u1eb9\u0300k\u1ecd\u0301 \u00ec\u1e63ir\u00f2 \u1ecd\u0300f\u1eb9\u0301 w\u00f2. \u00c0k\u1ecd\u1ecdl\u1eb9\u0300 or\u00ed ay\u00e9luj\u00e1ra, \u00ecd\u00e1nw\u00f2 l\u00f3r\u00ed server \u00e0ti i\u1e63\u1eb9\u0301 AI k\u00f2 s\u00ed.",
           "skills": [
-            "Ṣí àpẹẹrẹ pánẹ́ẹ̀lì gidi",
-            "Gbé àpẹẹrẹ asopọ̀ onípó méjì sílẹ̀",
-            "Gba ZIP iṣẹ́ CAD gidi"
+            "\u1e62\u00ed \u00e0p\u1eb9\u1eb9r\u1eb9 p\u00e1n\u1eb9\u0301\u1eb9\u0300l\u00ec gidi",
+            "Gb\u00e9 \u00e0p\u1eb9\u1eb9r\u1eb9 asop\u1ecd\u0300 on\u00edp\u00f3 m\u00e9j\u00ec s\u00edl\u1eb9\u0300",
+            "Gba ZIP i\u1e63\u1eb9\u0301 CAD gidi"
           ],
           "steps": [
-            "Ṣí àpẹẹrẹ pánẹ́ẹ̀lì gidi",
-            "Gbé àpẹẹrẹ asopọ̀ onípó méjì sílẹ̀",
-            "Ṣí ZIP iṣẹ́ CAD gidi"
+            "\u1e62\u00ed \u00e0p\u1eb9\u1eb9r\u1eb9 p\u00e1n\u1eb9\u0301\u1eb9\u0300l\u00ec gidi",
+            "Gb\u00e9 \u00e0p\u1eb9\u1eb9r\u1eb9 asop\u1ecd\u0300 on\u00edp\u00f3 m\u00e9j\u00ec s\u00edl\u1eb9\u0300",
+            "\u1e62\u00ed ZIP i\u1e63\u1eb9\u0301 CAD gidi"
           ],
-          "status": "Àyẹ̀wò CAD abinibi"
+          "status": "\u00c0y\u1eb9\u0300w\u00f2 CAD abinibi"
         },
         "pcm": {
-          "headline": "Native preview · Plan real panels for millimetres.",
+          "headline": "Native preview \u00b7 Plan real panels for millimetres.",
           "pitch": "Place and rotate native parts. Save di original project files and open dem again, or try di free sizing lesson. Online account, server trial and AI service no dey available.",
           "skills": [
             "Open di real cabinet example",
@@ -532,33 +513,33 @@
         },
         "de": {
           "headline": "Ein Projekt. Jede Verbindung.",
-          "pitch": "Ein echtes Förderbandprojekt erkunden: Stromlaufpläne, Steuerung, Stückliste und 3D-Schaltschrank.",
+          "pitch": "Ein echtes F\u00f6rderbandprojekt erkunden: Stromlaufpl\u00e4ne, Steuerung, St\u00fcckliste und 3D-Schaltschrank.",
           "skills": [
-            "Stromlaufpläne",
+            "Stromlaufpl\u00e4ne",
             "Projektnavigation",
             "3D-Schaltschrankplanung"
           ],
           "steps": [
-            "Studio öffnen und das integrierte Beispiel Demo conveyor auswählen.",
-            "Steuerung, SPS-Seite und Stückliste erkunden.",
-            "Panel layout öffnen, die 3D-Ansicht wählen und den Schaltschrank drehen."
+            "Studio \u00f6ffnen und das integrierte Beispiel Demo conveyor ausw\u00e4hlen.",
+            "Steuerung, SPS-Seite und St\u00fcckliste erkunden.",
+            "Panel layout \u00f6ffnen, die 3D-Ansicht w\u00e4hlen und den Schaltschrank drehen."
           ],
-          "status": "Studio öffnen"
+          "status": "Studio \u00f6ffnen"
         },
         "yo": {
-          "headline": "Iṣẹ́ kan. Gbogbo ìsopọ̀.",
-          "pitch": "Ṣàwárí iṣẹ́ conveyor gidi láti àwòrán agbára àti ìṣàkóso sí àkójọ ẹ̀yà àti pánẹ́ẹ̀lì 3D.",
+          "headline": "I\u1e63\u1eb9\u0301 kan. Gbogbo \u00ecsop\u1ecd\u0300.",
+          "pitch": "\u1e62\u00e0w\u00e1r\u00ed i\u1e63\u1eb9\u0301 conveyor gidi l\u00e1ti \u00e0w\u00f2r\u00e1n agb\u00e1ra \u00e0ti \u00ec\u1e63\u00e0k\u00f3so s\u00ed \u00e0k\u00f3j\u1ecd \u1eb9\u0300y\u00e0 \u00e0ti p\u00e1n\u1eb9\u0301\u1eb9\u0300l\u00ec 3D.",
           "skills": [
-            "Àwòrán iná",
-            "Ṣí àwọn ojú ìwé iṣẹ́",
-            "Ètò pánẹ́ẹ̀lì 3D"
+            "\u00c0w\u00f2r\u00e1n in\u00e1",
+            "\u1e62\u00ed \u00e0w\u1ecdn oj\u00fa \u00ecw\u00e9 i\u1e63\u1eb9\u0301",
+            "\u00c8t\u00f2 p\u00e1n\u1eb9\u0301\u1eb9\u0300l\u00ec 3D"
           ],
           "steps": [
-            "Ṣí Studio, kí o yan àpẹẹrẹ Demo conveyor tó wà nínú rẹ̀.",
-            "Ṣàyẹ̀wò àwòrán ìṣàkóso, ojú ìwé PLC àti àkójọ àwọn ẹ̀yà.",
-            "Ṣí Panel layout, yan ìwòran 3D, kí o sì yí pánẹ́ẹ̀lì náà ká."
+            "\u1e62\u00ed Studio, k\u00ed o yan \u00e0p\u1eb9\u1eb9r\u1eb9 Demo conveyor t\u00f3 w\u00e0 n\u00edn\u00fa r\u1eb9\u0300.",
+            "\u1e62\u00e0y\u1eb9\u0300w\u00f2 \u00e0w\u00f2r\u00e1n \u00ec\u1e63\u00e0k\u00f3so, oj\u00fa \u00ecw\u00e9 PLC \u00e0ti \u00e0k\u00f3j\u1ecd \u00e0w\u1ecdn \u1eb9\u0300y\u00e0.",
+            "\u1e62\u00ed Panel layout, yan \u00ecw\u00f2ran 3D, k\u00ed o s\u00ec y\u00ed p\u00e1n\u1eb9\u0301\u1eb9\u0300l\u00ec n\u00e1\u00e0 k\u00e1."
           ],
-          "status": "Ṣí Studio"
+          "status": "\u1e62\u00ed Studio"
         },
         "pcm": {
           "headline": "One project. Every connection.",
