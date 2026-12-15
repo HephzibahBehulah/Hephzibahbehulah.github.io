@@ -66,6 +66,15 @@
       "capture": "assets/film-campaigns/drawsheet-native-studio-04350f3f9347.png"
     },
     {
+      "repository": "HephzibahBehulahHQ/adigunelectplan",
+      "name": "AdigunElectPlan",
+      "description": "Explore electrical schematics, built-in parts and examples, and 3D panel layout in the native browser editor. Open and save local project files; independent hosted collaboration services are not configured.",
+      "division": "Elektroniker",
+      "status": "published",
+      "url": "https://adigunelectplan.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-15T19:48:38.468Z"
+    },
+    {
       "repository": "HephzibahBehulahHQ/adigunelectrocad",
       "name": "AdigunElectroCAD",
       "description": "IEC-oriented electrical design workspace with a component library, schematic tools, simulation controls and Adigun BOT.",
