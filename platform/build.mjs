@@ -5,7 +5,7 @@ import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {verifyMainAssets} from './preflight.mjs';
 import {publishArchives} from './app-archives.mjs';
-import {copySharedAssets} from './release-assets.mjs';
+import {copySharedAssets,copyPublicProfileDocuments} from './release-assets.mjs';
 import {stampRelease} from './release-stamp.mjs';
 import {generateSeo} from './seo.mjs';
 import {approvedProducts} from './approved-products.mjs';
@@ -40,6 +40,7 @@ function copy(from,to,{main=false,cyberApp=false,excludeSourceLibrary=false}={})
 }
 copy(root,destination,{main:true});
 copy(path.join(root,'apps/public'),destination);
+copyPublicProfileDocuments(root,destination);
 const approvals=JSON.parse(fs.readFileSync(path.join(root,'platform/approved-products.json'),'utf8'));
 fs.writeFileSync(path.join(destination,'assets/approved-products.json'),JSON.stringify({products:approvedProducts(approvals)}));
 const catalogueContext={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'apps/public/assets/phase0-public-catalog.js'),'utf8'),catalogueContext);

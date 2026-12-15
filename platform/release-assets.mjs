@@ -15,3 +15,16 @@ export function copySharedAssets(root,destination){
  if(!fs.existsSync(favicon))throw Error('Required shared asset is missing: favicon.ico');
  fs.copyFileSync(favicon,path.join(destination,'favicon.ico'));
 }
+
+// Only the two reviewed public career documents may enter the asset release.
+// Keep generic PDF copying disabled so unrelated source documents remain private.
+export function copyPublicProfileDocuments(root,destination){
+ const directory='assets/profile-evidence';
+ for(const name of ['Isaac-Oluwole-Adigun-CV.pdf','Isaac-Oluwole-Adigun-Resume.pdf']){
+  const source=path.join(root,'apps/public',directory,name);
+  const data=fs.readFileSync(source);
+  if(data.subarray(0,5).toString()!=='%PDF-')throw Error('Invalid public profile PDF: '+name);
+  const target=path.join(destination,directory,name);
+  fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,data);
+ }
+}

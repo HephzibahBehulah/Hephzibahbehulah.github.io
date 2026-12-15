@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {copySharedAssets} from './release-assets.mjs';
+import {copySharedAssets,copyPublicProfileDocuments} from './release-assets.mjs';
 
 test('release copies shared JavaScript, CSS, and favicon into the output',()=>{
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'hb-release-'));
@@ -38,4 +38,14 @@ test('release copies shared JavaScript, CSS, and favicon into the output',()=>{
  assert.equal(fs.existsSync(path.join(output,'js','adigun-sidebar.js')),false);
  assert.deepEqual(fs.readFileSync(path.join(output,'favicon.ico')),Buffer.from([0,0,1,0,0,0]));
  fs.rmSync(root,{recursive:true,force:true});
+});
+
+test('public profile release includes only the two reviewed PDFs',()=>{
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'hb-profile-docs-'));
+ try{
+  const source=path.join(root,'apps/public/assets/profile-evidence'),output=path.join(root,'release');fs.mkdirSync(source,{recursive:true});
+  for(const name of ['Isaac-Oluwole-Adigun-CV.pdf','Isaac-Oluwole-Adigun-Resume.pdf','private-original.pdf'])fs.writeFileSync(path.join(source,name),'%PDF-public-fixture');
+  copyPublicProfileDocuments(root,output);
+  assert.deepEqual(fs.readdirSync(path.join(output,'assets/profile-evidence')).sort(),['Isaac-Oluwole-Adigun-CV.pdf','Isaac-Oluwole-Adigun-Resume.pdf']);
+ }finally{fs.rmSync(root,{recursive:true,force:true});}
 });
