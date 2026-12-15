@@ -5,29 +5,21 @@ import os from 'node:os';
 import path from 'node:path';
 import {generateSeo,publicUrl} from './seo.mjs';
 
-test('build adds descriptions, social tags, favicon and LearningResource metadata',()=>{
- const root=fs.mkdtempSync(path.join(os.tmpdir(),'hb-seo-'));
+test('build adds descriptions and learning metadata to corporate pages without hosting migrated apps',()=>{
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'hb-seo-main-'));
  try{
-  fs.mkdirSync(path.join(root,'_apps/cyber'),{recursive:true});
-  fs.writeFileSync(path.join(root,'_apps/cyber/index.html'),'<html><head><title>Cybersecurity Academy</title></head><body><h1>Explore security</h1></body></html>');
-  const urls=generateSeo(root);
-  const html=fs.readFileSync(path.join(root,'_apps/cyber/index.html'),'utf8');
-  assert.match(html,/<meta name="description" content=/);
-  assert.match(html,/<meta property="og:title"/);
-  assert.match(html,/<meta property="og:description"/);
-  assert.match(html,/<link rel="icon" href="https:\/\/hephzibahbehulah\.com\/favicon\.ico">/);
-  assert.match(html,/<meta property="og:url" content="https:\/\/cyber\.hephzibahbehulah\.com\/">/);
-  assert.match(html,/<script type="application\/ld\+json">.*"@type":"LearningResource"/);
-  assert.ok(urls.includes('https://cyber.hephzibahbehulah.com/'));
-  assert.match(fs.readFileSync(path.join(root,'robots.txt'),'utf8'),/Sitemap: https:\/\/hephzibahbehulah\.com\/sitemap\.xml/);
-  assert.match(fs.readFileSync(path.join(root,'_apps/cyber/robots.txt'),'utf8'),/Sitemap: https:\/\/cyber\.hephzibahbehulah\.com\/sitemap\.xml/);
-  assert.match(fs.readFileSync(path.join(root,'_apps/cyber/sitemap.xml'),'utf8'),/<loc>https:\/\/cyber\.hephzibahbehulah\.com\/<\/loc>/);
+  fs.writeFileSync(path.join(root,'learning.html'),'<html><head><title>Learning about our products</title></head><body><h1>Explore practical technology</h1></body></html>');
+  const urls=generateSeo(root),html=fs.readFileSync(path.join(root,'learning.html'),'utf8');
+  assert.match(html,/<meta name="description"/);assert.match(html,/<meta property="og:title"/);assert.match(html,/"@type":"LearningResource"/);
+  assert.ok(urls.includes('https://hephzibahbehulah.com/learning'));
+  assert.equal(fs.existsSync(path.join(root,'_apps/cyber')),false);
+  assert.doesNotMatch(fs.readFileSync(path.join(root,'sitemap.xml'),'utf8'),/cyber\.hephzibahbehulah\.com/);
  }finally{fs.rmSync(root,{recursive:true,force:true});}
 });
 
 test('sitemap omits private pages and uses the public app host routes',()=>{
  assert.equal(publicUrl('admin.html'),null);
- assert.equal(publicUrl('_apps/cyber/index.html'),'https://cyber.hephzibahbehulah.com/');
+ assert.equal(publicUrl('_apps/cyber/index.html'),null);
 });
 
 test('generated sitemap excludes account and administrator entry points',()=>{

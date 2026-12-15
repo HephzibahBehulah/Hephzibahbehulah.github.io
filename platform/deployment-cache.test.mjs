@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import vm from 'node:vm';
 import {createPlatform} from './router.mjs';
 import {publicServiceWorker} from './public-sw.mjs';
-const origin='https://cyber.hephzibahbehulah.com';
-const worker=createPlatform({memberAuth:{gate:async()=>({allowed:true})}});
+const origin='https://hephzibahbehulah.com';
+const worker=createPlatform({legacy:{fetch:(request,env)=>env.ASSETS.fetch(request)},memberAuth:{gate:async()=>({allowed:true})}});
 test('public landing pages ignore validators from an older browser release',async()=>{
  const publicWorker=createPlatform({legacy:{fetch:async request=>{
   assert.equal(request.headers.get('if-none-match'),null);
@@ -19,8 +19,8 @@ test('public landing pages ignore validators from an older browser release',asyn
   assert.equal(await response.text(),'fresh page');
  }
 });
-test('all seven tool routes return uncached HTML and discard stale HTML validators',async()=>{
- for(const path of ['/plc','/electcad','/tools','/breadboard','/electrical','/oscilloscope','/simulator']){
+test('all seven corporate page routes return uncached HTML and discard stale HTML validators',async()=>{
+ for(const path of ['/','/about','/contact','/products','/films','/brands/ai','/brands/trading']){
   const r=await worker.fetch(new Request(origin+path,{headers:{'if-none-match':'old'}}),{ASSETS:{fetch:async req=>{assert.equal(req.headers.has('if-none-match'),false);return new Response('new HTML',{headers:{'content-type':'text/html',etag:'old','cache-control':'public,max-age=99999'}});}}});
   assert.equal(r.status,200);assert.equal(r.headers.get('cache-control'),'private, no-store');assert.equal(r.headers.get('cloudflare-cdn-cache-control'),'no-store');assert.equal(r.headers.has('etag'),false);
  }
@@ -28,17 +28,17 @@ test('all seven tool routes return uncached HTML and discard stale HTML validato
 test('shared and tool assets override an upstream long TTL but retain validators for revalidation',async()=>{
  for(const path of ['/_hb/platform.js','/workspace-shell.js?v=unchanged','/src/ui/site-shell.css','/voltpro-plc/assets/index-old.js']){
   const r=await worker.fetch(new Request(origin+path),{ASSETS:{fetch:async()=>new Response('new code',{headers:{'content-type':'text/javascript',etag:'new','cache-control':'public,max-age=31536000,immutable'}})}});
-  assert.equal(r.headers.get('cache-control'),'no-cache');assert.equal(r.headers.get('etag'),'new');assert.equal(r.headers.get('cloudflare-cdn-cache-control'),'no-store');
+  assert.equal(r.headers.get('cache-control'),path.startsWith('/_hb/')?'no-cache':'private, no-store');assert.equal(r.headers.get('etag'),'new');assert.equal(r.headers.get('cloudflare-cdn-cache-control'),'no-store');
  }
 });
 test('release metadata is public on every public host and cannot be cached',async()=>{
- for(const host of ['engineering.','cyber.','']){
+ for(const host of ['engineering.','']){
   const r=await worker.fetch(new Request('https://'+host+'hephzibahbehulah.com/_hb/release.json'),{ASSETS:{fetch:async()=>Response.json({commitHash:'b'.repeat(40)})}});
   assert.equal((await r.json()).commitHash,'b'.repeat(40));assert.equal(r.headers.get('cache-control'),'no-store');
  }
 });
 test('missing JS stays a real 404 instead of becoming an HTML fallback',async()=>{
- const r=await worker.fetch(new Request(origin+'/missing.js'),{ASSETS:{fetch:async()=>new Response(null,{status:404})}});assert.equal(r.status,404);assert.equal(r.headers.get('cache-control'),'no-cache');
+ const r=await worker.fetch(new Request(origin+'/missing.js'),{ASSETS:{fetch:async()=>new Response(null,{status:404})}});assert.equal(r.status,404);assert.equal(r.headers.get('cache-control'),'private, no-store');
 });
 function harness({fetcher=async()=>new Response('release B'),cacheNames=[]}={}){
  const events={},deleted=[],opened=[],calls=[];

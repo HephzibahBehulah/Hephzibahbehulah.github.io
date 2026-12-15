@@ -43,10 +43,6 @@
     {
       "pattern": "engineering.hephzibahbehulah.com",
       "custom_domain": true
-    },
-    {
-      "pattern": "cyber.hephzibahbehulah.com",
-      "custom_domain": true
     }
   ],
   "secrets": {

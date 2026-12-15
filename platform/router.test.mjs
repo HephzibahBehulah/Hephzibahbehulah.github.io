@@ -6,7 +6,7 @@ import cyberAI from './cyber-ai.mjs';
 import publicAI from './public-ai.mjs';
 const root='hephzibahbehulah.com';
 for(const [host,app]of [['engineering','engineering'],['cyber','cyber']]){
- test(host+' root resolves only its application',()=>{const route=resolveRoute(new URL('https://'+host+'.'+root+'/'));if(app==='engineering')assert.equal(route.kind,'retired');else assert.equal(route.path,'/_apps/'+app+'/index.html');});
+ test(host+' root resolves only its application',()=>{const route=resolveRoute(new URL('https://'+host+'.'+root+'/'));if(app==='engineering')assert.equal(route.kind,'retired');else assert.equal(route.status,404);});
  test(host+' cannot reach admin APIs',()=>assert.equal(resolveRoute(new URL('https://'+host+'.'+root+'/api/admin/agent')).status,404));
  test(host+' cannot reach internal assets',()=>assert.equal(resolveRoute(new URL('https://'+host+'.'+root+'/_apps/engineering/index.html')).status,404));
 }
@@ -23,14 +23,14 @@ test('global Adigun Bot reaches its public AI handler without a member session',
  assert.equal(response.status,200);assert.equal(await response.text(),'bot-ready');assert.equal(called,true);
 });
 test('encoded path traversal is rejected',()=>assert.equal(resolveRoute(new URL('https://cyber.'+root+'/%2e%2e%2fadmin.html')).status,404));
-test('malformed percent escapes are rejected',()=>assert.equal(resolveRoute(new URL('https://cyber.'+root+'/%zz')).status,400));
-test('public static requests do not call private authentication',async()=>{let touched=false;const worker=createPlatform({verifyAdmin:async()=>{touched=true;},legacy:{}});const r=await worker.fetch(new Request('https://cyber.'+root+'/style.css'),{ASSETS:{fetch:async r=>new Response(new URL(r.url).pathname)}});assert.equal(await r.text(),'/_apps/cyber/style.css');assert.equal(touched,false);});
+test('malformed percent escapes are rejected',()=>assert.equal(resolveRoute(new URL('https://'+root+'/%zz')).status,400));
+test('public shared assets do not call private authentication',async()=>{let touched=false;const worker=createPlatform({verifyAdmin:async()=>{touched=true;}});const r=await worker.fetch(new Request('https://'+root+'/_hb/platform.js'),{ASSETS:{fetch:async r=>new Response(new URL(r.url).pathname)}});assert.equal(await r.text(),'/_hb/platform.js');assert.equal(touched,false);});
 test('the public homepage retains its existing content',async()=>{const worker=createPlatform({verifyAdmin:async()=>({ok:true}),legacy:{fetch:async()=>new Response('existing tools')}});assert.equal(await(await worker.fetch(new Request('https://'+root+'/'))).text(),'existing tools');});
 test('authenticated main-domain root explicitly serves its original index with asset HTML handling disabled',async()=>{
  const worker=createPlatform({verifyAdmin:async()=>({ok:true}),legacy:{fetch:async request=>new URL(request.url).pathname==='/index.html'?new Response('<h1>Original platform</h1>',{headers:{'content-type':'text/html'}}):new Response(null,{status:404})}});
  for(const method of ['GET','HEAD']){const response=await worker.fetch(new Request('https://'+root+'/?from=home',{method}),{});assert.equal(response.status,200);assert.equal(response.headers.get('cache-control'),'private, no-store');}
 });
-test('asset POST requests cannot turn into mutations',async()=>{const worker=createPlatform({});assert.equal((await worker.fetch(new Request('https://cyber.'+root+'/style.css',{method:'POST'}),{})).status,405);});
+test('asset POST requests cannot turn into mutations',async()=>{const worker=createPlatform({});assert.equal((await worker.fetch(new Request('https://'+root+'/_hb/platform.css',{method:'POST'}),{})).status,405);});
 test('the retired engineering assistant API returns 404',async()=>{const worker=createPlatform({});for(const path of ['/api/engineering/chat','/api/engineering/health'])assert.equal((await worker.fetch(new Request('https://engineering.'+root+path,{method:'POST'}),{})).status,404);});
 test('tutor does not claim availability without AI binding',async()=>assert.equal((await cyberAI.fetch(new Request('https://cyber.'+root+'/api/cyber/chat',{method:'POST'}),{})).status,503));
 test('tutor rejects foreign origins',async()=>assert.equal((await cyberAI.fetch(new Request('https://cyber.'+root+'/api/cyber/chat',{method:'POST',headers:{origin:'https://example.com'}}),{})).status,403));

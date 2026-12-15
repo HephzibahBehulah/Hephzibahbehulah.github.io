@@ -1,12 +1,4 @@
 {
-  "version": 1,
-  "applications": {
-    "cyber": {
-      "repository": "apps/pentest-source",
-      "commit": "d5201c0847bda78f85918c653fbabb5589d285f3",
-      "url": "https://cyber.hephzibahbehulah.com/releases/d5201c0847bda78f85918c653fbabb5589d285f3.tar",
-      "sha256": "0be4404a89bb9188f46de0ed9854e52a946e1eda3138032783c44707775e1ce4",
-      "bytes": 14372352
-    }
-  }
+  "version": 2,
+  "applications": {}
 }

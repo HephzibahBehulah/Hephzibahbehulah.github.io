@@ -1,4 +1,5 @@
 {
-  "version": 2,
-  "cyber": {"repository":"apps/pentest-source","commit":"d5201c0847bda78f85918c653fbabb5589d285f3"}
+  "version": 3,
+  "applications": {},
+  "note": "Products are independently built. Cyber learning source migrated to HephzibahBehulahHQ/AdigunCyberSpace."
 }
