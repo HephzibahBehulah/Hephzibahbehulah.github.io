@@ -5,6 +5,7 @@ export const mediaCatalog=[
 {id:'football',category:'Football',label:'Football · One-on-one dribbling',src:'/assets/entrance/football.mp4'},
 {id:'nature-bay',category:'Nature',label:'Turquoise bay · Aerial glide',src:'/assets/entrance/nature-bay.mp4'},
 {id:'city-night',category:'City',label:'Night city · Aerial motion',src:'/assets/entrance/city-night.mp4'},
+{id:'energy-city',category:'Animated artwork',label:'Energy City · Animated AI artwork',src:'/assets/entrance/energy-city-artwork.mp4'},
 {id:'five',category:'Cinema',label:'The Five Worlds · Stylized 3D'}
 ];
 export const musicCatalog=[{id:'five-worlds-original',label:'The Five Worlds · Original instrumental',src:'/assets/entrance/five-worlds-score.mp3',license:'Original procedural instrumental composed for this project'},{id:'hip-hop-02',label:'Hip Hop 02 · Lily J',src:'/assets/entrance/instrumental.mp3',license:'Mixkit Stock Music Free License'}];

@@ -1,16 +1,13 @@
-# Original fictional harbor film — storyboard only
+# Energy City — animated AI artwork
 
-Asset: assets/entrance/five-worlds-ai-storyboard.png, generated with OpenAI
-image generation for this project. Fictional European harbor and glowing energy
-tower at sunset; not a photograph of Hamburg, not an already generated movie.
-The real licensed Chicago footage remains the default.
+The original keyframe `assets/entrance/five-worlds-ai-storyboard.png` remains
+unchanged. Generated with OpenAI image generation for this project: fictional
+European harbor, energy tower and sunset gold. It is not a Hamburg photograph.
 
-Proposed image-to-video shot: 12-second wide aerial establishing shot, slow
-forward glide above harbor and parks, preserve skyline geometry and sunset gold,
-subtle moving water and harbor lights, energy tower emits a restrained pulse.
-Keep architecture coherent, no titles, logos, added people, explosions or cuts.
-End on a stable composition suitable for a gentle loop/crossfade. This is an
-original fictional setting; do not imitate a named film or game.
+The 12-second 1920×1080 H.264 composition uses scripted slow camera zoom and
+horizontal drift with a restrained exposure pulse. This is animated AI artwork,
+not photorealistic text-to-video generation or a Runway model output. No paid
+services were used. The existing real Chicago film remains the default.
 
-Pending connected video generation tool and user review. No video generation,
-purchase or production publication is represented by this storyboard.
+Encoding: FFmpeg zoompan at 30fps, crop to 16:9, H.264 CRF24, muted, faststart.
+The original score can be selected independently; music stays off until opted in.
