@@ -1,0 +1,10 @@
+{
+  "errors": [],
+  "film": true,
+  "products": true,
+  "audioOptIn": true,
+  "escapeFocus": true,
+  "backdrop": true,
+  "entry": true,
+  "passed": true
+}
