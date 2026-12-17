@@ -1,0 +1,58 @@
+{
+  "raw": "work/product_wave_two/page@22f6f9022c03ff3cbca5df3c8addafc3.webm",
+  "rawSha256": "fd875ef509abbbe74ad3a91fae367399ffcf9e72f06560bb0fe0fba94660b9ef",
+  "sampleFPS": 5,
+  "frames": [
+    {
+      "time": 15.2,
+      "inputA": false,
+      "inputB": false,
+      "motor": false
+    },
+    {
+      "time": 21.4,
+      "inputA": true,
+      "inputB": false,
+      "motor": true
+    },
+    {
+      "time": 39.6,
+      "inputA": false,
+      "inputB": false,
+      "motor": false
+    },
+    {
+      "time": 52.8,
+      "inputA": false,
+      "inputB": true,
+      "motor": true
+    },
+    {
+      "time": 66.2,
+      "inputA": false,
+      "inputB": false,
+      "motor": false
+    }
+  ],
+  "encodedChecks": [
+    {
+      "time": 9.799999999999999,
+      "inputA": true,
+      "inputB": false,
+      "motor": true
+    },
+    {
+      "time": 14.6,
+      "inputA": false,
+      "inputB": true,
+      "motor": true
+    },
+    {
+      "time": 19.599999999999998,
+      "inputA": false,
+      "inputB": false,
+      "motor": false
+    }
+  ],
+  "encodedPassed": true
+}

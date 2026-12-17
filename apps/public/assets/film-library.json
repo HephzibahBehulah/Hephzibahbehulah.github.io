@@ -2855,6 +2855,189 @@
         ]
       },
       "productId": "product-adigunpowerlab"
+    },
+    {
+      "id": "product-adigunaibible-concordance",
+      "productId": "product-adigunaibible",
+      "title": "Adigun-AiBible · Source-word and phrase concordance",
+      "brand": "Evangelist",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/aibible-native-source-concordance.mp4",
+      "poster": "/assets/film-campaigns/aibible-native-source-concordance.jpg",
+      "captions": "/assets/film-campaigns/aibible-native-source-concordance.en.vtt",
+      "duration": 22.738005,
+      "story": [
+        "Choose the named World English Bible source and Genesis scope.",
+        "The exact-word search finds 11 light occurrences in 8 Genesis verses.",
+        "The consecutive phrase let there be light occurs once in this selected source scope.",
+        "Open actual Genesis 1:3 in the named source. No AI interpretation is generated."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigun-aibible.hephzibahbehulah.com/",
+      "source": "https://adigun-aibible.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "78ca8f4fa30a92e7408d36be7d8e4f88dfb3831a9403f9efdb295247f76da624",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 4.542,
+            "text": "Choose the named World English Bible source and Genesis scope."
+          },
+          {
+            "start": 4.542,
+            "end": 10.959,
+            "text": "The exact-word search finds 11 light occurrences in 8 Genesis verses."
+          },
+          {
+            "start": 10.959,
+            "end": 16.738,
+            "text": "The consecutive phrase let there be light occurs once in this selected source scope."
+          },
+          {
+            "start": 16.738,
+            "end": 22.738,
+            "text": "Open actual Genesis 1:3 in the named source. No AI interpretation is generated."
+          }
+        ]
+      }
+    },
+    {
+      "id": "product-adigungta2027-drawbridge",
+      "productId": "product-adigungta2027",
+      "title": "AdigunGTA2027 · Fictional drawbridge arcade trial",
+      "brand": "Trading",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/gta-drawbridge-native-trial.mp4",
+      "poster": "/assets/film-campaigns/gta-drawbridge-native-trial.jpg",
+      "captions": "/assets/film-campaigns/gta-drawbridge-native-trial.en.vtt",
+      "duration": 28.676009,
+      "story": [
+        "An original fictional drawbridge arcade trial, one of four independent games.",
+        "Start natively, choose the actual high camera and accelerate with the keyboard.",
+        "The approximate arcade model launches from the rising bridge.",
+        "Land and brake with the actual native controls.",
+        "Native parking win. Fictional arcade model, not rigid-body physics or real geography."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigungta2027.hephzibahbehulah.com/",
+      "source": "https://adigungta2027.hephzibahbehulah.com/bridge.html",
+      "sourceKind": "verified-recording",
+      "sha256": "0f7b06ad940ffd00b750cb54a52e14feeb4bdceb15ef7e705f6f9e215273ddac",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 6.209,
+            "text": "An original fictional drawbridge arcade trial, one of four independent games."
+          },
+          {
+            "start": 6.209,
+            "end": 17.402,
+            "text": "Start natively, choose the actual high camera and accelerate with the keyboard."
+          },
+          {
+            "start": 17.402,
+            "end": 21.695,
+            "text": "The approximate arcade model launches from the rising bridge."
+          },
+          {
+            "start": 21.695,
+            "end": 24.175,
+            "text": "Land and brake with the actual native controls."
+          },
+          {
+            "start": 24.175,
+            "end": 28.676,
+            "text": "Native parking win. Fictional arcade model, not rigid-body physics or real geography."
+          }
+        ]
+      }
+    },
+    {
+      "id": "product-adigunsps-structured-text-or",
+      "productId": "product-adigunsps",
+      "title": "AdigunSPs · Authored Boolean ST exercise",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/sps-native-structured-text-or.mp4",
+      "poster": "/assets/film-campaigns/sps-native-structured-text-or.jpg",
+      "captions": "/assets/film-campaigns/sps-native-structured-text-or.en.vtt",
+      "duration": 25.84,
+      "story": [
+        "Author Boolean logic in the educational ST subset.",
+        "Compile and run locally; native limitations remain visible.",
+        "Open the actual local I/O monitor.",
+        "InputA alone turns Motor on via the authored OR expression.",
+        "InputB alone also turns Motor on. No hardware connected.",
+        "Both inputs off turns Motor off. Verify the actual truth table.",
+        "Pause the native educational simulation."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigunsps.hephzibahbehulah.com/",
+      "source": "https://adigunsps.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "dafcad7b590f24634372a0e5b58bde878f427f9b2ad61b5fdb3a9bf1611e9972",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 2.738,
+            "text": "Author Boolean logic in the educational ST subset."
+          },
+          {
+            "start": 2.738,
+            "end": 4.93,
+            "text": "Compile and run locally; native limitations remain visible."
+          },
+          {
+            "start": 4.93,
+            "end": 9.1,
+            "text": "Open the actual local I/O monitor."
+          },
+          {
+            "start": 9.1,
+            "end": 13.9,
+            "text": "InputA alone turns Motor on via the authored OR expression."
+          },
+          {
+            "start": 13.9,
+            "end": 18.9,
+            "text": "InputB alone also turns Motor on. No hardware connected."
+          },
+          {
+            "start": 18.9,
+            "end": 22.7,
+            "text": "Both inputs off turns Motor off. Verify the actual truth table."
+          },
+          {
+            "start": 22.7,
+            "end": 25.84,
+            "text": "Pause the native educational simulation."
+          }
+        ]
+      }
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."

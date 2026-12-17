@@ -1,6 +1,6 @@
 {
   "publishedProducts": 23,
-  "publishedFilms": 46,
+  "publishedFilms": 49,
   "excludedRepositories": [
     "AdigunControl",
     "hallo",
@@ -31,10 +31,24 @@
             "The timer and counter light the cycle-complete output."
           ],
           "sourceKind": "verified-recording"
+        },
+        {
+          "id": "product-adigunsps-structured-text-or",
+          "source": "/assets/film-campaigns/sps-native-structured-text-or.mp4",
+          "story": [
+            "Author Boolean logic in the educational ST subset.",
+            "Compile and run locally; native limitations remain visible.",
+            "Open the actual local I/O monitor.",
+            "InputA alone turns Motor on via the authored OR expression.",
+            "InputB alone also turns Motor on. No hardware connected.",
+            "Both inputs off turns Motor off. Verify the actual truth table.",
+            "Pause the native educational simulation."
+          ],
+          "sourceKind": "verified-recording"
         }
       ],
       "nextCandidate": "Compare documented alternate PLC logic views of one synthetic example; verify supported subset first",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh additional native workflow included; recorded observations/provenance retained"
     },
     {
       "product": "adigunEplanAI",
@@ -178,7 +192,7 @@
         }
       ],
       "nextCandidate": "A different existing worksheet with two input cases and its real formula trail",
-      "nextState": "Additional fresh native waveform/three-phase comparison included in this release"
+      "nextState": "Fresh additional native workflow included; recorded observations/provenance retained"
     },
     {
       "product": "AdigunAiAutoCad",
@@ -274,7 +288,7 @@
         }
       ],
       "nextCandidate": "Compare two synthetic waveform shapes at the same sample rate, with native CSV inspection",
-      "nextState": "Additional fresh native waveform/three-phase comparison included in this release"
+      "nextState": "Fresh additional native workflow included; recorded observations/provenance retained"
     },
     {
       "product": "Adigun FreeDocEditor",
@@ -415,10 +429,21 @@
             "Continue to John 4 while keeping the source reference."
           ],
           "sourceKind": "verified-recording"
+        },
+        {
+          "id": "product-adigunaibible-concordance",
+          "source": "/assets/film-campaigns/aibible-native-source-concordance.mp4",
+          "story": [
+            "Choose the named World English Bible source and Genesis scope.",
+            "The exact-word search finds 11 light occurrences in 8 Genesis verses.",
+            "The consecutive phrase let there be light occurs once in this selected source scope.",
+            "Open actual Genesis 1:3 in the named source. No AI interpretation is generated."
+          ],
+          "sourceKind": "verified-recording"
         }
       ],
       "nextCandidate": "A native concordance/source-study task distinct from the parallel John3/4 reading recording",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh additional native workflow included; recorded observations/provenance retained"
     },
     {
       "product": "AdigunCyberSpace",
@@ -619,10 +644,22 @@
             "Read the chapter contract briefing."
           ],
           "sourceKind": "verified-recording"
+        },
+        {
+          "id": "product-adigungta2027-drawbridge",
+          "source": "/assets/film-campaigns/gta-drawbridge-native-trial.mp4",
+          "story": [
+            "An original fictional drawbridge arcade trial, one of four independent games.",
+            "Start natively, choose the actual high camera and accelerate with the keyboard.",
+            "The approximate arcade model launches from the rising bridge.",
+            "Land and brake with the actual native controls.",
+            "Native parking win. Fictional arcade model, not rigid-body physics or real geography."
+          ],
+          "sourceKind": "verified-recording"
         }
       ],
       "nextCandidate": "A different bounded pilot or standalone scenario, using native controls and truthful observed scope",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh additional native workflow included; recorded observations/provenance retained"
     }
   ],
   "brands": [
@@ -670,10 +707,18 @@
     }
   ],
   "preparedAdditionalBrandFilms": 0,
-  "targetFilmsAfterBatch": 46,
+  "targetFilmsAfterBatch": 49,
   "lastCompletedAdditionalBrandFilms": 4,
   "preparedAdditionalProductFilms": 0,
-  "baselinePublishedFilms": 44,
-  "lastCompletedAdditionalProductFilms": 2,
-  "publicationState": "Release candidate; verify production before claiming this wave live"
+  "baselinePublishedFilms": 46,
+  "lastCompletedAdditionalProductFilms": 3,
+  "publicationState": "Release candidate; verify production before claiming this wave live",
+  "completedFreshAdditionalProducts": [
+    "AdigunOscilloscope",
+    "AdigunPowerLab",
+    "AdigunSPs",
+    "Adigun-AiBible",
+    "AdigunGTA2027"
+  ],
+  "remainingFreshAdditionalProducts": 18
 }

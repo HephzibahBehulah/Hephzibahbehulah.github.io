@@ -1,5 +1,6 @@
 // Generated from published campaign files. Refreshed before release tests.
 export const publicVideoSizes = Object.freeze({
+  "/assets/film-campaigns/aibible-native-source-concordance.mp4": 861705,
   "/assets/film-campaigns/autocad-native-studio.mp4": 1424655,
   "/assets/film-campaigns/brand-ai-native-83bb3239412b.mp4": 527976,
   "/assets/film-campaigns/brand-ai-v2.mp4": 950383,
@@ -22,6 +23,7 @@ export const publicVideoSizes = Object.freeze({
   "/assets/film-campaigns/electrocad-native-studio-dd8589c513dd.mp4": 1966911,
   "/assets/film-campaigns/electronicer-commissioning-048ad6d3a38d.mp4": 479695,
   "/assets/film-campaigns/freedoceditor-native-workflow.mp4": 1165524,
+  "/assets/film-campaigns/gta-drawbridge-native-trial.mp4": 2104364,
   "/assets/film-campaigns/hydrostatic-pressure-50fa2825eaca.mp4": 213208,
   "/assets/film-campaigns/iot-native-076ff12c283c.mp4": 152231,
   "/assets/film-campaigns/lightdesign-native-studio-61230b040b92.mp4": 1006022,
@@ -67,5 +69,6 @@ export const publicVideoSizes = Object.freeze({
   "/assets/film-campaigns/product-cyberlearning-walkthrough-20261206.mp4": 304331,
   "/assets/film-campaigns/simulator-native-studio-18ccb67f96c0.mp4": 1739073,
   "/assets/film-campaigns/spice-native-97a277a847c7.mp4": 577485,
+  "/assets/film-campaigns/sps-native-structured-text-or.mp4": 813065,
   "/assets/film-campaigns/token-count-72805f7887f3.mp4": 282122
 });
