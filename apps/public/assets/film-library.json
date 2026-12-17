@@ -3722,6 +3722,136 @@
           }
         ]
       }
+    },
+    {
+      "id": "product-adigunlightdesign-dmx-patch",
+      "productId": "product-adigunlightdesign",
+      "title": "AdigunLightDesign · Virtual DMX overlap check and remap",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/lightdesign-native-dmx-patch.mp4",
+      "poster": "/assets/film-campaigns/lightdesign-native-dmx-patch.jpg",
+      "captions": "/assets/film-campaigns/lightdesign-native-dmx-patch.en.vtt",
+      "duration": 20.750023,
+      "story": [
+        "Inspect the actual selected LED Strip RGB 9 at Universe 1, start 59. Physical output is disabled.",
+        "Request an overlapping start address of 55 through the real patch controls.",
+        "The native patcher rejects the overlap with LED Strip RGB 8; the stored virtual patch remains at 59.",
+        "Apply a valid start of 63 through the actual controls.",
+        "The rendered virtual monitor now shows channels 63–66. No physical DMX is transmitted.",
+        "Download the real fixture CSV containing the corrected patch."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigunlightdesign.hephzibahbehulah.com/#AdigunStudio",
+      "source": "https://adigunlightdesign.hephzibahbehulah.com/#AdigunStudio",
+      "sourceKind": "verified-recording",
+      "sha256": "c521e237b00c56e84d3cdc0e56be2a7e3284ac43d8fa42a419e35da4ba4bc084",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 2.533,
+            "text": "Inspect the actual selected LED Strip RGB 9 at Universe 1, start 59. Physical output is disabled."
+          },
+          {
+            "start": 2.533,
+            "end": 5.201,
+            "text": "Request an overlapping start address of 55 through the real patch controls."
+          },
+          {
+            "start": 5.201,
+            "end": 10.399,
+            "text": "The native patcher rejects the overlap with LED Strip RGB 8; the stored virtual patch remains at 59."
+          },
+          {
+            "start": 10.399,
+            "end": 13.914,
+            "text": "Apply a valid start of 63 through the actual controls."
+          },
+          {
+            "start": 13.914,
+            "end": 17.745,
+            "text": "The rendered virtual monitor now shows channels 63–66. No physical DMX is transmitted."
+          },
+          {
+            "start": 17.745,
+            "end": 20.75,
+            "text": "Download the real fixture CSV containing the corrected patch."
+          }
+        ]
+      }
+    },
+    {
+      "id": "product-adigunpanelmaster-relay-copy",
+      "productId": "product-adigunpanelmaster",
+      "title": "AdigunPanelMaster · Duplicate and position native relay samples",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/panelmaster-native-relay-copy.mp4",
+      "poster": "/assets/film-campaigns/panelmaster-native-relay-copy.jpg",
+      "captions": "/assets/film-campaigns/panelmaster-native-relay-copy.en.vtt",
+      "duration": 22.343991,
+      "story": [
+        "Open a real native cabinet layout in a fresh browser CAD workspace.",
+        "Place the native 30 by 72 mm relay sample at X −60, Y 0 and give it an original demo name.",
+        "Use native Duplicate: the new copy initially moves 25 mm to the right.",
+        "Independently position the second sample at X 60, Y 0; the first keeps its original coordinates.",
+        "Inspect the actual native 100 percent view. These are mechanical samples, not electrical ratings.",
+        "Download the native geometry JSON and verify both positions and sample dimensions."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigunpanelmaster.hephzibahbehulah.com/#studio",
+      "source": "https://adigunpanelmaster.hephzibahbehulah.com/#studio",
+      "sourceKind": "verified-recording",
+      "sha256": "06a05761041e87473e0a6f891b82d08b551f79f30de31363a8c92ba603d3856f",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 3.9,
+            "text": "Open a real native cabinet layout in a fresh browser CAD workspace."
+          },
+          {
+            "start": 3.9,
+            "end": 8.253,
+            "text": "Place the native 30 by 72 mm relay sample at X −60, Y 0 and give it an original demo name."
+          },
+          {
+            "start": 8.253,
+            "end": 11.56,
+            "text": "Use native Duplicate: the new copy initially moves 25 mm to the right."
+          },
+          {
+            "start": 11.56,
+            "end": 14.726,
+            "text": "Independently position the second sample at X 60, Y 0; the first keeps its original coordinates."
+          },
+          {
+            "start": 14.726,
+            "end": 19.344,
+            "text": "Inspect the actual native 100 percent view. These are mechanical samples, not electrical ratings."
+          },
+          {
+            "start": 19.344,
+            "end": 22.344,
+            "text": "Download the native geometry JSON and verify both positions and sample dimensions."
+          }
+        ]
+      }
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."

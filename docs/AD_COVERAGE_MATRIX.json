@@ -1,6 +1,6 @@
 {
   "publishedProducts": 23,
-  "publishedFilms": 61,
+  "publishedFilms": 63,
   "excludedRepositories": [
     "AdigunControl",
     "hallo",
@@ -115,7 +115,8 @@
         }
       ],
       "nextCandidate": "Author a second lighting cue and inspect its transition rather than replay the intro",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adigunlightdesign-dmx-patch"
     },
     {
       "product": "AdigunCabinLighting",
@@ -545,7 +546,8 @@
         }
       ],
       "nextCandidate": "A second native cabinet edit with different placed sample geometry and saved project verification",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adigunpanelmaster-relay-copy"
     },
     {
       "product": "AdigunMultiEditor",
@@ -719,10 +721,10 @@
     }
   ],
   "preparedAdditionalBrandFilms": 0,
-  "targetFilmsAfterBatch": 61,
+  "targetFilmsAfterBatch": 63,
   "lastCompletedAdditionalBrandFilms": 4,
   "preparedAdditionalProductFilms": 0,
-  "baselinePublishedFilms": 59,
+  "baselinePublishedFilms": 61,
   "lastCompletedAdditionalProductFilms": 2,
   "publicationState": "Release candidate; verify production before claiming this wave live",
   "completedFreshAdditionalProducts": [
@@ -742,7 +744,9 @@
     "AdigunCyberSpace",
     "AdigunDrawSheet",
     "adigunEplanAI",
-    "AdigunSimulator"
+    "AdigunSimulator",
+    "AdigunLightDesign",
+    "AdigunPanelMaster"
   ],
-  "remainingFreshAdditionalProducts": 6
+  "remainingFreshAdditionalProducts": 4
 }

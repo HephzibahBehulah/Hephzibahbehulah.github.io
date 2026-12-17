@@ -1,0 +1,62 @@
+{
+  "films": [
+    {
+      "id": "product-adigunlightdesign-dmx-patch",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 20.750023,
+      "time": 0.298151,
+      "controls": true,
+      "src": "/assets/film-campaigns/lightdesign-native-dmx-patch.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunpanelmaster-relay-copy",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 22.343991,
+      "time": 0.271982,
+      "controls": true,
+      "src": "/assets/film-campaigns/panelmaster-native-relay-copy.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunlightdesign-dmx-patch",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 20.750023,
+      "time": 0.274166,
+      "controls": true,
+      "src": "/assets/film-campaigns/lightdesign-native-dmx-patch.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunpanelmaster-relay-copy",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 22.343991,
+      "time": 0.270213,
+      "controls": true,
+      "src": "/assets/film-campaigns/panelmaster-native-relay-copy.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

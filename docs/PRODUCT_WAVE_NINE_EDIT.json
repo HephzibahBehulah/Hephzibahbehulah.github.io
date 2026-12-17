@@ -1,0 +1,134 @@
+[
+  {
+    "id": "product-adigunlightdesign-dmx-patch",
+    "raw": "work/product_wave_nine/page@ba516f82ed9d4c7aa7a27e26c90a11da.webm",
+    "rawSha256": "6a14bbab56cc5a65b5ad18a399cb530e3655c662a31569fb71b5a6fc9a90ca0c",
+    "rawShots": [
+      {
+        "start": 5.044,
+        "duration": 20.75
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Decoded magenta editorial preroll slate removed from published media",
+    "syncSlateLastFrame": 121,
+    "syncSlateFirstClearSeconds": 4.88,
+    "outputSha256": "c521e237b00c56e84d3cdc0e56be2a7e3284ac43d8fa42a419e35da4ba4bc084",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "20.750023",
+        "size": "1003569"
+      }
+    },
+    "observed": {
+      "fixture": "LED Strip RGB 9",
+      "universe": 1,
+      "initialStart": 59,
+      "overlapRequest": 55,
+      "overlapRejected": true,
+      "originalPatchRetainedAt": 59,
+      "newRequestedStart": 63,
+      "newNativeStart": 63,
+      "virtualChannelRange": [
+        63,
+        66
+      ],
+      "physicalOutput": "disabled",
+      "exportedRow": {
+        "Fixture": "LED Strip RGB 9",
+        "Profile": "generic-led-strip-rgb",
+        "Mode": "rgb-4",
+        "Universe": "1",
+        "Start address": "63",
+        "Footprint": "4"
+      },
+      "download": {
+        "name": "studio-mood-patch.csv",
+        "bytes": 603,
+        "sha256": "9d0eda2bef9742814b1280b52aacd96bf2e9f4274ac721f7963e4d974174cbe3"
+      },
+      "scope": "One native virtual overlap-validation/remap workflow, not a physical DMX transmission, photometric calculation or hardware certification. Fresh default project, no owner files or AI service."
+    }
+  },
+  {
+    "id": "product-adigunpanelmaster-relay-copy",
+    "raw": "work/product_wave_nine/page@fb3826b8b24b470801f547ac51cee613.webm",
+    "rawSha256": "247bab6f92e23ddd6a86a9cc6b53274860185eecd8e0b8c4fe0c3e05a6ef0def",
+    "rawShots": [
+      {
+        "start": 5.097,
+        "duration": 22.344
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Decoded magenta editorial preroll slate removed from published media",
+    "syncSlateLastFrame": 122,
+    "syncSlateFirstClearSeconds": 4.92,
+    "outputSha256": "06a05761041e87473e0a6f891b82d08b551f79f30de31363a8c92ba603d3856f",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "22.343991",
+        "size": "954315"
+      }
+    },
+    "observed": {
+      "part": "Native relay sample",
+      "nativeDuplicateOffsetMillimetres": 25,
+      "placed": [
+        {
+          "id": "Relay",
+          "name": "K-DEMO-A",
+          "x_mm": -60,
+          "y_mm": 0,
+          "width_mm": 30,
+          "height_mm": 72,
+          "rotation_deg": 0
+        },
+        {
+          "id": "Relay",
+          "name": "K-DEMO-B",
+          "x_mm": 60,
+          "y_mm": 0,
+          "width_mm": 30,
+          "height_mm": 72,
+          "rotation_deg": 0
+        }
+      ],
+      "view": "Native 2D fit followed by actual-size view at96 CSS pixels per inch; camera only, geometry unchanged",
+      "download": {
+        "name": "adigunpanelmaster-geometry.json",
+        "bytes": 2092,
+        "sha256": "13f8cfe551538ac508704a9e59ae46160331cf66f3053d3c2aca79873d5732ba"
+      },
+      "scope": "Original synthetic mechanical layout and native sample dimensions only; electrical models are separate. No electrical rating, installed hardware, fabrication approval, persistent-UUID or full3D-model claim. All changes through visible native controls; only runtime readiness was read, no engine command/state injection."
+    }
+  }
+]
