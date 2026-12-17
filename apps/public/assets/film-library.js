@@ -152,7 +152,7 @@
     const film = data.films.find(film => film.id === (aliases[id] || id));
     const inline = film && [...library.querySelectorAll('video[data-film]')].find(video => video.dataset.film === film.id);
     select(data.films.find(item => item.id === data.featured) || data.films[0]);
-    if (inline) inline.scrollIntoView({ block: 'center', behavior: 'instant' });
+    if (inline) inline.scrollIntoView({ block: 'nearest', behavior: 'instant' });
 
   }
   form.addEventListener('submit', event => { event.preventDefault(); if (!data) return; writeURL(); render(); });

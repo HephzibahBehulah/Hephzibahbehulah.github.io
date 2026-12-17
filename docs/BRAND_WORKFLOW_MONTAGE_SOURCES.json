@@ -1,0 +1,119 @@
+{
+  "elektroniker": {
+    "duration": 30,
+    "sources": [
+      {
+        "film": "product-adigunspice",
+        "source": "/assets/film-campaigns/spice-native-97a277a847c7.mp4",
+        "start": 4.2,
+        "duration": 6,
+        "sha256": "97a277a847c7fc7bbbb1b168a926e0345a42a0b84d974fff618b75427477bb47",
+        "caption": "Compare native circuit calculations."
+      },
+      {
+        "film": "product-adigunpanelmaster",
+        "source": "/assets/film-campaigns/panel-native-movie-58c247bb62cb.mp4",
+        "start": 10,
+        "duration": 6,
+        "sha256": "58c247bb62cb7f9251891ea7c2e334b21932f2c3bf5f1089bd2cf6a35a91714c",
+        "caption": "Place and rotate editable panel geometry."
+      },
+      {
+        "film": "product-adigunelectplan",
+        "source": "/assets/film-campaigns/electplan-native-bf7fd50fd169.mp4",
+        "start": 29.93,
+        "duration": 6,
+        "sha256": "bf7fd50fd169e8136d47005153df0472563d0116dc0dcb5add02b9888fb282c3",
+        "caption": "Move the actual mounting project into 3D."
+      },
+      {
+        "film": "product-adigunoscilloscope",
+        "source": "/assets/film-campaigns/product-adigunoscilloscope-studio.mp4",
+        "start": 7,
+        "duration": 6,
+        "sha256": "a0e2af62965cc43366f3e56c1f4ff5f0baa94b22482a875c89660ce25629c544",
+        "caption": "Inspect a synthetic sampling experiment."
+      },
+      {
+        "film": "product-adigunsps",
+        "source": "/assets/film-campaigns/product-adigunsps-demo-4260f367e9.mp4",
+        "start": 23,
+        "duration": 6,
+        "sha256": "b70afef8e07923e77b58492eaefcadea69bcd8b33bc646df29bc9aa79d6f3015",
+        "caption": "Pulse the original PLC example inputs."
+      }
+    ],
+    "output": "apps/public/assets/film-campaigns/brand-elektroniker-workflow-montage.mp4",
+    "sha256": "2df7cb1a2aea57dc03658f1eaf489914d10d5308cd7619b060a9d1bc7fbb65ae"
+  },
+  "ai": {
+    "duration": 24,
+    "sources": [
+      {
+        "film": "product-adiguntokencalculator-pressure",
+        "source": "/assets/film-campaigns/hydrostatic-pressure-50fa2825eaca.mp4",
+        "start": 5.8,
+        "duration": 8,
+        "sha256": "50fa2825eacafffd96642f139382a9925365cd04b957528c45c7d123a7a044fb",
+        "caption": "Compare depth and hydrostatic gauge pressure."
+      },
+      {
+        "film": "product-adiguncyberspace",
+        "source": "/assets/film-campaigns/product-adiguncyberspace-native-studio.mp4",
+        "start": 6,
+        "duration": 8,
+        "sha256": "464033892e5ad6492f34a99ea4de3647cd3d17d8ec1430bd9eb96a9b5d3ecbd8",
+        "caption": "Inspect fictional connection and digest practice."
+      },
+      {
+        "film": "product-adigunmachinelearning",
+        "source": "/assets/film-campaigns/product-adigunmachinelearning-native-studio.mp4",
+        "start": 6,
+        "duration": 8,
+        "sha256": "35112ccff05940ba5618670d7e68255e50d907d4b66f0a5aba93916165a12c7b",
+        "caption": "Compare models against original synthetic observations."
+      }
+    ],
+    "output": "apps/public/assets/film-campaigns/brand-ai-workflow-montage.mp4",
+    "sha256": "50981cf10fb7146d21b08f951e94652a7887b49d527c737975221bf160bfe0c1"
+  },
+  "evangelist": {
+    "duration": 24,
+    "sources": [
+      {
+        "film": "product-adigunbible",
+        "source": "/assets/film-campaigns/product-adigunbible-native-study.mp4",
+        "start": 11,
+        "duration": 6,
+        "sha256": "3d6ec7d344eadb7e77dd6dbfc8e006e041dfd1ecb4b0f97e8eb7d5ee63baa7f1",
+        "caption": "Find a chapter in the native reading workspace."
+      },
+      {
+        "film": "product-adigunaibible",
+        "source": "/assets/film-campaigns/product-adigun-aibible-native-source-study.mp4",
+        "start": 12,
+        "duration": 6,
+        "sha256": "b05cf81070ae1a66613c205945ea7ea3b6865d112cbc03fc4e1a25ee08c8f87d",
+        "caption": "Compare the named source texts in parallel."
+      },
+      {
+        "film": "product-adigunbible",
+        "source": "/assets/film-campaigns/product-adigunbible-native-study.mp4",
+        "start": 17.5,
+        "duration": 6,
+        "sha256": "3d6ec7d344eadb7e77dd6dbfc8e006e041dfd1ecb4b0f97e8eb7d5ee63baa7f1",
+        "caption": "Save a verse and return to it."
+      },
+      {
+        "film": "product-adigunaibible",
+        "source": "/assets/film-campaigns/product-adigun-aibible-native-source-study.mp4",
+        "start": 24.7,
+        "duration": 6,
+        "sha256": "b05cf81070ae1a66613c205945ea7ea3b6865d112cbc03fc4e1a25ee08c8f87d",
+        "caption": "Continue reading while keeping the source reference."
+      }
+    ],
+    "output": "apps/public/assets/film-campaigns/brand-evangelist-workflow-montage.mp4",
+    "sha256": "934eab80731cbc320e3df09f538f994f35fb85acf1de70e38789789633a2bd71"
+  }
+}

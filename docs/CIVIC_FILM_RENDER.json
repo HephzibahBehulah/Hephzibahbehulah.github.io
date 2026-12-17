@@ -1,0 +1,38 @@
+{
+  "original": true,
+  "technique": "Authored stylized realtime3D rendered to video; no model-generated footage or real civic location",
+  "duration": 18,
+  "fps": 24,
+  "frames": 432,
+  "states": [
+    {
+      "time": 0,
+      "camera": [
+        65,
+        46,
+        78
+      ],
+      "finite": true
+    },
+    {
+      "time": 6,
+      "camera": [
+        -38,
+        10,
+        24
+      ],
+      "finite": true
+    },
+    {
+      "time": 12,
+      "camera": [
+        17,
+        44,
+        24
+      ],
+      "finite": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

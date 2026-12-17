@@ -1,0 +1,653 @@
+{
+  "publishedProducts": 23,
+  "publishedFilms": 40,
+  "excludedRepositories": [
+    "AdigunControl",
+    "hallo",
+    "Brand-Rules",
+    "University"
+  ],
+  "pendingProduct": {
+    "name": "AdigunFIFA2027",
+    "publicLaunch": false,
+    "reason": "Own API deployment lacks football-production CLOUDFLARE_API_TOKEN; division unresolved"
+  },
+  "products": [
+    {
+      "product": "AdigunSPs",
+      "brand": "Elektroniker",
+      "launch": "https://adigunsps.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigunsps",
+          "source": "/assets/film-campaigns/product-adigunsps-demo-4260f367e9.mp4",
+          "story": [
+            "Start a new PLC learning project.",
+            "Choose an editable example from the library.",
+            "Open the first control-logic example.",
+            "Run the program in the educational simulator.",
+            "Open I/O and enable InputA.",
+            "Pulse InputB twice to complete the cycle.",
+            "The timer and counter light the cycle-complete output."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "Compare documented alternate PLC logic views of one synthetic example; verify supported subset first",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "adigunEplanAI",
+      "brand": "Elektroniker",
+      "launch": "https://adiguneplanai.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adiguneplanai",
+          "source": "/assets/film-campaigns/product-adiguneplanai-native-project.mp4",
+          "story": [
+            "Start with the native editable indicator circuit template.",
+            "Create an independent editable project from the selected example.",
+            "Select the native indicator sheet to open its actual components and wires.",
+            "Hide the print frame and fit the native wiring diagram for inspection.",
+            "Save the finished native project as an editable local project file."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "Reopen an exported synthetic native drawing in a fresh workspace and inspect persistence",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunSimulator",
+      "brand": "Elektroniker",
+      "launch": "https://adigunsimulator.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigunsimulator",
+          "source": "/assets/film-campaigns/simulator-native-studio-18ccb67f96c0.mp4",
+          "story": [
+            "Open the real native Studio and a reviewed DC voltage-divider example.",
+            "Inspect the same connected circuit in Breadboard, Schematic and PCB previews.",
+            "Change the source to 12 V using the native component properties.",
+            "The analytical DC model gives 8 V output, 4 mA current and 48 mW source power.",
+            "Save the native project and download the complete project file.",
+            "Export the native simulation report. Preview geometry does not itself certify manufacture."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "Create a second synthetic component-value experiment and compare native solved measurements",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunLightDesign",
+      "brand": "Elektroniker",
+      "launch": "https://adigunlightdesign.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigunlightdesign",
+          "source": "/assets/film-campaigns/lightdesign-native-studio-61230b040b92.mp4",
+          "story": [
+            "Open the genuine native Studio and its editable Studio Mood room.",
+            "Select the actual RGB strip and reduce its dimmer from 255 to 128.",
+            "The native virtual DMX monitor reports channel 59 at 128; physical output remains disabled.",
+            "Play the real three-cue timeline and inspect its advancing virtual channel output.",
+            "Stop playback, then save the complete editable native project locally.",
+            "Export the native project JSON, fixture patch CSV and cue timing CSV."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "Author a second lighting cue and inspect its transition rather than replay the intro",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunCabinLighting",
+      "brand": "Elektroniker",
+      "launch": "https://adiguncabinlighting.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adiguncabinlighting",
+          "source": "/assets/film-campaigns/product-adiguncabinlighting-demo-63f9559000.mp4",
+          "story": [
+            "Create a cabin lighting project.",
+            "Start with the Sunrise lighting scene.",
+            "Select the central ceiling lighting zone.",
+            "Set the red channel to 65 percent.",
+            "Apply the change to the simulated cabin.",
+            "Save your scene for the next design session."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "Design a separately named synthetic cabin scene and verify its local export/reopen path",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunElectroCAD",
+      "brand": "Elektroniker",
+      "launch": "https://adigunelectrocad.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigunelectrocad",
+          "source": "/assets/film-campaigns/electrocad-native-studio-dd8589c513dd.mp4",
+          "story": [
+            "Open the actual Siemens DOL starter template in the native Studio.",
+            "Inspect the complete editable circuit and its individually connected terminals.",
+            "Operate the real START input through native runtime properties.",
+            "The connected nominal motor model reports 1470 rpm and 7.5 kW.",
+            "Pause retains runtime state; Stop restores the original design.",
+            "Save the native project and export its complete editable JSON document.",
+            "Export the actual native schematic SVG. This is a nominal educational model."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "Construct a small fresh synthetic control circuit, rather than reopen the starter template",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunPowerLab",
+      "brand": "Elektroniker",
+      "launch": "https://adigunpowerlab.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigunpowerlab",
+          "source": "/assets/film-campaigns/product-adigunpowerlab-native-studio.mp4",
+          "story": [
+            "Open the existing PowerLab Studio.",
+            "Engineering Toolbox: find the native T01 Ohm’s law worksheet.",
+            "Enter 230 volts and 23 ohms, then calculate.",
+            "The native worksheet calculates 10 amperes.",
+            "Double the resistance to 46 ohms at the same voltage.",
+            "The calculated current falls to 5 amperes.",
+            "Export the real worksheet inputs and calculated results as JSON.",
+            "Return to the free educational landing."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "A different existing worksheet with two input cases and its real formula trail",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunAiAutoCad",
+      "brand": "Elektroniker",
+      "launch": "https://adigunaiautocad.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigunaiautocad",
+          "source": "/assets/film-campaigns/autocad-native-studio.mp4",
+          "story": [
+            "Open the real S7-1200 loopback drawing in the native CAD Studio.",
+            "Select the existing A2 digital input module.",
+            "Move the module one step: the attached electrical wire follows its terminal.",
+            "Save the editable native project, including the moved component and wire attachments.",
+            "Export the PLC I/O CSV calculated from the actual connected project.",
+            "Return to the educational overview. The source example is unchanged."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "Inspect and edit a different authored example sheet while preserving the original example",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunTokenCalculator",
+      "brand": "AI",
+      "launch": "https://adiguntokencalculator.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adiguntokencalculator",
+          "source": "/assets/film-campaigns/product-adiguntokencalculator-demo-ea4aa25801.mp4",
+          "story": [
+            "Count your prompt before you use it.",
+            "Enter the text you want to measure.",
+            "Choose a tokenizer, then calculate.",
+            "See the token count and the text breakdown.",
+            "Clear the input and start your next calculation."
+          ],
+          "sourceKind": "verified-recording"
+        },
+        {
+          "id": "product-adiguntokencalculator-tokens",
+          "source": "/assets/film-campaigns/token-count-72805f7887f3.mp4",
+          "story": [
+            "Start a token calculation.",
+            "Write the text you want to measure.",
+            "Select o200k_base and calculate locally.",
+            "Read the count and copy the token IDs."
+          ],
+          "sourceKind": "verified-recording"
+        },
+        {
+          "id": "product-adiguntokencalculator-pressure",
+          "source": "/assets/film-campaigns/hydrostatic-pressure-50fa2825eaca.mp4",
+          "story": [
+            "Find the hydrostatic pressure calculator.",
+            "Use water at a depth of ten metres.",
+            "Double the depth and compare gauge pressure."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "A different existing calculator from the verified library, with two meaningful input cases",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunOscilloscope",
+      "brand": "Elektroniker",
+      "launch": "https://adigunoscilloscope.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigunoscilloscope",
+          "source": "/assets/film-campaigns/product-adigunoscilloscope-studio.mp4",
+          "story": [
+            "A synthetic signal lab: the full Studio stays on one screen.",
+            "Change the generated signal to 2,000 Hz and inspect the sampled trace.",
+            "Change the timebase without changing the source frequency.",
+            "Aliasing: a 500 Hz source sampled at 800 S/s appears near 300 Hz.",
+            "Restore the 1 kHz experiment. Open Tools and download the actual sample CSV."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "Compare two synthetic waveform shapes at the same sample rate, with native CSV inspection",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "Adigun FreeDocEditor",
+      "brand": "Trading",
+      "launch": "https://adigunfreedoceditor.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigunfreedoceditor",
+          "source": "/assets/film-campaigns/freedoceditor-native-workflow.mp4",
+          "story": [
+            "The real AdigunFreeDocEditor Studio uses the existing native account guest lease.",
+            "Open a real DOCX file: editable paragraphs, images, tables and lists.",
+            "Type in the native Docs editor, then undo and redo the edit.",
+            "Choose German navigation and a dark interface; the document content stays unchanged.",
+            "Search the real native controls, focus Save and open the actual account flow.",
+            "Export an actual DOCX file for independent inspection.",
+            "Reopen the exported DOCX and verify the edited text.",
+            "Calculate a budget in native Sheets: 120 plus 80 equals 200.",
+            "Change the first value to 150: the SUM formula recalculates to 230.",
+            "Download a real XLSX budget workbook and return to the retained Docs tab.",
+            "Return to the public learning landing while retaining the open document.",
+            "Re-enter Studio: the edited document remains open."
+          ],
+          "sourceKind": "verified-recording"
+        },
+        {
+          "id": "product-adigunfreedoceditor-engineering-note",
+          "source": "/assets/film-campaigns/product-adigunfreedoceditor-engineering-note-5c809304295c.mp4",
+          "story": [
+            "Open the Studio. Start a four-minute guest session.",
+            "Create a blank document.",
+            "Write a synthetic engineering note.",
+            "Format the note with the native font controls.",
+            "Export the finished note as a Word document.",
+            "Your file is downloaded. Keep working in the Studio."
+          ],
+          "sourceKind": "verified-recording"
+        },
+        {
+          "id": "product-adigunfreedoceditor-load-workbook",
+          "source": "/assets/film-campaigns/product-adigunfreedoceditor-load-workbook-c17d9197d480.mp4",
+          "story": [
+            "Open the Studio. Start a four-minute guest session.",
+            "Create a blank spreadsheet.",
+            "Enter two synthetic electrical loads.",
+            "Calculate the total with a real spreadsheet formula.",
+            "Export the calculated workbook as an Excel file.",
+            "Your file is downloaded. Keep working in the Studio."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "A fresh synthetic Word/PDF editing task distinct from the engineering-note/workbook recordings",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "Adigun GamesBank",
+      "brand": "Trading",
+      "launch": "https://adigungamesbank.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigungamesbank",
+          "source": "/assets/film-campaigns/market-duel-session-0f6ce79be533.mp4",
+          "story": [
+            "Play. Think. Build. Find your next challenge.",
+            "Find Market Duel in the game library.",
+            "Open a fictional market. Practise without real money.",
+            "Buy 10 fictional shares and inspect the filled order.",
+            "Advance the simulated days and watch your portfolio change.",
+            "Day 30 closed. Compare the actual final portfolios.",
+            "Try it at adigungamesbank.hephzibahbehulah.com"
+          ],
+          "sourceKind": "verified-recording"
+        },
+        {
+          "id": "product-adigungamesbank-circuit-commissioning",
+          "source": "/assets/film-campaigns/electronicer-commissioning-048ad6d3a38d.mp4",
+          "story": [
+            "Play. Think. Build. Find your next challenge.",
+            "Find Electronicer in the game library.",
+            "Connect R1 and R2 through the real circuit controls.",
+            "Switch on the supply and read the measured current.",
+            "15.000 mA. The live readings confirm your circuit.",
+            "Level 1 commissioned. Continue to your next challenge.",
+            "Try it at adigungamesbank.hephzibahbehulah.com"
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "A different original standalone scenario with real controls and an honestly observed result",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunBible",
+      "brand": "Evangelist",
+      "launch": "https://adigunbible.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigunbible",
+          "source": "/assets/film-campaigns/product-adigunbible-native-study.mp4",
+          "story": [
+            "Open your reading Studio.",
+            "Ask Adigun BOT to find a chapter.",
+            "Save a verse you want to keep.",
+            "Return to your saved verse."
+          ],
+          "sourceKind": "verified-recording"
+        },
+        {
+          "id": "product-adigunbible-portrait",
+          "source": "/assets/film-campaigns/product-adigunbible-native-study-portrait.mp4",
+          "story": [
+            "Open your reading Studio.",
+            "Choose a book and chapter on your phone.",
+            "Make the reading size comfortable.",
+            "Save a verse you want to keep.",
+            "Return to your saved verse."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "A different native book/chapter navigation and deliberate reading preference task",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "Adigun-AiBible",
+      "brand": "Evangelist",
+      "launch": "https://adigun-aibible.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigunaibible",
+          "source": "/assets/film-campaigns/product-adigun-aibible-native-source-study.mp4",
+          "story": [
+            "Read John 3 in the named World English Bible source.",
+            "Choose Adigun Edition. Read its own named verse text.",
+            "Return to the World English Bible source edition.",
+            "Open Parallel versions to compare both named source texts.",
+            "Continue to John 4 while keeping the source reference."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "A native concordance/source-study task distinct from the parallel John3/4 reading recording",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunCyberSpace",
+      "brand": "AI",
+      "launch": "https://adiguncyberspace.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adiguncyberspace",
+          "source": "/assets/film-campaigns/product-adiguncyberspace-native-studio.mp4",
+          "story": [
+            "Open the real CyberSpace practice studio.",
+            "Switch identities: denied requests reveal no private note.",
+            "Change DNS conditions and inspect the first failed connection layer.",
+            "Edit the fictional fixture and compare its real SHA-256 digest."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "The original practice lab not featured in the identity/DNS/hash first film, using fictional fixtures",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunMachineLearning",
+      "brand": "AI",
+      "launch": "https://adigunmachinelearning.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigunmachinelearning",
+          "source": "/assets/film-campaigns/product-adigunmachinelearning-native-studio.mp4",
+          "story": [
+            "Choose curved synthetic observations with zero added noise.",
+            "Fit a linear model using training rows.",
+            "Refit with a quadratic model and compare held-out performance.",
+            "Inspect the test metrics and the remaining residuals in the native studio."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "Compare documented synthetic noise cases with the same model and inspect held-out results",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunDrawSheet",
+      "brand": "Trading",
+      "launch": "https://adigundrawsheet.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigundrawsheet",
+          "source": "/assets/film-campaigns/drawsheet-native-workflow.mp4",
+          "story": [
+            "Follow an API request, then open the actual editable architecture.",
+            "The native Studio contains four editable shapes and three real connectors.",
+            "Drag the API gateway: its attached connectors follow the real shape.",
+            "Edit the service label, then undo and redo the real edit.",
+            "Choose German and dark appearance; diagram content remains unchanged.",
+            "Save the real diagram in this browser using the native command search.",
+            "Download actual native JSON, draw.io XML and SVG files.",
+            "This local-first editor has no online sign-in; local continuation is real.",
+            "Return to the learning page, then resume the same native diagram.",
+            "Reload and reopen the saved diagram from actual browser storage."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "Build a second small synthetic diagram with real connection editing and native export",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunPanelMaster",
+      "brand": "Elektroniker",
+      "launch": "https://adigunpanelmaster.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigunpanelmaster",
+          "source": "/assets/film-campaigns/panel-native-movie-58c247bb62cb.mp4",
+          "story": [
+            "Design an editable electrical panel.",
+            "Open the real Studio and load the native cabinet.",
+            "Place a real two-pole sample breaker and rotate it 90°.",
+            "Fit the original native camera; geometry stays in millimetres.",
+            "Search the placed instance and inspect original native properties.",
+            "Download the original native project ZIP with persistent identities.",
+            "Visit the landing page and return: the same work remains.",
+            "Reopen the downloaded ZIP in a fresh native Studio.",
+            "Native geometry and persistent identities match exactly.",
+            "Export actual geometry JSON. Physical sample only; no electrical rating."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "A second native cabinet edit with different placed sample geometry and saved project verification",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunMultiEditor",
+      "brand": "Elektroniker",
+      "launch": "https://adigunmultieditor.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigunmultieditor",
+          "source": "/assets/film-campaigns/multieditor-native-studio.mp4",
+          "story": [
+            "Open the editable native 5-volt, 100-ohm DC example.",
+            "Original resistor, source and ground symbols at 100% engineering scale.",
+            "Run the real native solver: the resistor current magnitude is 50 milliamperes.",
+            "Change the actual resistor value from 100 to 200 ohms.",
+            "Run again: the native current magnitude falls to 25 milliamperes.",
+            "Save the real project in the existing local Browser workspace.",
+            "Download the editable native JSON backup with all components and terminal wires.",
+            "Return to the educational landing. Saved projects remain in this browser."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "A different actual editor surface with a synthetic document and native local save",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunIoT",
+      "brand": "Trading",
+      "launch": "https://adiguniot.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adiguniot",
+          "source": "/assets/film-campaigns/iot-native-076ff12c283c.mp4",
+          "story": [
+            "Open AdigunIoT Studio from the real landing page.",
+            "In the ideal 6 V circuit, choose 300 ohms and power the circuit.",
+            "The native activity calculates 6 V / 300 ohms = 20 mA.",
+            "Advance to the next test, then restart the experience.",
+            "Search the existing catalogue and open Sensor Sensitivity Desk."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "A different verified educational desk, with original synthetic inputs and native observed output",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunSpice",
+      "brand": "Elektroniker",
+      "launch": "https://adigunspice.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigunspice",
+          "source": "/assets/film-campaigns/spice-native-97a277a847c7.mp4",
+          "story": [
+            "Use the real Adigun Spice Studio to compare two 5 V divider circuits.",
+            "Open the native circuit file: R1 = 1 kohm and R2 = 1 kohm.",
+            "Run the native operating-point analysis: V OUT = 2.5 V.",
+            "Open the second circuit file with R2 = 2 kohm; keep R1 = 1 kohm.",
+            "Solve again: V OUT = 3.333 V. Compare the result before building hardware.",
+            "Download the actual SPICE netlist to inspect or reuse the circuit."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "A different supported native netlist experiment, with actual solved output and export",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunElectPlan",
+      "brand": "Elektroniker",
+      "launch": "https://adigunelectplan.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigunelectplan",
+          "source": "/assets/film-campaigns/electplan-native-bf7fd50fd169.mp4",
+          "story": [
+            "One project. Every connection. Explore the real conveyor example.",
+            "Follow the native control-circuit drawing.",
+            "Open the same project’s PLC input and output page.",
+            "Inspect its native bill-of-materials page.",
+            "Move from the drawing pages to the mounting layout.",
+            "Switch the actual cabinet from its mounting plate into 3D.",
+            "Orbit the native cabinet and inspect the same assembly.",
+            "Return home, then reopen Studio: the project stays mounted.",
+            "AdigunElectPlan. Explore the Studio. Built-in example; no live hardware."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "Inspect the existing project BOM and I/O relationships in a separate focused native walkthrough",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    },
+    {
+      "product": "AdigunGTA2027",
+      "brand": "Trading",
+      "launch": "https://adigungta2027.hephzibahbehulah.com/",
+      "existingFilms": [
+        {
+          "id": "product-adigungta2027",
+          "source": "/assets/film-campaigns/product-adigungta2027-hamburg-native.mp4",
+          "story": [
+            "Open the original browser console.",
+            "Enter the bounded native Hamburg chapter.",
+            "Explore vehicle and on-foot controls.",
+            "Read the chapter contract briefing."
+          ],
+          "sourceKind": "verified-recording"
+        }
+      ],
+      "nextCandidate": "A different bounded pilot or standalone scenario, using native controls and truthful observed scope",
+      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+    }
+  ],
+  "brands": [
+    {
+      "brand": "Elektroniker",
+      "products": 13,
+      "existingFilms": [
+        "brand-elektroniker",
+        "brand-elektroniker-neutral-experiment"
+      ],
+      "nextState": "Prepared and browser-tested; awaiting this batch publication"
+    },
+    {
+      "brand": "Trading",
+      "products": 5,
+      "existingFilms": [
+        "brand-trading",
+        "brand-trading-five-products"
+      ],
+      "nextState": "Five-product native montage published in PR254"
+    },
+    {
+      "brand": "AI",
+      "products": 3,
+      "existingFilms": [
+        "brand-ai"
+      ],
+      "nextState": "Prepared and browser-tested; awaiting this batch publication"
+    },
+    {
+      "brand": "Evangelist",
+      "products": 2,
+      "existingFilms": [
+        "brand-evangelist"
+      ],
+      "nextState": "Prepared and browser-tested; awaiting this batch publication"
+    },
+    {
+      "brand": "Politics",
+      "products": 0,
+      "existingFilms": [
+        "brand-politics"
+      ],
+      "nextState": "Prepared and browser-tested; awaiting this batch publication"
+    }
+  ],
+  "preparedAdditionalBrandFilms": 4,
+  "targetFilmsAfterBatch": 44
+}

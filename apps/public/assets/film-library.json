@@ -2560,6 +2560,201 @@
       "destination": "/brands/trading",
       "sourceKind": "verified-recording-montage",
       "sha256": "3d9f3e80a9f81a879932516ae6db20c359df3613183057b104d0c64e2fb32ddf"
+    },
+    {
+      "id": "brand-elektroniker-workflow-montage",
+      "title": "Elektroniker · Native workflow collection",
+      "brand": "Elektroniker",
+      "kind": "brand",
+      "status": "available",
+      "src": "/assets/film-campaigns/brand-elektroniker-workflow-montage.mp4",
+      "poster": "/assets/film-campaigns/brand-elektroniker-workflow-montage.jpg",
+      "captions": "/assets/film-campaigns/brand-elektroniker-workflow-montage.en.vtt",
+      "duration": 30,
+      "story": [
+        "Compare native circuit calculations.",
+        "Place and rotate editable panel geometry.",
+        "Move the actual mounting project into 3D.",
+        "Inspect a synthetic sampling experiment.",
+        "Pulse the original PLC example inputs."
+      ],
+      "description": "An original full-viewport edit of verified native company-workspace recordings. Original speed; no staged results or private owner data.",
+      "destination": "/brands/elektroniker",
+      "source": "docs/BRAND_WORKFLOW_MONTAGE_SOURCES.json",
+      "sourceKind": "verified-recording-montage",
+      "sha256": "2df7cb1a2aea57dc03658f1eaf489914d10d5308cd7619b060a9d1bc7fbb65ae",
+      "demonstration": {
+        "completed": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "visibleCursor": true,
+        "sourceFilms": [
+          "product-adigunspice",
+          "product-adigunpanelmaster",
+          "product-adigunelectplan",
+          "product-adigunoscilloscope",
+          "product-adigunsps"
+        ],
+        "steps": [
+          {
+            "start": 0,
+            "end": 6,
+            "text": "Compare native circuit calculations."
+          },
+          {
+            "start": 6,
+            "end": 12,
+            "text": "Place and rotate editable panel geometry."
+          },
+          {
+            "start": 12,
+            "end": 18,
+            "text": "Move the actual mounting project into 3D."
+          },
+          {
+            "start": 18,
+            "end": 24,
+            "text": "Inspect a synthetic sampling experiment."
+          },
+          {
+            "start": 24,
+            "end": 30,
+            "text": "Pulse the original PLC example inputs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "brand-ai-workflow-montage",
+      "title": "AI · Native workflow collection",
+      "brand": "AI",
+      "kind": "brand",
+      "status": "available",
+      "src": "/assets/film-campaigns/brand-ai-workflow-montage.mp4",
+      "poster": "/assets/film-campaigns/brand-ai-workflow-montage.jpg",
+      "captions": "/assets/film-campaigns/brand-ai-workflow-montage.en.vtt",
+      "duration": 24,
+      "story": [
+        "Compare depth and hydrostatic gauge pressure.",
+        "Inspect fictional connection and digest practice.",
+        "Compare models against original synthetic observations."
+      ],
+      "description": "An original full-viewport edit of verified native company-workspace recordings. Original speed; no staged results or private owner data.",
+      "destination": "/brands/ai",
+      "source": "docs/BRAND_WORKFLOW_MONTAGE_SOURCES.json",
+      "sourceKind": "verified-recording-montage",
+      "sha256": "50981cf10fb7146d21b08f951e94652a7887b49d527c737975221bf160bfe0c1",
+      "demonstration": {
+        "completed": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "visibleCursor": true,
+        "sourceFilms": [
+          "product-adiguntokencalculator-pressure",
+          "product-adiguncyberspace",
+          "product-adigunmachinelearning"
+        ],
+        "steps": [
+          {
+            "start": 0,
+            "end": 8,
+            "text": "Compare depth and hydrostatic gauge pressure."
+          },
+          {
+            "start": 8,
+            "end": 16,
+            "text": "Inspect fictional connection and digest practice."
+          },
+          {
+            "start": 16,
+            "end": 24,
+            "text": "Compare models against original synthetic observations."
+          }
+        ]
+      }
+    },
+    {
+      "id": "brand-evangelist-workflow-montage",
+      "title": "Evangelist · Native workflow collection",
+      "brand": "Evangelist",
+      "kind": "brand",
+      "status": "available",
+      "src": "/assets/film-campaigns/brand-evangelist-workflow-montage.mp4",
+      "poster": "/assets/film-campaigns/brand-evangelist-workflow-montage.jpg",
+      "captions": "/assets/film-campaigns/brand-evangelist-workflow-montage.en.vtt",
+      "duration": 24,
+      "story": [
+        "Find a chapter in the native reading workspace.",
+        "Compare the named source texts in parallel.",
+        "Save a verse and return to it.",
+        "Continue reading while keeping the source reference."
+      ],
+      "description": "An original full-viewport edit of verified native company-workspace recordings. Original speed; no staged results or private owner data.",
+      "destination": "/brands/evangelist",
+      "source": "docs/BRAND_WORKFLOW_MONTAGE_SOURCES.json",
+      "sourceKind": "verified-recording-montage",
+      "sha256": "934eab80731cbc320e3df09f538f994f35fb85acf1de70e38789789633a2bd71",
+      "demonstration": {
+        "completed": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "visibleCursor": true,
+        "sourceFilms": [
+          "product-adigunbible",
+          "product-adigunaibible",
+          "product-adigunbible",
+          "product-adigunaibible"
+        ],
+        "steps": [
+          {
+            "start": 0,
+            "end": 6,
+            "text": "Find a chapter in the native reading workspace."
+          },
+          {
+            "start": 6,
+            "end": 12,
+            "text": "Compare the named source texts in parallel."
+          },
+          {
+            "start": 12,
+            "end": 18,
+            "text": "Save a verse and return to it."
+          },
+          {
+            "start": 18,
+            "end": 24,
+            "text": "Continue reading while keeping the source reference."
+          }
+        ]
+      }
+    },
+    {
+      "id": "brand-politics-open-square-original",
+      "title": "Politics · Open Square (original stylized animation)",
+      "brand": "Politics",
+      "kind": "brand",
+      "status": "available",
+      "src": "/assets/film-campaigns/brand-politics-open-square-original.mp4",
+      "poster": "/assets/film-campaigns/brand-politics-open-square-original.jpg",
+      "captions": "/assets/film-campaigns/brand-politics-open-square-original.en.vtt",
+      "duration": 18,
+      "story": [
+        "Original stylized civic architecture. A wide establishing camera.",
+        "Move through an open colonnade in a fictional public square.",
+        "An elevated view. Original animation, not real civic footage or a product demonstration."
+      ],
+      "description": "Original scripted 3D geometry and three camera shots, rendered to video. No real location, political stance, product demonstration or model-generated footage is claimed.",
+      "destination": "/brands/politics",
+      "source": "scripts/film-scenes/civic-square.html",
+      "sourceKind": "original-procedural-animation",
+      "sha256": "db48fbf1a2278166e9322eb49d9e1e804d0799e06da73a6d89e6b39ea94038b9"
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."
