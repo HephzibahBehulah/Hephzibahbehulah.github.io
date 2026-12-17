@@ -1,0 +1,12 @@
+{
+  "video": {
+    "time": 0.7269,
+    "pointer": "none"
+  },
+  "topic": true,
+  "details": true,
+  "navigation": true,
+  "mobileOverflow": false,
+  "introIsolated": true,
+  "passed": true
+}
