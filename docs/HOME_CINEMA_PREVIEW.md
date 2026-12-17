@@ -1,9 +1,8 @@
 # Existing homepage above a cinematic backdrop — local idea
 
 Two separate pages remain: `/` is the published entrance; `/hephzibahbehulah`
-is the existing complete homepage. Only the local preview adapter injects this
-prototype at `/hephzibahbehulah?cinema-preview=1`. No production routing or first
-entrance appearance was changed, and index.html remains byte-identical.
+is the existing complete homepage. The production router and local preview adapter inject this
+opt-in prototype at `/hephzibahbehulah?cinema-preview=1`. Unflagged homepage and first entrance appearance remain unchanged; index.html remains byte-identical.
 
 The recommendation is a fixed muted city-film layer behind the existing page,
 subtle dark scrim and translucent existing surfaces. Existing text colors,
