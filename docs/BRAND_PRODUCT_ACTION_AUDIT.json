@@ -1,0 +1,156 @@
+[
+  {
+    "name": "AdigunSPs",
+    "launch": "https://adigunsps.hephzibahbehulah.com/",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/product-adigunsps-demo-4260f367e9.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunSimulator",
+    "launch": "https://adigunsimulator.hephzibahbehulah.com/#studio",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/simulator-native-studio-18ccb67f96c0.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunLightDesign",
+    "launch": "https://adigunlightdesign.hephzibahbehulah.com/#AdigunStudio",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/lightdesign-native-studio-61230b040b92.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "adigunEplanAI",
+    "launch": "https://adiguneplanai.hephzibahbehulah.com/#studio",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/product-adiguneplanai-native-project.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunPowerLab",
+    "launch": "https://adigunpowerlab.hephzibahbehulah.com/#/diagram",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/product-adigunpowerlab-native-studio.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunElectroCAD",
+    "launch": "https://adigunelectrocad.hephzibahbehulah.com/#studio",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/electrocad-native-studio-dd8589c513dd.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunAiAutoCad",
+    "launch": "https://adigunaiautocad.hephzibahbehulah.com/#studio",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/autocad-native-studio.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunCabinLighting",
+    "launch": "https://adiguncabinlighting.hephzibahbehulah.com/studio",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/product-adiguncabinlighting-demo-63f9559000.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunTokenCalculator",
+    "launch": "https://adiguntokencalculator.hephzibahbehulah.com/",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/product-adiguntokencalculator-demo-ea4aa25801.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunOscilloscope",
+    "launch": "https://adigunoscilloscope.hephzibahbehulah.com/",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/product-adigunoscilloscope-studio.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "Adigun GamesBank",
+    "launch": "https://adigungamesbank.hephzibahbehulah.com/#studio",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/market-duel-session-0f6ce79be533.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "Adigun FreeDocEditor",
+    "launch": "https://adigunfreedoceditor.hephzibahbehulah.com/#studio",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/freedoceditor-native-workflow.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunBible",
+    "launch": "https://adigunbible.hephzibahbehulah.com/",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/product-adigunbible-native-study.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "Adigun-AiBible",
+    "launch": "https://adigun-aibible.hephzibahbehulah.com/",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/product-adigun-aibible-native-source-study.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunCyberSpace",
+    "launch": "https://adiguncyberspace.hephzibahbehulah.com/",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/product-adiguncyberspace-native-studio.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunMachineLearning",
+    "launch": "https://adigunmachinelearning.hephzibahbehulah.com/",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/product-adigunmachinelearning-native-studio.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunPanelMaster",
+    "launch": "https://adigunpanelmaster.hephzibahbehulah.com/#studio",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/panel-native-movie-58c247bb62cb.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunDrawSheet",
+    "launch": "https://adigundrawsheet.hephzibahbehulah.com/#studio",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/drawsheet-native-workflow.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunIoT",
+    "launch": "https://adiguniot.hephzibahbehulah.com/#studio",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/iot-native-076ff12c283c.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunMultiEditor",
+    "launch": "https://adigunmultieditor.hephzibahbehulah.com/#studio",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/multieditor-native-studio.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunSpice",
+    "launch": "https://adigunspice.hephzibahbehulah.com/#studio",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/spice-native-97a277a847c7.mp4",
+    "campaignLocalFile": true
+  },
+  {
+    "name": "AdigunElectPlan",
+    "launch": "https://adigunelectplan.hephzibahbehulah.com/#studio",
+    "status": "200",
+    "campaign": "/assets/film-campaigns/electplan-native-bf7fd50fd169.mp4",
+    "campaignLocalFile": true
+  }
+]
