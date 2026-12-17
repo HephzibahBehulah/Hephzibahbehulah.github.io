@@ -3374,6 +3374,124 @@
           }
         ]
       }
+    },
+    {
+      "id": "product-adigunfreedoceditor-slides",
+      "productId": "product-adigunfreedoceditor",
+      "title": "AdigunFreeDocEditor · Author and present two demo slides",
+      "brand": "Trading",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/freedoc-native-authored-slides.mp4",
+      "poster": "/assets/film-campaigns/freedoc-native-authored-slides.jpg",
+      "captions": "/assets/film-campaigns/freedoc-native-authored-slides.en.vtt",
+      "duration": 20.580998,
+      "story": [
+        "Create an empty native presentation in a fresh guest workspace.",
+        "Author an original synthetic workshop slide; no owner document is opened.",
+        "Add a second slide with a simple verification message. No AI service is used.",
+        "Play the native slideshow and use Home to show the first authored slide.",
+        "Use the real next-slide keyboard control to show the second slide.",
+        "Exit the actual slideshow and return to the editable presentation. No export or cloud upload is claimed."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigunfreedoceditor.hephzibahbehulah.com/",
+      "source": "https://adigunfreedoceditor.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "56984e49601ae1fb04b2a24826e883f7ce5810cfbb2150b89547700b47a043cb",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 1.601,
+            "text": "Create an empty native presentation in a fresh guest workspace."
+          },
+          {
+            "start": 1.601,
+            "end": 5.237,
+            "text": "Author an original synthetic workshop slide; no owner document is opened."
+          },
+          {
+            "start": 5.237,
+            "end": 8.811,
+            "text": "Add a second slide with a simple verification message. No AI service is used."
+          },
+          {
+            "start": 8.811,
+            "end": 13.544,
+            "text": "Play the native slideshow and use Home to show the first authored slide."
+          },
+          {
+            "start": 13.544,
+            "end": 18.081,
+            "text": "Use the real next-slide keyboard control to show the second slide."
+          },
+          {
+            "start": 18.081,
+            "end": 20.581,
+            "text": "Exit the actual slideshow and return to the editable presentation. No export or cloud upload is claimed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "product-adigunmultieditor-rc-transient",
+      "productId": "product-adigunmultieditor",
+      "title": "AdigunMultiEditor · Ideal RC charging and source switch-off",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/multieditor-native-rc-transient.mp4",
+      "poster": "/assets/film-campaigns/multieditor-native-rc-transient.jpg",
+      "captions": "/assets/film-campaigns/multieditor-native-rc-transient.en.vtt",
+      "duration": 18.501995,
+      "story": [
+        "Open an authored synthetic project through the native file chooser: 5 V, 1000 ohms and 0.001 F.",
+        "Calculate the actual numerical RC charge: the sampled capacitor output reaches about 4.7464 V at 3 seconds.",
+        "Configure the native source step to switch from 5 V to zero at 1 second.",
+        "Recalculate the native transient: the sampled capacitor output falls to about 0.43151 V at 3 seconds. Ideal numerical simulation, not hardware measurement."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigunmultieditor.hephzibahbehulah.com/#studio",
+      "source": "https://adigunmultieditor.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "728a742678ba1ffa303a45f6d3614bf8c4f397067a31f2ed168e15647f69e504",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 3.685,
+            "text": "Open an authored synthetic project through the native file chooser: 5 V, 1000 ohms and 0.001 F."
+          },
+          {
+            "start": 3.685,
+            "end": 9.298,
+            "text": "Calculate the actual numerical RC charge: the sampled capacitor output reaches about 4.7464 V at 3 seconds."
+          },
+          {
+            "start": 9.298,
+            "end": 12.995,
+            "text": "Configure the native source step to switch from 5 V to zero at 1 second."
+          },
+          {
+            "start": 12.995,
+            "end": 18.502,
+            "text": "Recalculate the native transient: the sampled capacitor output falls to about 0.43151 V at 3 seconds. Ideal numerical simulation, not hardware measurement."
+          }
+        ]
+      }
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."

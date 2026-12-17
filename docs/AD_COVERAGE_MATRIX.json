@@ -1,6 +1,6 @@
 {
   "publishedProducts": 23,
-  "publishedFilms": 55,
+  "publishedFilms": 57,
   "excludedRepositories": [
     "AdigunControl",
     "hallo",
@@ -10,7 +10,7 @@
   "pendingProduct": {
     "name": "AdigunFIFA2027",
     "publicLaunch": false,
-    "reason": "Own API deployment lacks football-production CLOUDFLARE_API_TOKEN; division unresolved"
+    "reason": "Own release49977405446 Cloudflare worker-route access check returns HTTP403; public release.json404; division unresolved"
   },
   "products": [
     {
@@ -344,7 +344,8 @@
         }
       ],
       "nextCandidate": "A fresh synthetic Word/PDF editing task distinct from the engineering-note/workbook recordings",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adigunfreedoceditor-slides"
     },
     {
       "product": "Adigun GamesBank",
@@ -564,7 +565,8 @@
         }
       ],
       "nextCandidate": "A different actual editor surface with a synthetic document and native local save",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adigunmultieditor-rc-transient"
     },
     {
       "product": "AdigunIoT",
@@ -713,10 +715,10 @@
     }
   ],
   "preparedAdditionalBrandFilms": 0,
-  "targetFilmsAfterBatch": 55,
+  "targetFilmsAfterBatch": 57,
   "lastCompletedAdditionalBrandFilms": 4,
   "preparedAdditionalProductFilms": 0,
-  "baselinePublishedFilms": 53,
+  "baselinePublishedFilms": 55,
   "lastCompletedAdditionalProductFilms": 2,
   "publicationState": "Release candidate; verify production before claiming this wave live",
   "completedFreshAdditionalProducts": [
@@ -730,7 +732,9 @@
     "Adigun GamesBank",
     "AdigunIoT",
     "AdigunMachineLearning",
-    "AdigunCabinLighting"
+    "AdigunCabinLighting",
+    "Adigun FreeDocEditor",
+    "AdigunMultiEditor"
   ],
-  "remainingFreshAdditionalProducts": 12
+  "remainingFreshAdditionalProducts": 10
 }

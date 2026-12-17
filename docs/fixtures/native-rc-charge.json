@@ -1,0 +1,18 @@
+{
+  "title": "Synthetic RC charging exercise",
+  "pages": [{
+    "name": "Ideal RC charge",
+    "parts": [
+      {"id":"demo-R1","type":"R","designator":"R1","value":"1000 Ω","x":-160,"y":0,"r":0},
+      {"id":"demo-V1","type":"V","designator":"V1","value":"5 V","x":160,"y":0,"r":0},
+      {"id":"demo-C1","type":"C","designator":"C1","value":"0.001 F","x":-160,"y":160,"r":0},
+      {"id":"demo-G1","type":"G","designator":"G1","value":"","x":160,"y":160,"r":0}
+    ],
+    "wires": [
+      {"id":"demo-source-r","a":{"part":"demo-V1","pin":0},"b":{"part":"demo-R1","pin":1},"via":[],"bend":false},
+      {"id":"demo-r-c","a":{"part":"demo-R1","pin":0},"b":{"part":"demo-C1","pin":0},"via":[],"bend":false},
+      {"id":"demo-c-ground","a":{"part":"demo-C1","pin":1},"b":{"part":"demo-G1","pin":0},"via":[],"bend":false},
+      {"id":"demo-return","a":{"part":"demo-V1","pin":1},"b":{"part":"demo-G1","pin":0},"via":[],"bend":false}
+    ]
+  }]
+}

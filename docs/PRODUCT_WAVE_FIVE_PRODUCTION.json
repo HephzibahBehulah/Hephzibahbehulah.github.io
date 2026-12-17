@@ -1,0 +1,97 @@
+{
+  "observedAt": "2026-12-17T05:15:47.887306+00:00",
+  "release": {
+    "version": "1.0.0",
+    "commitHash": "49fc53b42b38cf0f8abb2906ad780b244e1608d4",
+    "buildTimestamp": "2026-12-17T05:14:58.127Z",
+    "deploymentTimestamp": "2026-12-17T05:14:58Z"
+  },
+  "assets": [
+    {
+      "id": "product-adigunmachinelearning-classification",
+      "src": "/assets/film-campaigns/machinelearning-native-classification.mp4",
+      "bytes": 874172,
+      "sha256": "c44d7c3523746a0572b55bbfc5a99bc1325929fa1bf509cbc600ddcb618e8d2f",
+      "normalCATrust": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "product-adiguncabinlighting-dinner-timeline",
+      "src": "/assets/film-campaigns/cabin-native-dinner-timeline.mp4",
+      "bytes": 625882,
+      "sha256": "035dba2b0ef8bc1236505a3c1983fb5bdab8ce103d62b293272d588952d0a18b",
+      "normalCATrust": true,
+      "contentType": "video/mp4"
+    }
+  ],
+  "pr": 263,
+  "testedHead": "d2074e1cd0a76a22bf3a95a5c9882fbf93930c14",
+  "merge": "49fc53b42b38cf0f8abb2906ad780b244e1608d4",
+  "deployRun": 49982057982,
+  "browserOrigin": "https://hephzibahbehulah.com",
+  "browser": {
+    "films": [
+      {
+        "id": "product-adigunmachinelearning-classification",
+        "viewport": 1600,
+        "width": 1280,
+        "height": 720,
+        "duration": 21.486984,
+        "time": 0.294188,
+        "controls": true,
+        "src": "/assets/film-campaigns/machinelearning-native-classification.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adiguncabinlighting-dinner-timeline",
+        "viewport": 1600,
+        "width": 1280,
+        "height": 720,
+        "duration": 19.484989,
+        "time": 0.29179,
+        "controls": true,
+        "src": "/assets/film-campaigns/cabin-native-dinner-timeline.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigunmachinelearning-classification",
+        "viewport": 390,
+        "width": 1280,
+        "height": 720,
+        "duration": 21.486984,
+        "time": 0.261124,
+        "controls": true,
+        "src": "/assets/film-campaigns/machinelearning-native-classification.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adiguncabinlighting-dinner-timeline",
+        "viewport": 390,
+        "width": 1280,
+        "height": 720,
+        "duration": 19.484989,
+        "time": 0.267795,
+        "controls": true,
+        "src": "/assets/film-campaigns/cabin-native-dinner-timeline.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      }
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "publishedProducts": 23,
+  "publishedFilms": 55,
+  "homepageSourceSha256": "14a45b4ff7c9baff353058817ab00a41dbbcee6301a41424a4c622ecef846911"
+}

@@ -1,14 +1,15 @@
 {
   "repositoryCount": 29,
   "excluded": 4,
-  "currentCatalog": 22,
-  "confirmedLiveMissing": 1,
+  "currentCatalog": 23,
+  "confirmedLiveMissing": 0,
   "launchPending": 1,
   "platform": 1,
   "rows": [
     {
       "repository": "AdigunFIFA2027",
-      "state": "Product exists; public URL is placeholder; preview investigation active"
+      "state": "Product exists; public launch pending: own Cloudflare worker-route access check returns HTTP403; release.json404; division unresolved",
+      "latestReleaseRun": 49977405446
     },
     {
       "repository": "Hephzibah-Behulah-Global",
@@ -16,7 +17,7 @@
     },
     {
       "repository": "AdigunGTA2027",
-      "state": "Published; missing entry; owner assigns Trading"
+      "state": "Published and catalogued; owner assigns Trading (README commit004fbad1505c7436c237c430309e071fe2ed7f15)"
     },
     {
       "repository": "hallo",
@@ -128,5 +129,6 @@
     "division": "Trading",
     "source": "Owner instruction, corroborated by product README commit 004fbad1505c7436c237c430309e071fe2ed7f15",
     "url": "https://github.com/HephzibahBehulahHQ/AdigunGTA2027/blob/004fbad1505c7436c237c430309e071fe2ed7f15/README.md"
-  }
+  },
+  "lastStatusReview": "2026-12-17T05:21:22.811949+00:00"
 }

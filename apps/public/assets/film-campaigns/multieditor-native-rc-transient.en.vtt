@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.685
+Open an authored synthetic project through the native file chooser: 5 V, 1000 ohms and 0.001 F.
+
+00:00:03.685 --> 00:00:09.298
+Calculate the actual numerical RC charge: the sampled capacitor output reaches about 4.7464 V at 3 seconds.
+
+00:00:09.298 --> 00:00:12.995
+Configure the native source step to switch from 5 V to zero at 1 second.
+
+00:00:12.995 --> 00:00:18.502
+Recalculate the native transient: the sampled capacitor output falls to about 0.43151 V at 3 seconds. Ideal numerical simulation, not hardware measurement.

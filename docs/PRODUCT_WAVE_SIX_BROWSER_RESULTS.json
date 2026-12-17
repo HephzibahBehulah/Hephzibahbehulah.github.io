@@ -1,0 +1,62 @@
+{
+  "films": [
+    {
+      "id": "product-adigunfreedoceditor-slides",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 20.580998,
+      "time": 0.297319,
+      "controls": true,
+      "src": "/assets/film-campaigns/freedoc-native-authored-slides.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunmultieditor-rc-transient",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 18.501995,
+      "time": 0.29706,
+      "controls": true,
+      "src": "/assets/film-campaigns/multieditor-native-rc-transient.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunfreedoceditor-slides",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 20.580998,
+      "time": 0.266928,
+      "controls": true,
+      "src": "/assets/film-campaigns/freedoc-native-authored-slides.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunmultieditor-rc-transient",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 18.501995,
+      "time": 0.344985,
+      "controls": true,
+      "src": "/assets/film-campaigns/multieditor-native-rc-transient.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

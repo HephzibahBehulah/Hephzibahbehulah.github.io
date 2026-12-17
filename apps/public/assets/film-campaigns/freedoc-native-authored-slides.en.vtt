@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.601
+Create an empty native presentation in a fresh guest workspace.
+
+00:00:01.601 --> 00:00:05.237
+Author an original synthetic workshop slide; no owner document is opened.
+
+00:00:05.237 --> 00:00:08.811
+Add a second slide with a simple verification message. No AI service is used.
+
+00:00:08.811 --> 00:00:13.544
+Play the native slideshow and use Home to show the first authored slide.
+
+00:00:13.544 --> 00:00:18.081
+Use the real next-slide keyboard control to show the second slide.
+
+00:00:18.081 --> 00:00:20.581
+Exit the actual slideshow and return to the editable presentation. No export or cloud upload is claimed.
