@@ -1,0 +1,171 @@
+[
+  {
+    "id": "product-adigunaibible-concordance",
+    "raw": "work/product_wave_two/page@0b167c5e9058e4a751f1f531e9b53076.webm",
+    "rawSha256": "692190d37f30367f9e387ce93be721e5da966c1ddca7ca6f96b8b62b52d38750",
+    "rawShots": [
+      {
+        "start": 1.6,
+        "duration": 22.738
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Native results verified in recorded frames",
+    "outputSha256": "78ca8f4fa30a92e7408d36be7d8e4f88dfb3831a9403f9efdb295247f76da624",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "22.738005",
+        "size": "861705"
+      }
+    },
+    "observed": {
+      "edition": "World English Bible (Protestant Edition)",
+      "scope": "Genesis",
+      "word": {
+        "query": "light",
+        "occurrences": 11,
+        "verses": 8
+      },
+      "phrase": {
+        "query": "let there be light",
+        "occurrences": 1,
+        "verses": 1
+      },
+      "context": "Genesis 1:3",
+      "privacy": "Fresh context; no personal writing/files/voice and no AI question submitted"
+    }
+  },
+  {
+    "id": "product-adigungta2027-drawbridge",
+    "raw": "work/product_wave_two/page@219aa8ae0b4688a28e54400ccc893b7f.webm",
+    "rawSha256": "50532c57628839564f4372ab8e9403da214149aa9727ac435840a192dff1956f",
+    "rawShots": [
+      {
+        "start": 0,
+        "duration": 28.676
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Drawbridge begins at visually checked first playable frame; software-renderer startup delayed file creation.",
+    "outputSha256": "0f7b06ad940ffd00b750cb54a52e14feeb4bdceb15ef7e705f6f9e215273ddac",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "28.676009",
+        "size": "2104364"
+      }
+    },
+    "observed": {
+      "phase": "won",
+      "simulationSeconds": 7.55689999999988,
+      "health": 89.89112479302536,
+      "launches": 1,
+      "camera": "high",
+      "record": {
+        "attempts": 1,
+        "wins": 1,
+        "bestTime": 7.55689999999988
+      },
+      "scope": "Short original fictional arcade trial. Approximate kinematic model; no rigid-body or real-geography claim. Current product has four independent games and five bounded city pilots.",
+      "method": "Only native start/camera/keyboard actions. Diagnostics read for readiness/phase only; no clock, storage, state import or simulation patch."
+    }
+  },
+  {
+    "id": "product-adigunsps-structured-text-or",
+    "raw": "work/product_wave_two/page@22f6f9022c03ff3cbca5df3c8addafc3.webm",
+    "rawSha256": "fd875ef509abbbe74ad3a91fae367399ffcf9e72f06560bb0fe0fba94660b9ef",
+    "rawShots": [
+      {
+        "start": 8.598,
+        "duration": 7.5
+      },
+      {
+        "start": 20.0,
+        "duration": 4.6
+      },
+      {
+        "start": 51.2,
+        "duration": 5
+      },
+      {
+        "start": 64.6,
+        "duration": 5
+      },
+      {
+        "start": 69.844,
+        "duration": 3.729
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": false,
+    "fullViewport": true,
+    "alignment": "Native results verified in recorded frames",
+    "outputSha256": "dafcad7b590f24634372a0e5b58bde878f427f9b2ad61b5fdb3a9bf1611e9972",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "25.840000",
+        "size": "813065"
+      }
+    },
+    "observed": {
+      "authoredCode": "Motor := InputA OR InputB;\nCore001Alarm := NOT InputA;",
+      "cases": [
+        {
+          "inputA": true,
+          "inputB": false,
+          "motor": true
+        },
+        {
+          "inputA": false,
+          "inputB": true,
+          "motor": true
+        },
+        {
+          "inputA": false,
+          "inputB": false,
+          "motor": false
+        }
+      ],
+      "scope": "Documented educational ST subset; native conversion warnings remain visible; no hardware connected"
+    }
+  }
+]

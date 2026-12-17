@@ -1,0 +1,90 @@
+{
+  "films": [
+    {
+      "id": "product-adigunsps-structured-text-or",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 25.84,
+      "time": 0.273079,
+      "controls": true,
+      "src": "/assets/film-campaigns/sps-native-structured-text-or.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunaibible-concordance",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 22.738005,
+      "time": 0.280796,
+      "controls": true,
+      "src": "/assets/film-campaigns/aibible-native-source-concordance.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigungta2027-drawbridge",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 28.676009,
+      "time": 0.284698,
+      "controls": true,
+      "src": "/assets/film-campaigns/gta-drawbridge-native-trial.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunsps-structured-text-or",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 25.84,
+      "time": 0.274916,
+      "controls": true,
+      "src": "/assets/film-campaigns/sps-native-structured-text-or.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunaibible-concordance",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 22.738005,
+      "time": 0.264744,
+      "controls": true,
+      "src": "/assets/film-campaigns/aibible-native-source-concordance.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigungta2027-drawbridge",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 28.676009,
+      "time": 0.265263,
+      "controls": true,
+      "src": "/assets/film-campaigns/gta-drawbridge-native-trial.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

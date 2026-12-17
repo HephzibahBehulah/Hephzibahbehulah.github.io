@@ -1,0 +1,92 @@
+{
+  "observedAt": "2026-12-17T04:02:38.121785+00:00",
+  "pr": 259,
+  "testedHead": "69cb223ece2cb44e4137b418dcff613fdaa29495",
+  "merge": "9fddff53d9010c0070293e21e19f0efb2bf6a586",
+  "deployRun": 49972108383,
+  "release": {
+    "version": "1.0.0",
+    "commitHash": "9fddff53d9010c0070293e21e19f0efb2bf6a586",
+    "buildTimestamp": "2026-12-17T04:00:33.115Z",
+    "deploymentTimestamp": "2026-12-17T04:00:33Z"
+  },
+  "browserOrigin": "https://hephzibahbehulah.com",
+  "browser": {
+    "films": [
+      {
+        "id": "product-adigunoscilloscope-waveforms",
+        "viewport": 1600,
+        "width": 1280,
+        "height": 720,
+        "duration": 22.28,
+        "time": 0.267406,
+        "controls": true,
+        "src": "/assets/film-campaigns/oscilloscope-native-waveform-comparison.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigunpowerlab-three-phase",
+        "viewport": 1600,
+        "width": 1280,
+        "height": 720,
+        "duration": 19.6,
+        "time": 0.286428,
+        "controls": true,
+        "src": "/assets/film-campaigns/powerlab-native-three-phase-current.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigunoscilloscope-waveforms",
+        "viewport": 390,
+        "width": 1280,
+        "height": 720,
+        "duration": 22.28,
+        "time": 0.298784,
+        "controls": true,
+        "src": "/assets/film-campaigns/oscilloscope-native-waveform-comparison.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigunpowerlab-three-phase",
+        "viewport": 390,
+        "width": 1280,
+        "height": 720,
+        "duration": 19.6,
+        "time": 0.272614,
+        "controls": true,
+        "src": "/assets/film-campaigns/powerlab-native-three-phase-current.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      }
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "files": [
+    {
+      "path": "/assets/film-campaigns/oscilloscope-native-waveform-comparison.mp4",
+      "bytes": 902078,
+      "sha256": "f4884359a22aae2caa4a199e885b0e984685507e59769c3bdb047313003553e1",
+      "normalCaHttps": true
+    },
+    {
+      "path": "/assets/film-campaigns/powerlab-native-three-phase-current.mp4",
+      "bytes": 655027,
+      "sha256": "bb7ce75cd1faf4930824e7882f0fd91d8f1e105c87b6cde48a57e4fb2dee559e",
+      "normalCaHttps": true
+    }
+  ],
+  "films": 46,
+  "products": 23
+}

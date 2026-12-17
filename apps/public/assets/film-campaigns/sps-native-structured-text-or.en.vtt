@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.738
+Author Boolean logic in the educational ST subset.
+
+00:00:02.738 --> 00:00:04.930
+Compile and run locally; native limitations remain visible.
+
+00:00:04.930 --> 00:00:09.100
+Open the actual local I/O monitor.
+
+00:00:09.100 --> 00:00:13.900
+InputA alone turns Motor on via the authored OR expression.
+
+00:00:13.900 --> 00:00:18.900
+InputB alone also turns Motor on. No hardware connected.
+
+00:00:18.900 --> 00:00:22.700
+Both inputs off turns Motor off. Verify the actual truth table.
+
+00:00:22.700 --> 00:00:25.840
+Pause the native educational simulation.
