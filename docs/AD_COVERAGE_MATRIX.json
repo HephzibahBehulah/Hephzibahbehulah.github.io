@@ -48,7 +48,7 @@
         }
       ],
       "nextCandidate": "Compare documented alternate PLC logic views of one synthetic example; verify supported subset first",
-      "nextState": "Fresh additional native workflow included; recorded observations/provenance retained",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigunsps-structured-text-or",
       "completedAdditionalTask": "AdigunSPs · Authored Boolean ST exercise"
     },
@@ -71,7 +71,7 @@
         }
       ],
       "nextCandidate": "Reopen an exported synthetic native drawing in a fresh workspace and inspect persistence",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adiguneplanai-voltage-drop",
       "completedAdditionalTask": "adigunEplanAI · Supplied voltage-drop conditions"
     },
@@ -95,7 +95,7 @@
         }
       ],
       "nextCandidate": "Create a second synthetic component-value experiment and compare native solved measurements",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigunsimulator-lowpass",
       "completedAdditionalTask": "AdigunSimulator · Ideal low-pass cutoff comparison"
     },
@@ -119,7 +119,7 @@
         }
       ],
       "nextCandidate": "Author a second lighting cue and inspect its transition rather than replay the intro",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigunlightdesign-dmx-patch",
       "completedAdditionalTask": "AdigunLightDesign · Virtual DMX overlap check and remap"
     },
@@ -143,7 +143,7 @@
         }
       ],
       "nextCandidate": "Design a separately named synthetic cabin scene and verify its local export/reopen path",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adiguncabinlighting-dinner-timeline",
       "completedAdditionalTask": "AdigunCabinLighting · Dinner transition timeline"
     },
@@ -168,7 +168,7 @@
         }
       ],
       "nextCandidate": "Construct a small fresh synthetic control circuit, rather than reopen the starter template",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigunelectrocad-overload",
       "completedAdditionalTask": "AdigunElectroCAD · Manual overload input and native motor stop"
     },
@@ -204,7 +204,7 @@
         }
       ],
       "nextCandidate": "A different existing worksheet with two input cases and its real formula trail",
-      "nextState": "Fresh additional native workflow included; recorded observations/provenance retained",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigunpowerlab-three-phase",
       "completedAdditionalTask": "AdigunPowerLab · Three-phase current comparison"
     },
@@ -228,7 +228,7 @@
         }
       ],
       "nextCandidate": "Inspect and edit a different authored example sheet while preserving the original example",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigunaiautocad-connectivity",
       "completedAdditionalTask": "AdigunAiAutoCad · Review pressure-signal connections and export findings"
     },
@@ -272,7 +272,7 @@
         }
       ],
       "nextCandidate": "A different existing calculator from the verified library, with two meaningful input cases",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adiguntokencalculator-sensor-scaling",
       "completedAdditionalTask": "AdigunTokenCalculator · 4–20 mA sensor scaling"
     },
@@ -306,7 +306,7 @@
         }
       ],
       "nextCandidate": "Compare two synthetic waveform shapes at the same sample rate, with native CSV inspection",
-      "nextState": "Fresh additional native workflow included; recorded observations/provenance retained",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigunoscilloscope-waveforms",
       "completedAdditionalTask": "AdigunOscilloscope · Waveform RMS comparison"
     },
@@ -362,7 +362,7 @@
         }
       ],
       "nextCandidate": "A fresh synthetic Word/PDF editing task distinct from the engineering-note/workbook recordings",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigunfreedoceditor-slides",
       "completedAdditionalTask": "AdigunFreeDocEditor · Author and present two demo slides"
     },
@@ -401,7 +401,7 @@
         }
       ],
       "nextCandidate": "A different original standalone scenario with real controls and an honestly observed result",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigungamesbank-world-football",
       "completedAdditionalTask": "Adigun GamesBank · World Football passing and shooting"
     },
@@ -435,7 +435,7 @@
         }
       ],
       "nextCandidate": "A different native book/chapter navigation and deliberate reading preference task",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigunbible-chapter-search",
       "completedAdditionalTask": "AdigunBible · Chapter search and reading context"
     },
@@ -469,7 +469,7 @@
         }
       ],
       "nextCandidate": "A native concordance/source-study task distinct from the parallel John3/4 reading recording",
-      "nextState": "Fresh additional native workflow included; recorded observations/provenance retained",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigunaibible-concordance",
       "completedAdditionalTask": "Adigun-AiBible · Source-word and phrase concordance"
     },
@@ -491,7 +491,7 @@
         }
       ],
       "nextCandidate": "The original practice lab not featured in the identity/DNS/hash first film, using fictional fixtures",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adiguncyberspace-firewall-evidence",
       "completedAdditionalTask": "AdigunCyberSpace · Fictional first-match firewall investigation"
     },
@@ -513,7 +513,7 @@
         }
       ],
       "nextCandidate": "Compare documented synthetic noise cases with the same model and inspect held-out results",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigunmachinelearning-classification",
       "completedAdditionalTask": "AdigunMachineLearning · Local synthetic classification"
     },
@@ -541,7 +541,7 @@
         }
       ],
       "nextCandidate": "Build a second small synthetic diagram with real connection editing and native export",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigundrawsheet-mermaid",
       "completedAdditionalTask": "AdigunDrawSheet · Authored Mermaid to editable workflow"
     },
@@ -569,7 +569,7 @@
         }
       ],
       "nextCandidate": "A second native cabinet edit with different placed sample geometry and saved project verification",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigunpanelmaster-relay-copy",
       "completedAdditionalTask": "AdigunPanelMaster · Duplicate and position native relay samples"
     },
@@ -595,7 +595,7 @@
         }
       ],
       "nextCandidate": "A different actual editor surface with a synthetic document and native local save",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigunmultieditor-rc-transient",
       "completedAdditionalTask": "AdigunMultiEditor · Ideal RC charging and source switch-off"
     },
@@ -618,7 +618,7 @@
         }
       ],
       "nextCandidate": "A different verified educational desk, with original synthetic inputs and native observed output",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adiguniot-sensor-sensitivity",
       "completedAdditionalTask": "AdigunIoT · Signed sensor sensitivity exercises"
     },
@@ -642,7 +642,7 @@
         }
       ],
       "nextCandidate": "A different supported native netlist experiment, with actual solved output and export",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigunspice-highpass",
       "completedAdditionalTask": "AdigunSpice · Native high-pass AC sweep and plot export"
     },
@@ -669,7 +669,7 @@
         }
       ],
       "nextCandidate": "Inspect the existing project BOM and I/O relationships in a separate focused native walkthrough",
-      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigunelectplan-relay-project",
       "completedAdditionalTask": "AdigunElectPlan · Edit a relay drawing and download the native project"
     },
@@ -703,7 +703,7 @@
         }
       ],
       "nextCandidate": "A different bounded pilot or standalone scenario, using native controls and truthful observed scope",
-      "nextState": "Fresh additional native workflow included; recorded observations/provenance retained",
+      "nextState": "Fresh additional workflow published and verified; nextCandidate is an optional future task",
       "additionalWorkflowFilm": "product-adigungta2027-drawbridge",
       "completedAdditionalTask": "AdigunGTA2027 · Fictional drawbridge arcade trial"
     }
@@ -758,7 +758,7 @@
   "preparedAdditionalProductFilms": 0,
   "baselinePublishedFilms": 65,
   "lastCompletedAdditionalProductFilms": 2,
-  "publicationState": "Release candidate; verify production before claiming this wave live",
+  "publicationState": "Published and verified: 67 films,23 live products; first fresh additional native-workflow cycle complete",
   "completedFreshAdditionalProducts": [
     "AdigunOscilloscope",
     "AdigunPowerLab",
@@ -789,6 +789,8 @@
     "covered": 23,
     "totalLiveProducts": 23,
     "remaining": 0,
-    "state": "Final pair recorded and locally verified; release candidate pending production"
+    "state": "Published and public-verified",
+    "productionCommit": "1613f8015ac189e8bd927917253d6d83a5d80db3",
+    "productionReceipt": "PRODUCT_WAVE_ELEVEN_PRODUCTION.json"
   }
 }

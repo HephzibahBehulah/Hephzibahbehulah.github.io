@@ -1,0 +1,147 @@
+{
+  "observedAt": "2026-12-17T06:49:56.460054+00:00",
+  "release": {
+    "version": "1.0.0",
+    "commitHash": "1613f8015ac189e8bd927917253d6d83a5d80db3",
+    "buildTimestamp": "2026-12-17T06:49:07.197Z",
+    "deploymentTimestamp": "2026-12-17T06:49:07Z"
+  },
+  "assets": [
+    {
+      "id": "product-adigunaiautocad-connectivity",
+      "kind": "src",
+      "src": "/assets/film-campaigns/autocad-native-pressure-connectivity.mp4",
+      "bytes": 1106921,
+      "sha256": "4b77ef479e36dcea3d079ce98faa0c477852aef82bb8880879fe237aa1bdc0d4",
+      "normalCATrust": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "product-adigunaiautocad-connectivity",
+      "kind": "poster",
+      "src": "/assets/film-campaigns/autocad-native-pressure-connectivity.jpg",
+      "bytes": 141170,
+      "sha256": "c6a0cbdae58dd34e075908d2b48bcbfbcb0057a804247b71525791381d1b296e",
+      "normalCATrust": true,
+      "contentType": "image/jpeg"
+    },
+    {
+      "id": "product-adigunaiautocad-connectivity",
+      "kind": "captions",
+      "src": "/assets/film-campaigns/autocad-native-pressure-connectivity.en.vtt",
+      "bytes": 934,
+      "sha256": "91aa46ba7f8724270925d6de6c7b7df58e9f7af5bdc2d5eef99568fc83615ab3",
+      "normalCATrust": true,
+      "contentType": "text/vtt"
+    },
+    {
+      "id": "product-adigunelectplan-relay-project",
+      "kind": "src",
+      "src": "/assets/film-campaigns/electplan-native-relay-project.mp4",
+      "bytes": 748899,
+      "sha256": "f3c97fa2bc97e06b49456e10bf976bea4f91b7d0785b6f4646c05900ab347585",
+      "normalCATrust": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "product-adigunelectplan-relay-project",
+      "kind": "poster",
+      "src": "/assets/film-campaigns/electplan-native-relay-project.jpg",
+      "bytes": 125613,
+      "sha256": "5882afc997425e4d0bcd4c8cab53ab18c0488881e37ebb3f95282f758499600f",
+      "normalCATrust": true,
+      "contentType": "image/jpeg"
+    },
+    {
+      "id": "product-adigunelectplan-relay-project",
+      "kind": "captions",
+      "src": "/assets/film-campaigns/electplan-native-relay-project.en.vtt",
+      "bytes": 771,
+      "sha256": "140e314b8a89c4d222b80b1c36eaba0382c458f7b3bf4e1153f73b2e60948df9",
+      "normalCATrust": true,
+      "contentType": "text/vtt"
+    }
+  ],
+  "pr": 269,
+  "testedHead": "b50a0a5abe83b38c1d16abe6a3e7097bb4293954",
+  "merge": "1613f8015ac189e8bd927917253d6d83a5d80db3",
+  "deployRun": 49995160088,
+  "browserOrigin": "https://hephzibahbehulah.com",
+  "actualPublicFilmCount": 67,
+  "liveProducts": 23,
+  "distinctFreshProductTasks": 23,
+  "browser": {
+    "films": [
+      {
+        "id": "product-adigunaiautocad-connectivity",
+        "viewport": 1600,
+        "width": 1280,
+        "height": 720,
+        "duration": 29.239002,
+        "time": 0.2837,
+        "controls": true,
+        "src": "/assets/film-campaigns/autocad-native-pressure-connectivity.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigunelectplan-relay-project",
+        "viewport": 1600,
+        "width": 1280,
+        "height": 720,
+        "duration": 21.25102,
+        "time": 0.289181,
+        "controls": true,
+        "src": "/assets/film-campaigns/electplan-native-relay-project.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigunaiautocad-connectivity",
+        "viewport": 390,
+        "width": 1280,
+        "height": 720,
+        "duration": 29.239002,
+        "time": 0.25932,
+        "controls": true,
+        "src": "/assets/film-campaigns/autocad-native-pressure-connectivity.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigunelectplan-relay-project",
+        "viewport": 390,
+        "width": 1280,
+        "height": 720,
+        "duration": 21.25102,
+        "time": 0.264882,
+        "controls": true,
+        "src": "/assets/film-campaigns/electplan-native-relay-project.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      }
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "normalCARoutes200": [
+    "/",
+    "/hephzibahbehulah",
+    "/products",
+    "/films",
+    "/brands/elektroniker",
+    "/brands/trading",
+    "/brands/ai",
+    "/brands/evangelist",
+    "/brands/politics"
+  ],
+  "originalHomepageSHA256": "14a45b4ff7c9baff353058817ab00a41dbbcee6301a41424a4c622ecef846911"
+}

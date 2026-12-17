@@ -166,5 +166,8 @@
       "src": "/assets/film-campaigns/gta-drawbridge-native-trial.mp4",
       "duration": 28.676009
     }
-  ]
+  ],
+  "publicVerified": true,
+  "productionCommit": "1613f8015ac189e8bd927917253d6d83a5d80db3",
+  "productionReceipt": "PRODUCT_WAVE_ELEVEN_PRODUCTION.json"
 }
