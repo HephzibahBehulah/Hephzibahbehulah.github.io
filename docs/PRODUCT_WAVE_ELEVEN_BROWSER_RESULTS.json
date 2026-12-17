@@ -1,0 +1,62 @@
+{
+  "films": [
+    {
+      "id": "product-adigunaiautocad-connectivity",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 29.239002,
+      "time": 0.291961,
+      "controls": true,
+      "src": "/assets/film-campaigns/autocad-native-pressure-connectivity.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunelectplan-relay-project",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 21.25102,
+      "time": 0.299343,
+      "controls": true,
+      "src": "/assets/film-campaigns/electplan-native-relay-project.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunaiautocad-connectivity",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 29.239002,
+      "time": 0.265215,
+      "controls": true,
+      "src": "/assets/film-campaigns/autocad-native-pressure-connectivity.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunelectplan-relay-project",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 21.25102,
+      "time": 0.26509,
+      "controls": true,
+      "src": "/assets/film-campaigns/electplan-native-relay-project.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

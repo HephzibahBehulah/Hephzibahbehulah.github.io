@@ -1,0 +1,170 @@
+{
+  "captures": [
+    {
+      "slug": "adigunaiautocad",
+      "productId": "product-adigunaiautocad",
+      "sourceURL": "https://adigunaiautocad.hephzibahbehulah.com/?example=terminal-marshalling&sheet=marshalling-analog-pressure#studio",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "startedAt": "2026-12-17T06:41:03.300Z",
+      "actions": [
+        {
+          "label": "native-pressure-terminal-example",
+          "at": "2026-12-17T06:41:16.471Z"
+        },
+        {
+          "label": "native-project-connectivity-report",
+          "at": "2026-12-17T06:41:20.290Z"
+        },
+        {
+          "label": "native-review-required-limits",
+          "at": "2026-12-17T06:41:24.622Z"
+        },
+        {
+          "label": "native-filtered-pressure-wire",
+          "at": "2026-12-17T06:41:29.487Z"
+        },
+        {
+          "label": "native-locate-authored-signal",
+          "at": "2026-12-17T06:41:33.018Z"
+        },
+        {
+          "label": "actual-native-report-and-terminal-export",
+          "at": "2026-12-17T06:41:42.706Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T06:41:45.710Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T06:41:16.287Z",
+        "x": 1260,
+        "y": 700,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "example": "Independent editable copy of Controller-to-field terminal marshalling; XT5 pressure-transducer sheet",
+        "reportedProjectWideNets": 9,
+        "reportedResolvedCrossSheetLinks": 42,
+        "currentSheetReviewRequired": true,
+        "currentSheetOpenWireEndpoints": 6,
+        "locatedAuthoredWire": "transducer-output-1",
+        "signal": "B2 analog voltage; example requires correct voltage-mode equipment setup",
+        "downloads": [
+          {
+            "name": "adigun-electrical-checks.json",
+            "bytes": 86618,
+            "sha256": "ec35227d490a141fa4ff06b3fef2ca72509c77c94cee1c7580d249dad26f909a"
+          },
+          {
+            "name": "adigun-electrical-terminal-list.csv",
+            "bytes": 39725,
+            "sha256": "8a8bb6137e1993369dc618230fd0a813ff847a402eed7428a0a1547150501b7a"
+          }
+        ],
+        "reportKeys": [
+          "format",
+          "version",
+          "project",
+          "analysisComplete",
+          "analysisErrors",
+          "sheets",
+          "summary",
+          "globalNets",
+          "crossSheetConnections",
+          "openEndpoints",
+          "findings",
+          "scope"
+        ],
+        "scope": "Connectivity/geometry review only, not process scaling, physical wiring, electrical suitability, safety or standards approval. Native warnings retained. Real public example, native trial button and visible controls; no account or private data."
+      },
+      "finalURL": "https://adigunaiautocad.hephzibahbehulah.com/?example=terminal-marshalling&sheet=marshalling-analog-pressure#studio",
+      "passed": true,
+      "raw": "work/product_wave_eleven/page@cf213e6e3e1c21c297dc46905b3f10cb.webm",
+      "rawBirthTime": "2026-12-17T06:41:06.674Z"
+    },
+    {
+      "slug": "adigunelectplan",
+      "productId": "product-adigunelectplan",
+      "sourceURL": "https://adigunelectplan.hephzibahbehulah.com/#studio",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "startedAt": "2026-12-17T06:44:38.066Z",
+      "actions": [
+        {
+          "label": "native-selfholding-relay-example",
+          "at": "2026-12-17T06:44:51.335Z"
+        },
+        {
+          "label": "native-drawing-view-zoom",
+          "at": "2026-12-17T06:44:54.701Z"
+        },
+        {
+          "label": "native-edited-control-page",
+          "at": "2026-12-17T06:44:57.902Z"
+        },
+        {
+          "label": "native-terminal-diagram-page",
+          "at": "2026-12-17T06:45:02.097Z"
+        },
+        {
+          "label": "native-connection-list-page",
+          "at": "2026-12-17T06:45:05.871Z"
+        },
+        {
+          "label": "actual-native-editable-project-download",
+          "at": "2026-12-17T06:45:09.567Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T06:45:12.586Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T06:44:51.171Z",
+        "x": 1260,
+        "y": 700,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "nativeProject": "Self-holding relay",
+        "originalExampleAttribution": "OpenECraft",
+        "nativeFormat": 8,
+        "editedPageDescription": "DEMO relay control",
+        "pageCount": 6,
+        "pageDescriptions": [
+          "Cover sheet",
+          "DEMO relay control",
+          "Terminal diagram -X1",
+          "Connection list",
+          "Device list",
+          "Bill of materials"
+        ],
+        "nativeInteraction": "Real fixed-viewport Qt canvas pointer and keyboard controls, two native Zoom in actions, native report-page navigation and actual Download project",
+        "download": {
+          "name": "Self-holding relay.oec",
+          "bytes": 952957,
+          "sha256": "029e6a81fb96f0d2840f6095f486a0ff3747dd7143c6fb0b646594bf8b7bacee"
+        },
+        "scope": "Editable engineering drawing example and generated documentation only. No live relay simulation, physical controls, manufacturer approval or installation validation. Source OpenECraft attribution retained; fresh isolated context, no owner files or engine/state injection."
+      },
+      "finalURL": "https://adigunelectplan.hephzibahbehulah.com/#studio",
+      "passed": true,
+      "raw": "work/product_wave_eleven/page@aba6e9a608e3fe54f62d07f170a2a77a.webm",
+      "rawBirthTime": "2026-12-17T06:44:40.261Z"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "product-adigunaiautocad-connectivity",
+    "raw": "work/product_wave_eleven/page@cf213e6e3e1c21c297dc46905b3f10cb.webm",
+    "rawSha256": "149e231d4a9132c3e98ff63f1aa225ce42945e73b1a048adaa69e0129bfde4de",
+    "rawShots": [
+      {
+        "start": 9.984,
+        "duration": 29.239
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Decoded magenta editorial preroll slate removed from published media",
+    "syncSlateLastFrame": 244,
+    "syncSlateFirstClearSeconds": 9.8,
+    "outputSha256": "4b77ef479e36dcea3d079ce98faa0c477852aef82bb8880879fe237aa1bdc0d4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "29.239002",
+        "size": "1106921"
+      }
+    },
+    "observed": {
+      "example": "Independent editable copy of Controller-to-field terminal marshalling; XT5 pressure-transducer sheet",
+      "reportedProjectWideNets": 9,
+      "reportedResolvedCrossSheetLinks": 42,
+      "currentSheetReviewRequired": true,
+      "currentSheetOpenWireEndpoints": 6,
+      "locatedAuthoredWire": "transducer-output-1",
+      "signal": "B2 analog voltage; example requires correct voltage-mode equipment setup",
+      "downloads": [
+        {
+          "name": "adigun-electrical-checks.json",
+          "bytes": 86618,
+          "sha256": "ec35227d490a141fa4ff06b3fef2ca72509c77c94cee1c7580d249dad26f909a"
+        },
+        {
+          "name": "adigun-electrical-terminal-list.csv",
+          "bytes": 39725,
+          "sha256": "8a8bb6137e1993369dc618230fd0a813ff847a402eed7428a0a1547150501b7a"
+        }
+      ],
+      "reportKeys": [
+        "format",
+        "version",
+        "project",
+        "analysisComplete",
+        "analysisErrors",
+        "sheets",
+        "summary",
+        "globalNets",
+        "crossSheetConnections",
+        "openEndpoints",
+        "findings",
+        "scope"
+      ],
+      "scope": "Connectivity/geometry review only, not process scaling, physical wiring, electrical suitability, safety or standards approval. Native warnings retained. Real public example, native trial button and visible controls; no account or private data."
+    }
+  },
+  {
+    "id": "product-adigunelectplan-relay-project",
+    "raw": "work/product_wave_eleven/page@aba6e9a608e3fe54f62d07f170a2a77a.webm",
+    "rawSha256": "9cedbfe944558b17bb7aa01d6fb2bc9944b32812b30f105b154cf715caaa8fae",
+    "rawShots": [
+      {
+        "start": 11.204,
+        "duration": 21.251
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Decoded magenta editorial preroll slate removed from published media",
+    "syncSlateLastFrame": 275,
+    "syncSlateFirstClearSeconds": 11.04,
+    "outputSha256": "f3c97fa2bc97e06b49456e10bf976bea4f91b7d0785b6f4646c05900ab347585",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "21.251020",
+        "size": "748899"
+      }
+    },
+    "observed": {
+      "nativeProject": "Self-holding relay",
+      "originalExampleAttribution": "OpenECraft",
+      "nativeFormat": 8,
+      "editedPageDescription": "DEMO relay control",
+      "pageCount": 6,
+      "pageDescriptions": [
+        "Cover sheet",
+        "DEMO relay control",
+        "Terminal diagram -X1",
+        "Connection list",
+        "Device list",
+        "Bill of materials"
+      ],
+      "nativeInteraction": "Real fixed-viewport Qt canvas pointer and keyboard controls, two native Zoom in actions, native report-page navigation and actual Download project",
+      "download": {
+        "name": "Self-holding relay.oec",
+        "bytes": 952957,
+        "sha256": "029e6a81fb96f0d2840f6095f486a0ff3747dd7143c6fb0b646594bf8b7bacee"
+      },
+      "scope": "Editable engineering drawing example and generated documentation only. No live relay simulation, physical controls, manufacturer approval or installation validation. Source OpenECraft attribution retained; fresh isolated context, no owner files or engine/state injection."
+    }
+  }
+]

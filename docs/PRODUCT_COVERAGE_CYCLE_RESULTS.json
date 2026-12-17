@@ -1,0 +1,170 @@
+{
+  "filmCount": 67,
+  "productCount": 23,
+  "distinctAdditionalTaskFilms": 23,
+  "passed": true,
+  "method": "Match eleven raw/edit receipt batches to their canonical primary product IDs and actual media files; exactly one fresh task per live product",
+  "products": [
+    {
+      "product": "AdigunSPs",
+      "brand": "Elektroniker",
+      "film": "product-adigunsps-structured-text-or",
+      "src": "/assets/film-campaigns/sps-native-structured-text-or.mp4",
+      "duration": 25.84
+    },
+    {
+      "product": "adigunEplanAI",
+      "brand": "Elektroniker",
+      "film": "product-adiguneplanai-voltage-drop",
+      "src": "/assets/film-campaigns/eplan-native-voltage-drop.mp4",
+      "duration": 20.005986
+    },
+    {
+      "product": "AdigunSimulator",
+      "brand": "Elektroniker",
+      "film": "product-adigunsimulator-lowpass",
+      "src": "/assets/film-campaigns/simulator-native-lowpass-cutoff.mp4",
+      "duration": 26.819002
+    },
+    {
+      "product": "AdigunLightDesign",
+      "brand": "Elektroniker",
+      "film": "product-adigunlightdesign-dmx-patch",
+      "src": "/assets/film-campaigns/lightdesign-native-dmx-patch.mp4",
+      "duration": 20.750023
+    },
+    {
+      "product": "AdigunCabinLighting",
+      "brand": "Elektroniker",
+      "film": "product-adiguncabinlighting-dinner-timeline",
+      "src": "/assets/film-campaigns/cabin-native-dinner-timeline.mp4",
+      "duration": 19.484989
+    },
+    {
+      "product": "AdigunElectroCAD",
+      "brand": "Elektroniker",
+      "film": "product-adigunelectrocad-overload",
+      "src": "/assets/film-campaigns/electrocad-native-overload-trip.mp4",
+      "duration": 24.506984
+    },
+    {
+      "product": "AdigunPowerLab",
+      "brand": "Elektroniker",
+      "film": "product-adigunpowerlab-three-phase",
+      "src": "/assets/film-campaigns/powerlab-native-three-phase-current.mp4",
+      "duration": 19.6
+    },
+    {
+      "product": "AdigunAiAutoCad",
+      "brand": "Elektroniker",
+      "film": "product-adigunaiautocad-connectivity",
+      "src": "/assets/film-campaigns/autocad-native-pressure-connectivity.mp4",
+      "duration": 29.239002
+    },
+    {
+      "product": "AdigunTokenCalculator",
+      "brand": "AI",
+      "film": "product-adiguntokencalculator-sensor-scaling",
+      "src": "/assets/film-campaigns/token-native-sensor-scaling.mp4",
+      "duration": 18.799002
+    },
+    {
+      "product": "AdigunOscilloscope",
+      "brand": "Elektroniker",
+      "film": "product-adigunoscilloscope-waveforms",
+      "src": "/assets/film-campaigns/oscilloscope-native-waveform-comparison.mp4",
+      "duration": 22.28
+    },
+    {
+      "product": "Adigun FreeDocEditor",
+      "brand": "Trading",
+      "film": "product-adigunfreedoceditor-slides",
+      "src": "/assets/film-campaigns/freedoc-native-authored-slides.mp4",
+      "duration": 20.580998
+    },
+    {
+      "product": "Adigun GamesBank",
+      "brand": "Trading",
+      "film": "product-adigungamesbank-world-football",
+      "src": "/assets/film-campaigns/gamesbank-native-world-football.mp4",
+      "duration": 33.234014
+    },
+    {
+      "product": "AdigunBible",
+      "brand": "Evangelist",
+      "film": "product-adigunbible-chapter-search",
+      "src": "/assets/film-campaigns/bible-native-chapter-search.mp4",
+      "duration": 23.225986
+    },
+    {
+      "product": "Adigun-AiBible",
+      "brand": "Evangelist",
+      "film": "product-adigunaibible-concordance",
+      "src": "/assets/film-campaigns/aibible-native-source-concordance.mp4",
+      "duration": 22.738005
+    },
+    {
+      "product": "AdigunCyberSpace",
+      "brand": "AI",
+      "film": "product-adiguncyberspace-firewall-evidence",
+      "src": "/assets/film-campaigns/cyberspace-native-firewall-evidence.mp4",
+      "duration": 16.680998
+    },
+    {
+      "product": "AdigunMachineLearning",
+      "brand": "AI",
+      "film": "product-adigunmachinelearning-classification",
+      "src": "/assets/film-campaigns/machinelearning-native-classification.mp4",
+      "duration": 21.486984
+    },
+    {
+      "product": "AdigunDrawSheet",
+      "brand": "Trading",
+      "film": "product-adigundrawsheet-mermaid",
+      "src": "/assets/film-campaigns/drawsheet-native-authored-mermaid.mp4",
+      "duration": 23.24
+    },
+    {
+      "product": "AdigunPanelMaster",
+      "brand": "Elektroniker",
+      "film": "product-adigunpanelmaster-relay-copy",
+      "src": "/assets/film-campaigns/panelmaster-native-relay-copy.mp4",
+      "duration": 22.343991
+    },
+    {
+      "product": "AdigunMultiEditor",
+      "brand": "Elektroniker",
+      "film": "product-adigunmultieditor-rc-transient",
+      "src": "/assets/film-campaigns/multieditor-native-rc-transient.mp4",
+      "duration": 18.501995
+    },
+    {
+      "product": "AdigunIoT",
+      "brand": "Trading",
+      "film": "product-adiguniot-sensor-sensitivity",
+      "src": "/assets/film-campaigns/iot-native-sensor-sensitivity.mp4",
+      "duration": 22.710023
+    },
+    {
+      "product": "AdigunSpice",
+      "brand": "Elektroniker",
+      "film": "product-adigunspice-highpass",
+      "src": "/assets/film-campaigns/spice-native-highpass-ac.mp4",
+      "duration": 21.887982
+    },
+    {
+      "product": "AdigunElectPlan",
+      "brand": "Elektroniker",
+      "film": "product-adigunelectplan-relay-project",
+      "src": "/assets/film-campaigns/electplan-native-relay-project.mp4",
+      "duration": 21.25102
+    },
+    {
+      "product": "AdigunGTA2027",
+      "brand": "Trading",
+      "film": "product-adigungta2027-drawbridge",
+      "src": "/assets/film-campaigns/gta-drawbridge-native-trial.mp4",
+      "duration": 28.676009
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 // Generated from published campaign files. Refreshed before release tests.
 export const publicVideoSizes = Object.freeze({
   "/assets/film-campaigns/aibible-native-source-concordance.mp4": 861705,
+  "/assets/film-campaigns/autocad-native-pressure-connectivity.mp4": 1106921,
   "/assets/film-campaigns/autocad-native-studio.mp4": 1424655,
   "/assets/film-campaigns/bible-native-chapter-search.mp4": 949815,
   "/assets/film-campaigns/brand-ai-native-83bb3239412b.mp4": 527976,
@@ -24,6 +25,7 @@ export const publicVideoSizes = Object.freeze({
   "/assets/film-campaigns/drawsheet-native-authored-mermaid.mp4": 883332,
   "/assets/film-campaigns/drawsheet-native-workflow.mp4": 2947756,
   "/assets/film-campaigns/electplan-native-bf7fd50fd169.mp4": 2019641,
+  "/assets/film-campaigns/electplan-native-relay-project.mp4": 748899,
   "/assets/film-campaigns/electrocad-native-overload-trip.mp4": 1477981,
   "/assets/film-campaigns/electrocad-native-studio-dd8589c513dd.mp4": 1966911,
   "/assets/film-campaigns/electronicer-commissioning-048ad6d3a38d.mp4": 479695,

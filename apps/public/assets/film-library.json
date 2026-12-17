@@ -3976,6 +3976,136 @@
           }
         ]
       }
+    },
+    {
+      "id": "product-adigunaiautocad-connectivity",
+      "productId": "product-adigunaiautocad",
+      "title": "AdigunAiAutoCad · Review pressure-signal connections and export findings",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/autocad-native-pressure-connectivity.mp4",
+      "poster": "/assets/film-campaigns/autocad-native-pressure-connectivity.jpg",
+      "captions": "/assets/film-campaigns/autocad-native-pressure-connectivity.en.vtt",
+      "duration": 29.239002,
+      "story": [
+        "Open an independent editable copy of the real XT5 pressure-transducer drawing. Its voltage-mode setup and unassigned equipment limits remain visible.",
+        "Open the actual project connectivity report: nine project nets and 42 resolved cross-sheet links.",
+        "Keep the current-sheet review warning visible: six open wire endpoints and one unconnected component pin. This is not electrical suitability or safety approval.",
+        "Filter the real authored wire list to transducer-output-1, the B2 analog-voltage connection.",
+        "Use native Locate wire to select the actual signal geometry. No live process or physical equipment is claimed.",
+        "Download the genuine electrical-check JSON and terminal-list CSV, preserving actual findings and connected terminal references."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigunaiautocad.hephzibahbehulah.com/",
+      "source": "https://adigunaiautocad.hephzibahbehulah.com/?example=terminal-marshalling&sheet=marshalling-analog-pressure#studio",
+      "sourceKind": "verified-recording",
+      "sha256": "4b77ef479e36dcea3d079ce98faa0c477852aef82bb8880879fe237aa1bdc0d4",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 3.819,
+            "text": "Open an independent editable copy of the real XT5 pressure-transducer drawing. Its voltage-mode setup and unassigned equipment limits remain visible."
+          },
+          {
+            "start": 3.819,
+            "end": 8.151,
+            "text": "Open the actual project connectivity report: nine project nets and 42 resolved cross-sheet links."
+          },
+          {
+            "start": 8.151,
+            "end": 13.016,
+            "text": "Keep the current-sheet review warning visible: six open wire endpoints and one unconnected component pin. This is not electrical suitability or safety approval."
+          },
+          {
+            "start": 13.016,
+            "end": 16.547,
+            "text": "Filter the real authored wire list to transducer-output-1, the B2 analog-voltage connection."
+          },
+          {
+            "start": 16.547,
+            "end": 26.235,
+            "text": "Use native Locate wire to select the actual signal geometry. No live process or physical equipment is claimed."
+          },
+          {
+            "start": 26.235,
+            "end": 29.239,
+            "text": "Download the genuine electrical-check JSON and terminal-list CSV, preserving actual findings and connected terminal references."
+          }
+        ]
+      }
+    },
+    {
+      "id": "product-adigunelectplan-relay-project",
+      "productId": "product-adigunelectplan",
+      "title": "AdigunElectPlan · Edit a relay drawing and download the native project",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/electplan-native-relay-project.mp4",
+      "poster": "/assets/film-campaigns/electplan-native-relay-project.jpg",
+      "captions": "/assets/film-campaigns/electplan-native-relay-project.en.vtt",
+      "duration": 21.25102,
+      "story": [
+        "Open the native Self-holding relay example, retaining OpenECraft attribution. This is an editable drawing, not a physical relay simulation.",
+        "Use the native View ribbon to zoom the actual circuit drawing.",
+        "Change the real control-page description to DEMO relay control through native Properties.",
+        "Open the same project’s native terminal-diagram page and fit it to the viewport.",
+        "Open its actual connection-list report page. Generated documentation is not installation approval.",
+        "Download the genuine six-page editable project; its native JSON retains the authored page description."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigunelectplan.hephzibahbehulah.com/#studio",
+      "source": "https://adigunelectplan.hephzibahbehulah.com/#studio",
+      "sourceKind": "verified-recording",
+      "sha256": "f3c97fa2bc97e06b49456e10bf976bea4f91b7d0785b6f4646c05900ab347585",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 3.366,
+            "text": "Open the native Self-holding relay example, retaining OpenECraft attribution. This is an editable drawing, not a physical relay simulation."
+          },
+          {
+            "start": 3.366,
+            "end": 6.567,
+            "text": "Use the native View ribbon to zoom the actual circuit drawing."
+          },
+          {
+            "start": 6.567,
+            "end": 10.762,
+            "text": "Change the real control-page description to DEMO relay control through native Properties."
+          },
+          {
+            "start": 10.762,
+            "end": 14.536,
+            "text": "Open the same project’s native terminal-diagram page and fit it to the viewport."
+          },
+          {
+            "start": 14.536,
+            "end": 18.232,
+            "text": "Open its actual connection-list report page. Generated documentation is not installation approval."
+          },
+          {
+            "start": 18.232,
+            "end": 21.251,
+            "text": "Download the genuine six-page editable project; its native JSON retains the authored page description."
+          }
+        ]
+      }
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.819
+Open an independent editable copy of the real XT5 pressure-transducer drawing. Its voltage-mode setup and unassigned equipment limits remain visible.
+
+00:00:03.819 --> 00:00:08.151
+Open the actual project connectivity report: nine project nets and 42 resolved cross-sheet links.
+
+00:00:08.151 --> 00:00:13.016
+Keep the current-sheet review warning visible: six open wire endpoints and one unconnected component pin. This is not electrical suitability or safety approval.
+
+00:00:13.016 --> 00:00:16.547
+Filter the real authored wire list to transducer-output-1, the B2 analog-voltage connection.
+
+00:00:16.547 --> 00:00:26.235
+Use native Locate wire to select the actual signal geometry. No live process or physical equipment is claimed.
+
+00:00:26.235 --> 00:00:29.239
+Download the genuine electrical-check JSON and terminal-list CSV, preserving actual findings and connected terminal references.
