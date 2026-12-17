@@ -9,9 +9,10 @@ http.createServer(async(req,res)=>{
  if(!['GET','HEAD'].includes(req.method)){res.writeHead(405);res.end('Read-only front-end preview');return;}
  const url=new URL(req.url,'http://preview.local');
  if(url.pathname.startsWith('/api/')){res.writeHead(503,{'Content-Type':'application/json'});res.end(JSON.stringify({error:'Backend unavailable in this front-end preview'}));return;}
+ if(url.pathname==='/'&&url.searchParams.has('entered')){url.searchParams.delete('entered');res.writeHead(308,{Location:'/hephzibahbehulah'+url.search});res.end();return;}
  const canonical=canonicalPublicPath(url.pathname);
  if(canonical&&canonical!==url.pathname){res.writeHead(308,{Location:canonical+url.search});res.end();return;}
- let base=root; let asset=publicPages[canonical]||url.pathname; if(url.pathname==='/'&&!url.searchParams.has('entered'))asset='/intro-preview.html';
+ let base=root; let asset=publicPages[canonical]||url.pathname; if(url.pathname==='/')asset='/intro-preview.html';
  if(asset.startsWith('/css/'))base=resolve(root,'../../packages/shared-ui');
  if(asset.startsWith('/js/'))base=resolve(root,'../../');
  const path=resolve(base,'.'+asset);

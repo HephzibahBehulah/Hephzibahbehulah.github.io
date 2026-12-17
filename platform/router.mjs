@@ -23,10 +23,11 @@ export function resolveRoute(url,previewHost){
   if(path.startsWith('/api/member/'))return {kind:'member',privateHost:false};
   if(path==='/api/chat'&&mainHost)return {kind:'public-ai',privateHost:false};
   if(mainHost){
+    if(path==='/'&&url.searchParams.has('entered')){const params=new URLSearchParams(url.search);params.delete('entered');return {kind:'redirect',privateHost:false,location:'/hephzibahbehulah',search:params.toString()};}
     const canonical=canonicalPublicPath(decoded);
     if(canonical&&canonical!==path)return {kind:'redirect',privateHost:false,location:canonical};
     if(canonical==='/account')return {kind:'account',privateHost:false};
-    if(canonical)return {kind:'legacy',privateHost:false,path:canonical==='/'&&!url.searchParams.has('entered')?'/intro-preview.html':publicPages[canonical]};
+    if(canonical)return {kind:'legacy',privateHost:false,path:canonical==='/'?'/intro-preview.html':publicPages[canonical]};
   }
   if(['/account','/account/','/account.html'].includes(path))return {kind:'account',privateHost:false};
   if(['/_hb/admin-accounts-ui.js','/_hb/admin-security-ui.js','/_hb/adigunsps-admin-ui.js','/_hb/adigunsps-admin-client.mjs'].includes(decoded))return {kind:'reject',status:404};
@@ -66,7 +67,7 @@ export function createPlatform({legacy,cyberAI,publicAIService=publicAI,memberAu
     }
     const isPage=route.kind==='app'&&route.path.endsWith('.html')||route.kind==='legacy'&&(!/\.[a-z0-9]+$/i.test(url.pathname)||url.pathname.endsWith('.html'));
     if(['GET','HEAD'].includes(request.method)&&isPage){const headers=new Headers(request.headers);headers.delete('if-none-match');headers.delete('if-modified-since');request=new Request(request,{headers});}
-    if(route.kind==='redirect'){const next=new URL(route.location,url);next.search=url.search;next.hash=url.hash;return Response.redirect(next.toString(),308);}
+    if(route.kind==='redirect'){const next=new URL(route.location,url);next.search=route.search===undefined?url.search:route.search;next.hash=url.hash;return Response.redirect(next.toString(),308);}
     let visit;
     const publicStatusPage=url.hostname==='engineering.'+ROOT&&url.pathname==='/status';
     if(url.hostname!==ROOT&&!preview&&!publicStatusPage&&(isPage||url.pathname.startsWith('/api/'))){

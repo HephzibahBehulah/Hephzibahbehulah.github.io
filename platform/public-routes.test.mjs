@@ -45,3 +45,4 @@ test('public navigation source uses clean URLs and clean sitemap entries',()=>{
  assert.equal(publicUrl('portfolio.html'),null);
  assert.equal(publicUrl('resources.html'),null);
 });
+test('legacy entered query redirects to clean home and retains other values',async()=>{const worker=createPlatform({});const response=await worker.fetch(new Request(origin+'/?entered=1&lang=de'));assert.equal(response.status,308);assert.equal(response.headers.get('location'),origin+'/hephzibahbehulah?lang=de');assert.equal(resolveRoute(new URL(origin+'/')).path,'/intro-preview.html');assert.equal(resolveRoute(new URL(origin+'/hephzibahbehulah')).path,'/index.html');});
