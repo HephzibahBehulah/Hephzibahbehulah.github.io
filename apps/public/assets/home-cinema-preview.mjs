@@ -7,3 +7,8 @@ document.body.append(controls);let paused=matchMedia('(prefers-reduced-motion: r
 video.addEventListener('playing',()=>layer.classList.remove('fallback'));
 
 matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change',e=>{paused=e.matches;sync()});
+// Animate only visible surfaces; all existing content and hit targets stay intact.
+const livingCards=document.querySelectorAll('.home-main article,.home-main .home-section,.home-main .home-capability,.home-main .home-brand-card,.home-main .ai-card,.home-main .os-panel');
+const visibility=new IntersectionObserver(entries=>{for(const entry of entries)entry.target.classList.toggle('is-in-view',entry.isIntersecting)},{threshold:.03});
+for(const [i,card]of livingCards.entries()){card.classList.add('home-living-card');card.style.setProperty('--living-delay',`${-(i%6)*2}s`);visibility.observe(card)}
+const tree=document.querySelector('.home-network');if(tree)visibility.observe(tree);
