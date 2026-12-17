@@ -1,0 +1,27 @@
+{
+  "films": [
+    {
+      "src": "http://127.0.0.1:8792/assets/entrance/nature-bay.mp4",
+      "width": 1920,
+      "height": 1080,
+      "muted": true,
+      "duration": 12.012,
+      "time": 0.2316,
+      "id": "nature-bay",
+      "mobileOverflow": false,
+      "timeAdvances": true
+    },
+    {
+      "src": "http://127.0.0.1:8792/assets/entrance/city-night.mp4",
+      "width": 1920,
+      "height": 1080,
+      "muted": true,
+      "duration": 12.012,
+      "time": 0.2236,
+      "id": "city-night",
+      "mobileOverflow": false,
+      "timeAdvances": true
+    }
+  ],
+  "passed": true
+}
