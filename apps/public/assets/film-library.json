@@ -3852,6 +3852,130 @@
           }
         ]
       }
+    },
+    {
+      "id": "product-adigunspice-highpass",
+      "productId": "product-adigunspice",
+      "title": "AdigunSpice · Native high-pass AC sweep and plot export",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/spice-native-highpass-ac.mp4",
+      "poster": "/assets/film-campaigns/spice-native-highpass-ac.jpg",
+      "captions": "/assets/film-campaigns/spice-native-highpass-ac.en.vtt",
+      "duration": 21.887982,
+      "story": [
+        "Inspect the actual public RC high-pass example: 1 kohm and 1 microfarad. Pause the live simulation before the separate analysis.",
+        "Select the native AC sweep from the real Analysis menu.",
+        "The actual 1 Hz to 1 MHz sweep reports minus 3 dB at 160 Hz, close to the ideal 159.15 Hz corner. This is a model, not measured hardware.",
+        "Keep the real computed sweep as a native reference trace.",
+        "Download the actual analysis plot as a PNG."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigunspice.hephzibahbehulah.com/#studio",
+      "source": "https://adigunspice.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "f6f4b0c72cdf15c389570dec129c67908d7bd042a9968fd7e82803c947c9af83",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 3.221,
+            "text": "Inspect the actual public RC high-pass example: 1 kohm and 1 microfarad. Pause the live simulation before the separate analysis."
+          },
+          {
+            "start": 3.221,
+            "end": 10.114,
+            "text": "Select the native AC sweep from the real Analysis menu."
+          },
+          {
+            "start": 10.114,
+            "end": 15.431,
+            "text": "The actual 1 Hz to 1 MHz sweep reports minus 3 dB at 160 Hz, close to the ideal 159.15 Hz corner. This is a model, not measured hardware."
+          },
+          {
+            "start": 15.431,
+            "end": 18.885,
+            "text": "Keep the real computed sweep as a native reference trace."
+          },
+          {
+            "start": 18.885,
+            "end": 21.888,
+            "text": "Download the actual analysis plot as a PNG."
+          }
+        ]
+      }
+    },
+    {
+      "id": "product-adigunelectrocad-overload",
+      "productId": "product-adigunelectrocad",
+      "title": "AdigunElectroCAD · Manual overload input and native motor stop",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/electrocad-native-overload-trip.mp4",
+      "poster": "/assets/film-campaigns/electrocad-native-overload-trip.jpg",
+      "captions": "/assets/film-campaigns/electrocad-native-overload-trip.en.vtt",
+      "duration": 24.506984,
+      "story": [
+        "Inspect the connected nominal motor model running at 1470 rpm and 7.5 kW after the real START input.",
+        "Select F1 and inspect the actual live overload input in component properties.",
+        "Manually trip the model through its live input: the overload normally closed contact opens. This does not measure a certified thermal curve.",
+        "Inspect the connected motor: the native model now reports STANDBY. No real motor or transient mechanics is claimed.",
+        "Stop the native simulation. Live overrides are discarded and the design is restored.",
+        "Inspect the original F1 design: Tripped is unchecked. No automatic hardware reset or restart is claimed."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigunelectrocad.hephzibahbehulah.com/#studio",
+      "source": "https://adigunelectrocad.hephzibahbehulah.com/#studio",
+      "sourceKind": "verified-recording",
+      "sha256": "f8b16bcae9ac8c6512440cef03f86e3fa68c98b92a5d35590ced9611d704d591",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 5.418,
+            "text": "Inspect the connected nominal motor model running at 1470 rpm and 7.5 kW after the real START input."
+          },
+          {
+            "start": 5.418,
+            "end": 7.808,
+            "text": "Select F1 and inspect the actual live overload input in component properties."
+          },
+          {
+            "start": 7.808,
+            "end": 13.147,
+            "text": "Manually trip the model through its live input: the overload normally closed contact opens. This does not measure a certified thermal curve."
+          },
+          {
+            "start": 13.147,
+            "end": 17.297,
+            "text": "Inspect the connected motor: the native model now reports STANDBY. No real motor or transient mechanics is claimed."
+          },
+          {
+            "start": 17.297,
+            "end": 21.504,
+            "text": "Stop the native simulation. Live overrides are discarded and the design is restored."
+          },
+          {
+            "start": 21.504,
+            "end": 24.507,
+            "text": "Inspect the original F1 design: Tripped is unchecked. No automatic hardware reset or restart is claimed."
+          }
+        ]
+      }
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."

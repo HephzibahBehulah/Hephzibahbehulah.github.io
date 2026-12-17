@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.418
+Inspect the connected nominal motor model running at 1470 rpm and 7.5 kW after the real START input.
+
+00:00:05.418 --> 00:00:07.808
+Select F1 and inspect the actual live overload input in component properties.
+
+00:00:07.808 --> 00:00:13.147
+Manually trip the model through its live input: the overload normally closed contact opens. This does not measure a certified thermal curve.
+
+00:00:13.147 --> 00:00:17.297
+Inspect the connected motor: the native model now reports STANDBY. No real motor or transient mechanics is claimed.
+
+00:00:17.297 --> 00:00:21.504
+Stop the native simulation. Live overrides are discarded and the design is restored.
+
+00:00:21.504 --> 00:00:24.507
+Inspect the original F1 design: Tripped is unchecked. No automatic hardware reset or restart is claimed.

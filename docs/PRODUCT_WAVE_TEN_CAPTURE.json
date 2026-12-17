@@ -1,0 +1,133 @@
+{
+  "captures": [
+    {
+      "slug": "adigunspice",
+      "productId": "product-adigunspice",
+      "sourceURL": "https://adigunspice.hephzibahbehulah.com/",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "startedAt": "2026-12-17T06:28:40.005Z",
+      "actions": [
+        {
+          "label": "native-highpass-schematic",
+          "at": "2026-12-17T06:29:33.175Z"
+        },
+        {
+          "label": "native-ac-analysis-selection",
+          "at": "2026-12-17T06:29:36.396Z"
+        },
+        {
+          "label": "native-highpass-ac-result",
+          "at": "2026-12-17T06:29:43.289Z"
+        },
+        {
+          "label": "native-reference-trace",
+          "at": "2026-12-17T06:29:48.606Z"
+        },
+        {
+          "label": "actual-native-plot-export",
+          "at": "2026-12-17T06:29:52.060Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T06:29:55.063Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T06:29:32.977Z",
+        "x": 1260,
+        "y": 700,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "example": "RC high-pass, 160 Hz",
+        "resistanceOhms": 1000,
+        "capacitanceFarads": 0.000001,
+        "nativeCutoffLabel": "−3 dB at 160 Hz",
+        "idealCutoffHz": 159.15494309189535,
+        "analysis": "Native AC sweep 1 Hz to 1 MHz",
+        "liveSimulationPausedBeforeAnalysis": true,
+        "reference": "Actual Keep as reference control",
+        "download": {
+          "name": "ac.png",
+          "bytes": 22191,
+          "sha256": "560dea049f055a5a546c5e31f61d623071782d81ae7413b7673c6ff94e2dbed9"
+        },
+        "scope": "Native educational model of the public passive example; no measured hardware, general device-model accuracy or manufacturing verification. No application clocks, fixture state or engine commands patched."
+      },
+      "finalURL": "https://adigunspice.hephzibahbehulah.com/#studio",
+      "passed": true,
+      "raw": "work/product_wave_ten/page@0a43d253d9018d7ce280694370899730.webm",
+      "rawBirthTime": "2026-12-17T06:28:45.258Z"
+    },
+    {
+      "slug": "adigunelectrocad",
+      "productId": "product-adigunelectrocad",
+      "sourceURL": "https://adigunelectrocad.hephzibahbehulah.com/#studio",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "startedAt": "2026-12-17T06:33:54.969Z",
+      "actions": [
+        {
+          "label": "native-healthy-nominal-motor",
+          "at": "2026-12-17T06:34:13.965Z"
+        },
+        {
+          "label": "native-live-overload-input",
+          "at": "2026-12-17T06:34:19.383Z"
+        },
+        {
+          "label": "native-overload-contact-open",
+          "at": "2026-12-17T06:34:21.773Z"
+        },
+        {
+          "label": "native-motor-standby-after-trip",
+          "at": "2026-12-17T06:34:27.112Z"
+        },
+        {
+          "label": "native-stop-restores-design",
+          "at": "2026-12-17T06:34:31.262Z"
+        },
+        {
+          "label": "native-original-untripped-design",
+          "at": "2026-12-17T06:34:35.469Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T06:34:38.472Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T06:34:13.802Z",
+        "x": 1260,
+        "y": 700,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "example": "Siemens DOL starter · 7.5 kW",
+        "initialMotor": "1470 rpm / 7.5 kW nominal point",
+        "actualLiveTripInput": true,
+        "overloadNcAfterTrip": "OPEN",
+        "motorAfterTrip": "STANDBY",
+        "stopRestoredOriginalTrippedFalse": true,
+        "scope": "Manual live-input fault in a nominal educational circuit. No automatic thermal-curve timing, measured motor dynamics, hardware or certified protection claim. Native visible controls only; no application clocks/engine state patched."
+      },
+      "finalURL": "https://adigunelectrocad.hephzibahbehulah.com/#studio",
+      "passed": true,
+      "raw": "work/product_wave_ten/page@adcd5c4be5bc1931a0a9bc4e33a9199d.webm",
+      "rawBirthTime": "2026-12-17T06:33:59.979Z"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

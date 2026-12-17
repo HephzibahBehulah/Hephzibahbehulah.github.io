@@ -1,6 +1,6 @@
 {
   "publishedProducts": 23,
-  "publishedFilms": 63,
+  "publishedFilms": 65,
   "excludedRepositories": [
     "AdigunControl",
     "hallo",
@@ -162,7 +162,8 @@
         }
       ],
       "nextCandidate": "Construct a small fresh synthetic control circuit, rather than reopen the starter template",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adigunelectrocad-overload"
     },
     {
       "product": "AdigunPowerLab",
@@ -616,7 +617,8 @@
         }
       ],
       "nextCandidate": "A different supported native netlist experiment, with actual solved output and export",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adigunspice-highpass"
     },
     {
       "product": "AdigunElectPlan",
@@ -721,10 +723,10 @@
     }
   ],
   "preparedAdditionalBrandFilms": 0,
-  "targetFilmsAfterBatch": 63,
+  "targetFilmsAfterBatch": 65,
   "lastCompletedAdditionalBrandFilms": 4,
   "preparedAdditionalProductFilms": 0,
-  "baselinePublishedFilms": 61,
+  "baselinePublishedFilms": 63,
   "lastCompletedAdditionalProductFilms": 2,
   "publicationState": "Release candidate; verify production before claiming this wave live",
   "completedFreshAdditionalProducts": [
@@ -746,7 +748,9 @@
     "adigunEplanAI",
     "AdigunSimulator",
     "AdigunLightDesign",
-    "AdigunPanelMaster"
+    "AdigunPanelMaster",
+    "AdigunSpice",
+    "AdigunElectroCAD"
   ],
-  "remainingFreshAdditionalProducts": 4
+  "remainingFreshAdditionalProducts": 2
 }

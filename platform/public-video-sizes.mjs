@@ -24,6 +24,7 @@ export const publicVideoSizes = Object.freeze({
   "/assets/film-campaigns/drawsheet-native-authored-mermaid.mp4": 883332,
   "/assets/film-campaigns/drawsheet-native-workflow.mp4": 2947756,
   "/assets/film-campaigns/electplan-native-bf7fd50fd169.mp4": 2019641,
+  "/assets/film-campaigns/electrocad-native-overload-trip.mp4": 1477981,
   "/assets/film-campaigns/electrocad-native-studio-dd8589c513dd.mp4": 1966911,
   "/assets/film-campaigns/electronicer-commissioning-048ad6d3a38d.mp4": 479695,
   "/assets/film-campaigns/eplan-native-voltage-drop.mp4": 1073511,
@@ -82,6 +83,7 @@ export const publicVideoSizes = Object.freeze({
   "/assets/film-campaigns/simulator-native-lowpass-cutoff.mp4": 1114749,
   "/assets/film-campaigns/simulator-native-studio-18ccb67f96c0.mp4": 1739073,
   "/assets/film-campaigns/spice-native-97a277a847c7.mp4": 577485,
+  "/assets/film-campaigns/spice-native-highpass-ac.mp4": 875213,
   "/assets/film-campaigns/sps-native-structured-text-or.mp4": 813065,
   "/assets/film-campaigns/token-count-72805f7887f3.mp4": 282122,
   "/assets/film-campaigns/token-native-sensor-scaling.mp4": 460141

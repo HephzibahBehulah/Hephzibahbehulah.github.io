@@ -1,0 +1,99 @@
+[
+  {
+    "id": "product-adigunspice-highpass",
+    "raw": "work/product_wave_ten/page@0a43d253d9018d7ce280694370899730.webm",
+    "rawSha256": "47d2fe13800a9b7e712c7e926f4b3a0cf225788d3615e8c2c79191f66884df62",
+    "rawShots": [
+      {
+        "start": 51.118,
+        "duration": 21.888
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Decoded magenta editorial preroll slate removed from published media",
+    "syncSlateLastFrame": 1272,
+    "syncSlateFirstClearSeconds": 50.92,
+    "outputSha256": "f6f4b0c72cdf15c389570dec129c67908d7bd042a9968fd7e82803c947c9af83",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "21.887982",
+        "size": "875213"
+      }
+    },
+    "observed": {
+      "example": "RC high-pass, 160 Hz",
+      "resistanceOhms": 1000,
+      "capacitanceFarads": 1e-06,
+      "nativeCutoffLabel": "\u22123 dB at 160 Hz",
+      "idealCutoffHz": 159.15494309189535,
+      "analysis": "Native AC sweep 1 Hz to 1 MHz",
+      "liveSimulationPausedBeforeAnalysis": true,
+      "reference": "Actual Keep as reference control",
+      "download": {
+        "name": "ac.png",
+        "bytes": 22191,
+        "sha256": "560dea049f055a5a546c5e31f61d623071782d81ae7413b7673c6ff94e2dbed9"
+      },
+      "scope": "Native educational model of the public passive example; no measured hardware, general device-model accuracy or manufacturing verification. No application clocks, fixture state or engine commands patched."
+    }
+  },
+  {
+    "id": "product-adigunelectrocad-overload",
+    "raw": "work/product_wave_ten/page@adcd5c4be5bc1931a0a9bc4e33a9199d.webm",
+    "rawSha256": "f2cf593167f5ca8feaff4121cef18c7d8ab6b2fe5eb004a63773408ab2cf3861",
+    "rawShots": [
+      {
+        "start": 17.043,
+        "duration": 24.507
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Decoded magenta editorial preroll slate removed from published media",
+    "syncSlateLastFrame": 421,
+    "syncSlateFirstClearSeconds": 16.88,
+    "outputSha256": "f8b16bcae9ac8c6512440cef03f86e3fa68c98b92a5d35590ced9611d704d591",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "24.506984",
+        "size": "1477981"
+      }
+    },
+    "observed": {
+      "example": "Siemens DOL starter \u00b7 7.5 kW",
+      "initialMotor": "1470 rpm / 7.5 kW nominal point",
+      "actualLiveTripInput": true,
+      "overloadNcAfterTrip": "OPEN",
+      "motorAfterTrip": "STANDBY",
+      "stopRestoredOriginalTrippedFalse": true,
+      "scope": "Manual live-input fault in a nominal educational circuit. No automatic thermal-curve timing, measured motor dynamics, hardware or certified protection claim. Native visible controls only; no application clocks/engine state patched."
+    }
+  }
+]
