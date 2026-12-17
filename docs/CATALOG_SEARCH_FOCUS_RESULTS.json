@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "width": 1600,
+      "queryFocused": true,
+      "enterFiltersActualFilm": true,
+      "reset40": true,
+      "noResults": true,
+      "escapeFocus": true
+    },
+    {
+      "width": 390,
+      "queryFocused": true,
+      "enterFiltersActualFilm": true,
+      "reset40": true,
+      "noResults": true,
+      "escapeFocus": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}
