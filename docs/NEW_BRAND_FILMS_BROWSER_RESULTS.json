@@ -1,0 +1,111 @@
+{
+  "films": [
+    {
+      "id": "brand-elektroniker-workflow-montage",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 30,
+      "time": 0.395584,
+      "controls": true,
+      "src": "/assets/film-campaigns/brand-elektroniker-workflow-montage.mp4",
+      "timeAdvances": true,
+      "overflow": false,
+      "noAutoAudio": true
+    },
+    {
+      "id": "brand-ai-workflow-montage",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 24,
+      "time": 0.30737,
+      "controls": true,
+      "src": "/assets/film-campaigns/brand-ai-workflow-montage.mp4",
+      "timeAdvances": true,
+      "overflow": false,
+      "noAutoAudio": true
+    },
+    {
+      "id": "brand-evangelist-workflow-montage",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 24,
+      "time": 0.306192,
+      "controls": true,
+      "src": "/assets/film-campaigns/brand-evangelist-workflow-montage.mp4",
+      "timeAdvances": true,
+      "overflow": false,
+      "noAutoAudio": true
+    },
+    {
+      "id": "brand-politics-open-square-original",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 18,
+      "time": 0.310758,
+      "controls": true,
+      "src": "/assets/film-campaigns/brand-politics-open-square-original.mp4",
+      "timeAdvances": true,
+      "overflow": false,
+      "noAutoAudio": true
+    },
+    {
+      "id": "brand-elektroniker-workflow-montage",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 30,
+      "time": 0.401176,
+      "controls": true,
+      "src": "/assets/film-campaigns/brand-elektroniker-workflow-montage.mp4",
+      "timeAdvances": true,
+      "overflow": false,
+      "noAutoAudio": true
+    },
+    {
+      "id": "brand-ai-workflow-montage",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 24,
+      "time": 0.328608,
+      "controls": true,
+      "src": "/assets/film-campaigns/brand-ai-workflow-montage.mp4",
+      "timeAdvances": true,
+      "overflow": false,
+      "noAutoAudio": true
+    },
+    {
+      "id": "brand-evangelist-workflow-montage",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 24,
+      "time": 0.290465,
+      "controls": true,
+      "src": "/assets/film-campaigns/brand-evangelist-workflow-montage.mp4",
+      "timeAdvances": true,
+      "overflow": false,
+      "noAutoAudio": true
+    },
+    {
+      "id": "brand-politics-open-square-original",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 18,
+      "time": 0.333436,
+      "controls": true,
+      "src": "/assets/film-campaigns/brand-politics-open-square-original.mp4",
+      "timeAdvances": true,
+      "overflow": false,
+      "noAutoAudio": true
+    }
+  ],
+  "errors": [],
+  "reducedMotionBackgroundPaused": true,
+  "passed": true
+}

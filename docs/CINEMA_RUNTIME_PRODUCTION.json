@@ -1,0 +1,39 @@
+{
+  "observedAt": "2026-12-17T03:12:54.509595+00:00",
+  "pr": 256,
+  "testedHead": "380abe590354ef2e83545586571175106f65deef",
+  "merge": "22d72871202ec9c7a65327b2ace8ada92e6f625c",
+  "deployRun": 49965439875,
+  "release": {
+    "version": "1.0.0",
+    "commitHash": "22d72871202ec9c7a65327b2ace8ada92e6f625c",
+    "buildTimestamp": "2026-12-17T03:11:15.731Z",
+    "deploymentTimestamp": "2026-12-17T03:11:16Z"
+  },
+  "files": [
+    {
+      "path": "/assets/vendor/three.module.min.js",
+      "bytes": 338908,
+      "sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+      "matchesPinnedPackage": true,
+      "normalCaHttps": true
+    },
+    {
+      "path": "/assets/vendor/three.core.min.js",
+      "bytes": 381124,
+      "sha256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+      "matchesPinnedPackage": true,
+      "normalCaHttps": true
+    }
+  ],
+  "browser": {
+    "errors": [],
+    "cameraProgress": true,
+    "pause": true,
+    "teardown": true,
+    "mobileOverflow": false,
+    "passed": true
+  },
+  "browserOrigin": "https://hephzibahbehulah.com",
+  "correction": "Earlier local-only Cinema proof did not establish public dependency availability. This verifies actual production WebGL, camera progression, pause and disposal."
+}

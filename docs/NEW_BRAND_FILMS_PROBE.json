@@ -1,0 +1,113 @@
+[
+  {
+    "id": "brand-elektroniker-workflow-montage",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "side_data_list": [
+            {}
+          ]
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "30.000000",
+        "size": "938025"
+      }
+    },
+    "sha256": "2df7cb1a2aea57dc03658f1eaf489914d10d5308cd7619b060a9d1bc7fbb65ae",
+    "decodedSampleFrameHashes": [
+      "8a8dfc79e0215f8396ef1d421afdb0a4d96579e7b987a3e17cc6d084ab5458b5",
+      "3daacd773b2f8afba815f2018251a02c9360cffc6921652114708674ba775372",
+      "e2ceae00f93ede4ca75223355bc16d3eae495603e964dd6eb7f4d5714cf1b402"
+    ]
+  },
+  {
+    "id": "brand-ai-workflow-montage",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "24.000000",
+        "size": "586675"
+      }
+    },
+    "sha256": "50981cf10fb7146d21b08f951e94652a7887b49d527c737975221bf160bfe0c1",
+    "decodedSampleFrameHashes": [
+      "d08234913df5e6873c45e3c3795ebeb305b519d463280cee527e0622e3f56df8",
+      "a39add1192051e9a6ba6052fe85546665900d30ea99ecefc17ddc42c53475d66",
+      "e749c0308b2ce4d229ebd63f31cdc0fe830ea42bebb84ffea358b36ad67a5ce8"
+    ]
+  },
+  {
+    "id": "brand-evangelist-workflow-montage",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "24.000000",
+        "size": "1026708"
+      }
+    },
+    "sha256": "934eab80731cbc320e3df09f538f994f35fb85acf1de70e38789789633a2bd71",
+    "decodedSampleFrameHashes": [
+      "9f9f25de5612e03ca6ba3e9428c39f875394cfd62d663e5518e33fb237229143",
+      "f4f0724160ab17322447603dc177b6611724174e1eb8d7b2ec98173569be28f1",
+      "0a7a39e1f10199a45d752ec3270e9454f072842cecd69bebe6dc45800cf088bb"
+    ]
+  },
+  {
+    "id": "brand-politics-open-square-original",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "18.000000",
+        "size": "1683644"
+      }
+    },
+    "sha256": "db48fbf1a2278166e9322eb49d9e1e804d0799e06da73a6d89e6b39ea94038b9",
+    "decodedSampleFrameHashes": [
+      "994e8ae282a9e2a2587857160473cfdefa42bb47ec6419fc21fff6cef853f6a3",
+      "c3cbd64c67632e0038275555875aefc6e2450e38e3cc1c77bcf640399dc87ed8",
+      "31142d8dbef71a22be32ea239b0818ad71dbeb0c51a948217c9d552179ecd8d1"
+    ]
+  }
+]
