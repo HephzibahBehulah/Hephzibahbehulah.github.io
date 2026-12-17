@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.101
+A synthetic 1 kHz source at 2 V peak. Inspect its sampled sine wave.
+
+00:00:05.101 --> 00:00:11.212
+Select Square. The native sampled RMS reads 2 V.
+
+00:00:11.212 --> 00:00:17.248
+Select Triangle. The native sampled RMS reads 1.155 V.
+
+00:00:17.248 --> 00:00:22.280
+Show the actual sample points. A finite simulated window, not hardware.

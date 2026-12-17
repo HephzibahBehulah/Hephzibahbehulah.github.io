@@ -1,0 +1,88 @@
+{
+  "captures": [
+    {
+      "slug": "adigunoscilloscope",
+      "sourceURL": "https://adigunoscilloscope.hephzibahbehulah.com/",
+      "actions": [
+        {
+          "label": "sine-ready",
+          "at": "2026-12-17T03:51:58.474Z"
+        },
+        {
+          "label": "square-rms-2V",
+          "at": "2026-12-17T03:52:03.575Z"
+        },
+        {
+          "label": "triangle-rms-1.155V",
+          "at": "2026-12-17T03:52:09.686Z"
+        },
+        {
+          "label": "sample-points",
+          "at": "2026-12-17T03:52:15.722Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T03:52:20.744Z"
+        }
+      ],
+      "startedAt": "2026-12-17T03:51:56.823Z",
+      "errors": [],
+      "observed": {
+        "sourceFrequency": 1000,
+        "peakAmplitude": 2,
+        "squareRms": 2,
+        "triangleRms": 1.155,
+        "samplesShown": true
+      },
+      "finalURL": "https://adigunoscilloscope.hephzibahbehulah.com/#studio",
+      "passed": true,
+      "raw": "work/product-wave-one/page@1ec0d762482c5a4c2dff82f13d35fdcd.webm",
+      "rawBirthTime": "2026-12-17T03:51:58.174Z"
+    },
+    {
+      "slug": "adigunpowerlab",
+      "sourceURL": "https://adigunpowerlab.hephzibahbehulah.com/",
+      "actions": [
+        {
+          "label": "worksheet-ready",
+          "at": "2026-12-17T03:53:12.280Z"
+        },
+        {
+          "label": "power-factor-0.8-current-18.042196A",
+          "at": "2026-12-17T03:53:18.375Z"
+        },
+        {
+          "label": "power-factor-1-current-14.433757A",
+          "at": "2026-12-17T03:53:24.860Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T03:53:31.861Z"
+        }
+      ],
+      "startedAt": "2026-12-17T03:53:08.402Z",
+      "errors": [],
+      "observed": {
+        "electricalInputKW": 10,
+        "lineVoltage": 400,
+        "cases": [
+          {
+            "displacementPF": 0.8,
+            "currentA": 18.042196
+          },
+          {
+            "displacementPF": 1,
+            "currentA": 14.433757
+          }
+        ],
+        "model": "Balanced sinusoidal three-phase educational estimate, not installation approval"
+      },
+      "finalURL": "https://adigunpowerlab.hephzibahbehulah.com/#/tools",
+      "passed": true,
+      "raw": "work/product-wave-one/page@d496bc1e5b47556df82e7c5297762818.webm",
+      "rawBirthTime": "2026-12-17T03:53:09.595Z"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

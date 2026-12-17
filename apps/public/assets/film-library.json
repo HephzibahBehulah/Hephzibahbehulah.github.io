@@ -2755,6 +2755,106 @@
       "source": "scripts/film-scenes/civic-square.html",
       "sourceKind": "original-procedural-animation",
       "sha256": "db48fbf1a2278166e9322eb49d9e1e804d0799e06da73a6d89e6b39ea94038b9"
+    },
+    {
+      "id": "product-adigunoscilloscope-waveforms",
+      "title": "AdigunOscilloscope · Waveform RMS comparison",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/oscilloscope-native-waveform-comparison.mp4",
+      "poster": "/assets/film-campaigns/oscilloscope-native-waveform-comparison.jpg",
+      "captions": "/assets/film-campaigns/oscilloscope-native-waveform-comparison.en.vtt",
+      "duration": 22.28,
+      "story": [
+        "A synthetic 1 kHz source at 2 V peak. Inspect its sampled sine wave.",
+        "Select Square. The native sampled RMS reads 2 V.",
+        "Select Triangle. The native sampled RMS reads 1.155 V.",
+        "Show the actual sample points. A finite simulated window, not hardware."
+      ],
+      "description": "A fresh isolated native-workspace recording with synthetic inputs. Full viewport and original real-time playback; no owner files, cloud saves, clock patches or fabricated results. Editorial original instrumental is not product sound.",
+      "destination": "https://adigunoscilloscope.hephzibahbehulah.com/",
+      "source": "https://adigunoscilloscope.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "f4884359a22aae2caa4a199e885b0e984685507e59769c3bdb047313003553e1",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 5.101,
+            "text": "A synthetic 1 kHz source at 2 V peak. Inspect its sampled sine wave."
+          },
+          {
+            "start": 5.101,
+            "end": 11.212,
+            "text": "Select Square. The native sampled RMS reads 2 V."
+          },
+          {
+            "start": 11.212,
+            "end": 17.248,
+            "text": "Select Triangle. The native sampled RMS reads 1.155 V."
+          },
+          {
+            "start": 17.248,
+            "end": 22.28,
+            "text": "Show the actual sample points. A finite simulated window, not hardware."
+          }
+        ]
+      },
+      "productId": "product-adigunoscilloscope"
+    },
+    {
+      "id": "product-adigunpowerlab-three-phase",
+      "title": "AdigunPowerLab · Three-phase current comparison",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/powerlab-native-three-phase-current.mp4",
+      "poster": "/assets/film-campaigns/powerlab-native-three-phase-current.jpg",
+      "captions": "/assets/film-campaigns/powerlab-native-three-phase-current.en.vtt",
+      "duration": 19.6,
+      "story": [
+        "Open the real T04 worksheet. Enter 10 kW, 400 V and displacement power factor 0.8.",
+        "The balanced sinusoidal model calculates 18.042196 A.",
+        "Change only power factor to 1. The native estimate becomes 14.433757 A. Educational estimate, not installation approval."
+      ],
+      "description": "A fresh isolated native-workspace recording with synthetic inputs. Full viewport and original real-time playback; no owner files, cloud saves, clock patches or fabricated results. Editorial original instrumental is not product sound.",
+      "destination": "https://adigunpowerlab.hephzibahbehulah.com/#/diagram",
+      "source": "https://adigunpowerlab.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "bb7ce75cd1faf4930824e7882f0fd91d8f1e105c87b6cde48a57e4fb2dee559e",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 6.095,
+            "text": "Open the real T04 worksheet. Enter 10 kW, 400 V and displacement power factor 0.8."
+          },
+          {
+            "start": 6.095,
+            "end": 12.58,
+            "text": "The balanced sinusoidal model calculates 18.042196 A."
+          },
+          {
+            "start": 12.58,
+            "end": 19.6,
+            "text": "Change only power factor to 1. The native estimate becomes 14.433757 A. Educational estimate, not installation approval."
+          }
+        ]
+      },
+      "productId": "product-adigunpowerlab"
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."
