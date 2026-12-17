@@ -12,7 +12,7 @@ test('every public page resolves to its exact asset for GET and HEAD without a m
  for(const [route,asset] of Object.entries(publicPages))for(const method of ['GET','HEAD']){
   const response=await worker.fetch(new Request(origin+route+'?lang=de',{method}),{});
   assert.equal(response.status,200,route);
-  assert.equal(new URL(seen.at(-1).url).pathname,asset);
+  assert.equal(new URL(seen.at(-1).url).pathname,route==='/'?'/intro-preview.html':asset);
   assert.equal(new URL(seen.at(-1).url).search,'?lang=de');
   assert.equal(seen.at(-1).method,method);
   assert.match(response.headers.get('cache-control'),/no-store/);

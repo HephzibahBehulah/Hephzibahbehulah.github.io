@@ -26,7 +26,7 @@ export function resolveRoute(url,previewHost){
     const canonical=canonicalPublicPath(decoded);
     if(canonical&&canonical!==path)return {kind:'redirect',privateHost:false,location:canonical};
     if(canonical==='/account')return {kind:'account',privateHost:false};
-    if(canonical)return {kind:'legacy',privateHost:false,path:publicPages[canonical]};
+    if(canonical)return {kind:'legacy',privateHost:false,path:canonical==='/'&&!url.searchParams.has('entered')?'/intro-preview.html':publicPages[canonical]};
   }
   if(['/account','/account/','/account.html'].includes(path))return {kind:'account',privateHost:false};
   if(['/_hb/admin-accounts-ui.js','/_hb/admin-security-ui.js','/_hb/adigunsps-admin-ui.js','/_hb/adigunsps-admin-client.mjs'].includes(decoded))return {kind:'reject',status:404};

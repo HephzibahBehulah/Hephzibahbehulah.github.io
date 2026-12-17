@@ -1,0 +1,15 @@
+{
+  "football": {
+    "width": 1920,
+    "height": 1080,
+    "muted": true,
+    "time": 0.2211,
+    "src": "http://127.0.0.1:8792/assets/entrance/football.mp4"
+  },
+  "originalScoreDuration": 40,
+  "musicTimeAdvances": true,
+  "musicStartsOnClick": true,
+  "musicStops": true,
+  "mobileOverflow": false,
+  "passed": true
+}

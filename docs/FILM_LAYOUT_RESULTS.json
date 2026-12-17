@@ -1,0 +1,28 @@
+{
+  "layouts": [
+    {
+      "id": "spotlight",
+      "visibleVideoAdvances": true,
+      "mobileOverflow": false
+    },
+    {
+      "id": "worlds",
+      "visibleVideoAdvances": true,
+      "mobileOverflow": false
+    },
+    {
+      "id": "panorama",
+      "visibleVideoAdvances": true,
+      "mobileOverflow": false
+    },
+    {
+      "id": "gold",
+      "visibleVideoAdvances": true,
+      "mobileOverflow": false
+    }
+  ],
+  "errors": [],
+  "corridor": true,
+  "entry": true,
+  "passed": true
+}
