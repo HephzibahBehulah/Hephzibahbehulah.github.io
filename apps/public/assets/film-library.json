@@ -3144,6 +3144,124 @@
           }
         ]
       }
+    },
+    {
+      "id": "product-adigungamesbank-world-football",
+      "productId": "product-adigungamesbank",
+      "title": "Adigun GamesBank · World Football passing and shooting",
+      "brand": "Trading",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/gamesbank-native-world-football.mp4",
+      "poster": "/assets/film-campaigns/gamesbank-native-world-football.jpg",
+      "captions": "/assets/film-campaigns/gamesbank-native-world-football.en.vtt",
+      "duration": 33.234014,
+      "story": [
+        "World Football is an original game within AdigunGamesBank, separate from AdigunFIFA2027.",
+        "Native kickoff and keyboard movement on the actual 3D pitch.",
+        "Make a real native pass; the match record counts one pass.",
+        "Take an actual shot; no goal or match win is claimed.",
+        "Pause the native match. Approximate simulation, not full IFAB-law compliance."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigungamesbank.hephzibahbehulah.com/",
+      "source": "https://adigungamesbank.hephzibahbehulah.com/game11/",
+      "sourceKind": "verified-recording",
+      "sha256": "4a69cca52e577f4957365fbaba13f71e81c1f6e1d36569f54ffb34fb11b50f97",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 4.556,
+            "text": "World Football is an original game within AdigunGamesBank, separate from AdigunFIFA2027."
+          },
+          {
+            "start": 4.556,
+            "end": 12.552,
+            "text": "Native kickoff and keyboard movement on the actual 3D pitch."
+          },
+          {
+            "start": 12.552,
+            "end": 21.342,
+            "text": "Make a real native pass; the match record counts one pass."
+          },
+          {
+            "start": 21.342,
+            "end": 30.612,
+            "text": "Take an actual shot; no goal or match win is claimed."
+          },
+          {
+            "start": 30.612,
+            "end": 33.234,
+            "text": "Pause the native match. Approximate simulation, not full IFAB-law compliance."
+          }
+        ]
+      }
+    },
+    {
+      "id": "product-adiguniot-sensor-sensitivity",
+      "productId": "product-adiguniot",
+      "title": "AdigunIoT · Signed sensor sensitivity exercises",
+      "brand": "Trading",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/iot-native-sensor-sensitivity.mp4",
+      "poster": "/assets/film-campaigns/iot-native-sensor-sensitivity.jpg",
+      "captions": "/assets/film-campaigns/iot-native-sensor-sensitivity.en.vtt",
+      "duration": 22.710023,
+      "story": [
+        "Open the actual local Sensor Sensitivity Desk, a simulated learning activity.",
+        "A rise from 120 to 180 mV across 20 degrees gives 3 mV per degree.",
+        "A fall from 200 to 150 mV across 10 degrees gives negative 5 mV per degree.",
+        "A 20 mV rise across 40 degrees gives 0.5 mV per degree.",
+        "Replay the native exercises. No physical sensor or external telemetry is connected."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adiguniot.hephzibahbehulah.com/#studio",
+      "source": "https://adiguniot.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "8c3d5b190a55b81e54a47ecf5ebeb264e10d9aac48a0f37a2f378303e7ddca6c",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 3.044,
+            "text": "Open the actual local Sensor Sensitivity Desk, a simulated learning activity."
+          },
+          {
+            "start": 3.044,
+            "end": 8.955,
+            "text": "A rise from 120 to 180 mV across 20 degrees gives 3 mV per degree."
+          },
+          {
+            "start": 8.955,
+            "end": 14.569,
+            "text": "A fall from 200 to 150 mV across 10 degrees gives negative 5 mV per degree."
+          },
+          {
+            "start": 14.569,
+            "end": 19.654,
+            "text": "A 20 mV rise across 40 degrees gives 0.5 mV per degree."
+          },
+          {
+            "start": 19.654,
+            "end": 22.71,
+            "text": "Replay the native exercises. No physical sensor or external telemetry is connected."
+          }
+        ]
+      }
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."

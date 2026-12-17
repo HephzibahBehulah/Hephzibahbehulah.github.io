@@ -1,0 +1,122 @@
+{
+  "captures": [
+    {
+      "slug": "adigungamesbank",
+      "productId": "product-adigungamesbank",
+      "sourceURL": "https://adigungamesbank.hephzibahbehulah.com/game11/",
+      "startedAt": "2026-12-17T04:59:36.525Z",
+      "actions": [
+        {
+          "label": "actual-gamesbank-football-brief",
+          "at": "2026-12-17T04:59:43.562Z"
+        },
+        {
+          "label": "native-kickoff",
+          "at": "2026-12-17T04:59:48.118Z"
+        },
+        {
+          "label": "native-pass",
+          "at": "2026-12-17T04:59:56.114Z"
+        },
+        {
+          "label": "native-shot",
+          "at": "2026-12-17T05:00:04.904Z"
+        },
+        {
+          "label": "native-pause",
+          "at": "2026-12-17T05:00:14.174Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T05:00:16.796Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T04:59:43.372Z",
+        "x": 1260,
+        "y": 700,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "passes": 1,
+        "shots": 1,
+        "homeScore": "0",
+        "awayScore": "0",
+        "scope": "World Football within AdigunGamesBank, not pending AdigunFIFA2027. Original approximate football simulation, not full IFAB compliance. No goal or match win is claimed.",
+        "method": "Fresh public session, native kickoff/movement/pass/shot/pause only; no clock/state/storage patch."
+      },
+      "finalURL": "https://adigungamesbank.hephzibahbehulah.com/game11/",
+      "passed": true,
+      "raw": "work/product_wave_four/page@8d36c3fa7fd7354c7e36c8c51af1457e.webm",
+      "rawBirthTime": "2026-12-17T04:59:40.180Z"
+    },
+    {
+      "slug": "adiguniot",
+      "productId": "product-adiguniot",
+      "sourceURL": "https://adiguniot.hephzibahbehulah.com/",
+      "startedAt": "2026-12-17T05:00:07.074Z",
+      "actions": [
+        {
+          "label": "native-sensitivity-desk",
+          "at": "2026-12-17T05:00:16.964Z"
+        },
+        {
+          "label": "positive-sensitivity",
+          "at": "2026-12-17T05:00:20.008Z"
+        },
+        {
+          "label": "negative-sensitivity",
+          "at": "2026-12-17T05:00:25.919Z"
+        },
+        {
+          "label": "fractional-sensitivity",
+          "at": "2026-12-17T05:00:31.533Z"
+        },
+        {
+          "label": "native-replay",
+          "at": "2026-12-17T05:00:36.618Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T05:00:39.674Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T05:00:16.787Z",
+        "x": 1260,
+        "y": 700,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "cases": [
+          {
+            "selected": "3",
+            "result": "60 mV \u00f7 20 \u00b0C = 3 mV/\u00b0C."
+          },
+          {
+            "selected": "-5",
+            "result": "-50 mV \u00f7 10 \u00b0C = -5 mV/\u00b0C."
+          },
+          {
+            "selected": "0.5",
+            "result": "20 mV \u00f7 40 \u00b0C = 0.5 mV/\u00b0C."
+          }
+        ],
+        "replay": true,
+        "scope": "Native local simulated learning activity; sensitivity is signed change in output divided by temperature change. No physical sensor, external telemetry or account data."
+      },
+      "finalURL": "https://adiguniot.hephzibahbehulah.com/#studio",
+      "passed": true,
+      "raw": "work/product_wave_four/page@babe61c035dec3ce56a402b337a542af.webm",
+      "rawBirthTime": "2026-12-17T05:00:12.518Z"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}
