@@ -1,0 +1,43 @@
+{
+  "films": [
+    {
+      "id": "product-adigungta2027",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 30,
+      "controls": true,
+      "time": 0.328378
+    },
+    {
+      "id": "brand-trading-five-products",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 30,
+      "controls": true,
+      "time": 0.351735
+    },
+    {
+      "id": "product-adigungta2027",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 30,
+      "controls": true,
+      "time": 0.348694
+    },
+    {
+      "id": "brand-trading-five-products",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 30,
+      "controls": true,
+      "time": 0.332614
+    }
+  ],
+  "errors": [],
+  "tradingProducts": 5,
+  "passed": true
+}

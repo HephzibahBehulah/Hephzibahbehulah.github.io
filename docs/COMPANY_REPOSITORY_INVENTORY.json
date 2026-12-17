@@ -1,0 +1,132 @@
+{
+  "repositoryCount": 29,
+  "excluded": 4,
+  "currentCatalog": 22,
+  "confirmedLiveMissing": 1,
+  "launchPending": 1,
+  "platform": 1,
+  "rows": [
+    {
+      "repository": "AdigunFIFA2027",
+      "state": "Product exists; public URL is placeholder; preview investigation active"
+    },
+    {
+      "repository": "Hephzibah-Behulah-Global",
+      "state": "Existing company platform"
+    },
+    {
+      "repository": "AdigunGTA2027",
+      "state": "Published; missing entry; owner assigns Trading"
+    },
+    {
+      "repository": "hallo",
+      "state": "Owner-excluded"
+    },
+    {
+      "repository": "AdigunTokenCalculator",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunCyberSpace",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunGamesBank",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunControl",
+      "state": "Owner-excluded"
+    },
+    {
+      "repository": "AdigunElectPlan",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunPanelMaster",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "adigunFreeDocEditor",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunMachineLearning",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunDrawSheet",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunIoT",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunMultiEditor",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunSpice",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunCabinLighting",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunOscilloscope",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "Adigun-AiBible",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "adigunEplanAI",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunLightDesign",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunSPs",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunElectroCAD",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunBible",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "HephzibahBehulahHQ-Brand-Rules",
+      "state": "Owner-excluded"
+    },
+    {
+      "repository": "AdigunAiAutoCad",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunSimulator",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "AdigunPowerLab",
+      "state": "Published and catalogued"
+    },
+    {
+      "repository": "HephzibahBehulahUniversity",
+      "state": "Owner-excluded"
+    }
+  ],
+  "ownerAssignment": {
+    "product": "AdigunGTA2027",
+    "division": "Trading",
+    "source": "Owner instruction, corroborated by product README commit 004fbad1505c7436c237c430309e071fe2ed7f15",
+    "url": "https://github.com/HephzibahBehulahHQ/AdigunGTA2027/blob/004fbad1505c7436c237c430309e071fe2ed7f15/README.md"
+  }
+}

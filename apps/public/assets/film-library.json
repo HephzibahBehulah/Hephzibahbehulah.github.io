@@ -5,35 +5,35 @@
     {
       "id": "Elektroniker",
       "slug": "elektroniker",
-      "icon": "\u26a1",
+      "icon": "⚡",
       "color": "#22d3ee",
       "tagline": "Engineering the possibilities."
     },
     {
       "id": "Trading",
       "slug": "trading",
-      "icon": "\ud83d\udcc8",
+      "icon": "📈",
       "color": "#63d297",
       "tagline": "A new perspective on markets."
     },
     {
       "id": "AI",
       "slug": "ai",
-      "icon": "\ud83e\udd16",
+      "icon": "🤖",
       "color": "#a78bfa",
       "tagline": "Curiosity, amplified."
     },
     {
       "id": "Evangelist",
       "slug": "evangelist",
-      "icon": "\u271d\ufe0f",
+      "icon": "✝️",
       "color": "#d4af37",
       "tagline": "Faith opens new perspectives."
     },
     {
       "id": "Politics",
       "slug": "politics",
-      "icon": "\ud83c\udfdb\ufe0f",
+      "icon": "🏛️",
       "color": "#fb923c",
       "tagline": "Ideas that shape our world."
     }
@@ -68,9 +68,9 @@
       "captions": "/assets/film-campaigns/brand-elektroniker-native-02482d75c44f.en.vtt",
       "duration": 30.32,
       "story": [
-        "Hephzibah Behulah \u00b7 Elektroniker \u00b7 adigunpowerlab",
+        "Hephzibah Behulah · Elektroniker · adigunpowerlab",
         "Open the existing PowerLab Studio.",
-        "Engineering Toolbox: find the native T01 Ohm\u2019s law worksheet.",
+        "Engineering Toolbox: find the native T01 Ohm’s law worksheet.",
         "Enter 230 volts and 23 ohms, then calculate.",
         "The native worksheet calculates 10 amperes.",
         "Double the resistance to 46 ohms at the same voltage.",
@@ -79,7 +79,7 @@
         "Return to the free educational landing.",
         "Explore Elektroniker at hephzibahbehulah.com/brands/elektroniker"
       ],
-      "description": "Use the real T01 worksheet: calculate 10 A from 230 V and 23 \u03a9, double resistance to 46 \u03a9 to obtain 5 A, then export the actual worksheet inputs and results.",
+      "description": "Use the real T01 worksheet: calculate 10 A from 230 V and 23 Ω, double resistance to 46 Ω to obtain 5 A, then export the actual worksheet inputs and results.",
       "destination": "https://hephzibahbehulah.com/products?brand=Elektroniker",
       "source": "/assets/film-campaigns/product-adigunpowerlab-native-studio.mp4",
       "sourceKind": "verified-recording",
@@ -95,7 +95,7 @@
           {
             "start": 0,
             "end": 2,
-            "text": "Hephzibah Behulah \u00b7 Elektroniker \u00b7 adigunpowerlab"
+            "text": "Hephzibah Behulah · Elektroniker · adigunpowerlab"
           },
           {
             "start": 3.068,
@@ -105,7 +105,7 @@
           {
             "start": 8.105,
             "end": 11.389,
-            "text": "Engineering Toolbox: find the native T01 Ohm\u2019s law worksheet."
+            "text": "Engineering Toolbox: find the native T01 Ohm’s law worksheet."
           },
           {
             "start": 11.389,
@@ -158,7 +158,7 @@
       "captions": "/assets/film-campaigns/brand-trading-native-56d483b47387.en.vtt",
       "duration": 47.92,
       "story": [
-        "Hephzibah Behulah \u00b7 Trading \u00b7 adigunfreedoceditor",
+        "Hephzibah Behulah · Trading · adigunfreedoceditor",
         "The real AdigunFreeDocEditor Studio uses the existing native account guest lease.",
         "Open a real DOCX file: editable paragraphs, images, tables and lists.",
         "Type in the native Docs editor, then undo and redo the edit.",
@@ -189,7 +189,7 @@
           {
             "start": 0,
             "end": 2,
-            "text": "Hephzibah Behulah \u00b7 Trading \u00b7 adigunfreedoceditor"
+            "text": "Hephzibah Behulah · Trading · adigunfreedoceditor"
           },
           {
             "start": 3.238,
@@ -272,7 +272,7 @@
       "captions": "/assets/film-campaigns/brand-ai-native-70eb8f51843c.en.vtt",
       "duration": 22.2,
       "story": [
-        "Hephzibah Behulah \u00b7 AI \u00b7 adigunmachinelearning",
+        "Hephzibah Behulah · AI · adigunmachinelearning",
         "Choose curved synthetic observations with zero added noise.",
         "Fit a linear model using training rows.",
         "Refit with a quadratic model and compare held-out performance.",
@@ -295,7 +295,7 @@
           {
             "start": 0,
             "end": 2,
-            "text": "Hephzibah Behulah \u00b7 AI \u00b7 adigunmachinelearning"
+            "text": "Hephzibah Behulah · AI · adigunmachinelearning"
           },
           {
             "start": 2,
@@ -338,7 +338,7 @@
       "captions": "/assets/film-campaigns/brand-evangelist-native-d635fa1bb4cf.en.vtt",
       "duration": 36.12,
       "story": [
-        "Hephzibah Behulah \u00b7 Evangelist \u00b7 adigunaibible",
+        "Hephzibah Behulah · Evangelist · adigunaibible",
         "Read John 3 in the named World English Bible source.",
         "Choose Adigun Edition. Read its own named verse text.",
         "Return to the World English Bible source edition.",
@@ -362,7 +362,7 @@
           {
             "start": 0,
             "end": 2,
-            "text": "Hephzibah Behulah \u00b7 Evangelist \u00b7 adigunaibible"
+            "text": "Hephzibah Behulah · Evangelist · adigunaibible"
           },
           {
             "start": 2,
@@ -410,7 +410,7 @@
       "captions": "/assets/film-campaigns/brand-politics-native-d8aa2b51e696.en.vtt",
       "duration": 10,
       "story": [
-        "Politics \u00b7 Hephzibah Behulah.",
+        "Politics · Hephzibah Behulah.",
         "Public Politics product / Studio coming soon. This is a brand announcement.",
         "Follow company updates at hephzibahbehulah.com/brands/politics."
       ],
@@ -838,7 +838,7 @@
       "duration": 26.32,
       "story": [
         "Open the existing PowerLab Studio.",
-        "Engineering Toolbox: find the native T01 Ohm\u2019s law worksheet.",
+        "Engineering Toolbox: find the native T01 Ohm’s law worksheet.",
         "Enter 230 volts and 23 ohms, then calculate.",
         "The native worksheet calculates 10 amperes.",
         "Double the resistance to 46 ohms at the same voltage.",
@@ -846,7 +846,7 @@
         "Export the real worksheet inputs and calculated results as JSON.",
         "Return to the free educational landing."
       ],
-      "description": "Use the real T01 worksheet: calculate 10 A from 230 V and 23 \u03a9, double resistance to 46 \u03a9 to obtain 5 A, then export the actual worksheet inputs and results.",
+      "description": "Use the real T01 worksheet: calculate 10 A from 230 V and 23 Ω, double resistance to 46 Ω to obtain 5 A, then export the actual worksheet inputs and results.",
       "destination": "https://adigunpowerlab.hephzibahbehulah.com/#/diagram",
       "source": "https://adigunpowerlab.hephzibahbehulah.com/media/powerlab-native-studio.mp4",
       "sourceKind": "verified-recording",
@@ -869,7 +869,7 @@
           {
             "start": 6.105,
             "end": 9.389,
-            "text": "Engineering Toolbox: find the native T01 Ohm\u2019s law worksheet."
+            "text": "Engineering Toolbox: find the native T01 Ohm’s law worksheet."
           },
           {
             "start": 9.389,
@@ -1897,7 +1897,7 @@
       "captions": "/assets/film-campaigns/brand-elektroniker-neutral-experiment-cd138c4da8e5.en.vtt",
       "duration": 26.958333,
       "story": [
-        "HB Elektroniker. Fundamental 120\u00b0 RMS currents at power factor 1. Fixed-neutral model; no harmonics or floating-neutral voltages.",
+        "HB Elektroniker. Fundamental 120° RMS currents at power factor 1. Fixed-neutral model; no harmonics or floating-neutral voltages.",
         "Three equal 10 A currents cancel in the neutral.",
         "Change L1 to 20 A. Keep L2 and L3 at 10 A.",
         "Inspect the vectors: 10 A neutral, not the 40 A scalar sum.",
@@ -1925,7 +1925,7 @@
           {
             "start": 0,
             "end": 5,
-            "text": "HB Elektroniker. Fundamental 120\u00b0 RMS currents at power factor 1. Fixed-neutral model; no harmonics or floating-neutral voltages."
+            "text": "HB Elektroniker. Fundamental 120° RMS currents at power factor 1. Fixed-neutral model; no harmonics or floating-neutral voltages."
           },
           {
             "start": 5.000174251999999,
@@ -2099,7 +2099,7 @@
     },
     {
       "id": "product-adigunbible-portrait",
-      "title": "AdigunBible \u00b7 Read on your phone",
+      "title": "AdigunBible · Read on your phone",
       "brand": "Evangelist",
       "kind": "product",
       "status": "available",
@@ -2316,7 +2316,7 @@
       "story": [
         "Design an editable electrical panel.",
         "Open the real Studio and load the native cabinet.",
-        "Place a real two-pole sample breaker and rotate it 90\u00b0.",
+        "Place a real two-pole sample breaker and rotate it 90°.",
         "Fit the original native camera; geometry stays in millimetres.",
         "Search the placed instance and inspect original native properties.",
         "Download the original native project ZIP with persistent identities.",
@@ -2341,52 +2341,52 @@
         "sourceCommit": "c1c38df178b6bdc9398c07cc7dff707d45ae0468",
         "steps": [
           {
-            "start": 0.0,
-            "end": 3.0,
+            "start": 0,
+            "end": 3,
             "text": "Design an editable electrical panel."
           },
           {
-            "start": 3.0,
-            "end": 10.0,
+            "start": 3,
+            "end": 10,
             "text": "Open the real Studio and load the native cabinet."
           },
           {
-            "start": 10.0,
-            "end": 22.0,
-            "text": "Place a real two-pole sample breaker and rotate it 90\u00b0."
+            "start": 10,
+            "end": 22,
+            "text": "Place a real two-pole sample breaker and rotate it 90°."
           },
           {
-            "start": 22.0,
-            "end": 28.0,
+            "start": 22,
+            "end": 28,
             "text": "Fit the original native camera; geometry stays in millimetres."
           },
           {
-            "start": 28.0,
-            "end": 39.0,
+            "start": 28,
+            "end": 39,
             "text": "Search the placed instance and inspect original native properties."
           },
           {
-            "start": 39.0,
-            "end": 50.0,
+            "start": 39,
+            "end": 50,
             "text": "Download the original native project ZIP with persistent identities."
           },
           {
-            "start": 50.0,
-            "end": 60.0,
+            "start": 50,
+            "end": 60,
             "text": "Visit the landing page and return: the same work remains."
           },
           {
-            "start": 60.0,
-            "end": 68.0,
+            "start": 60,
+            "end": 68,
             "text": "Reopen the downloaded ZIP in a fresh native Studio."
           },
           {
-            "start": 68.0,
-            "end": 74.0,
+            "start": 68,
+            "end": 74,
             "text": "Native geometry and persistent identities match exactly."
           },
           {
-            "start": 74.0,
+            "start": 74,
             "end": 78.68,
             "text": "Export actual geometry JSON. Physical sample only; no electrical rating."
           }
@@ -2407,7 +2407,7 @@
       "story": [
         "One project. Every connection. Explore the real conveyor example.",
         "Follow the native control-circuit drawing.",
-        "Open the same project\u2019s PLC input and output page.",
+        "Open the same project’s PLC input and output page.",
         "Inspect its native bill-of-materials page.",
         "Move from the drawing pages to the mounting layout.",
         "Switch the actual cabinet from its mounting plate into 3D.",
@@ -2443,7 +2443,7 @@
           {
             "start": 8.61,
             "end": 14.63,
-            "text": "Open the same project\u2019s PLC input and output page."
+            "text": "Open the same project’s PLC input and output page."
           },
           {
             "start": 14.63,
@@ -2479,6 +2479,87 @@
         "recordingEnvironment": "Local replay of the unmodified deployed product distribution; no customer projects, accounts or live hardware.",
         "dataScope": "Actual packaged native editor: built-in Demo conveyor project, drawing-page navigation, bill-of-materials page, mounting layout, 3D orbit and project persistence through shell navigation. No hardware simulation, manufacturing certification or hosted collaboration claim."
       }
+    },
+    {
+      "id": "product-adigungta2027",
+      "title": "AdigunGTA2027",
+      "brand": "Trading",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/product-adigungta2027-hamburg-native.mp4",
+      "poster": "/assets/film-campaigns/product-adigungta2027-hamburg-native.jpg",
+      "captions": "/assets/film-campaigns/product-adigungta2027-hamburg-native.en.vtt",
+      "duration": 30,
+      "story": [
+        "Open the original browser console.",
+        "Enter the bounded native Hamburg chapter.",
+        "Explore vehicle and on-foot controls.",
+        "Read the chapter contract briefing."
+      ],
+      "description": "Original browser city-driving pilot with a bounded Hamburg chapter, separate city courier pilots and original standalone scenarios.",
+      "destination": "https://adigungta2027.hephzibahbehulah.com/",
+      "source": "https://adigungta2027.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "c4934d56d7f5ffa646bbabf930639289bc0df3d9d8a3619f6b3b23f0ad26f3ae",
+      "relatedBrands": [],
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 4,
+            "text": "Open the actual public console."
+          },
+          {
+            "start": 4,
+            "end": 8,
+            "text": "Choose the Hamburg chapter."
+          },
+          {
+            "start": 8,
+            "end": 18,
+            "text": "Inspect real native streets and vehicle controls."
+          },
+          {
+            "start": 18,
+            "end": 23,
+            "text": "Switch vehicle and on-foot exploration."
+          },
+          {
+            "start": 23,
+            "end": 30,
+            "text": "Read the native contract briefing."
+          }
+        ],
+        "recordedAt": "2026-12-17T02:33:37.714Z"
+      }
+    },
+    {
+      "id": "brand-trading-five-products",
+      "title": "Trading — five published product worlds",
+      "brand": "Trading",
+      "kind": "brand",
+      "status": "available",
+      "src": "/assets/film-campaigns/brand-trading-five-products-native.mp4",
+      "poster": "/assets/film-campaigns/brand-trading-five-products-native.jpg",
+      "captions": "/assets/film-campaigns/brand-trading-five-products-native.en.vtt",
+      "duration": 30,
+      "story": [
+        "Native document tools.",
+        "Market Duel browser game.",
+        "Editable diagrams.",
+        "Circuit-learning workspace.",
+        "Original bounded city-driving pilot."
+      ],
+      "description": "Original editorial montage of five actual published product recordings, preserving complete viewports and their recorded owner-assigned Trading classification.",
+      "destination": "/brands/trading",
+      "sourceKind": "verified-recording-montage",
+      "sha256": "3d9f3e80a9f81a879932516ae6db20c359df3613183057b104d0c64e2fb32ddf"
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."

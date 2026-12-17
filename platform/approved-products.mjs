@@ -3,6 +3,7 @@ const divisions = new Set(['Elektroniker', 'Trading', 'AI', 'Evangelist', 'Polit
 // Explicit company brand assignments remain authoritative during automated refreshes.
 const companyBrands = new Map([
   ['adigungamesbank', 'Trading'],
+  ['adigungta2027', 'Trading'],
   ['adigunmultieditor', 'Elektroniker'],
 ]);
 
