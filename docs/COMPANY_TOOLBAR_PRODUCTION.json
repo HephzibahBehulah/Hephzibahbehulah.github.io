@@ -1,0 +1,360 @@
+{
+  "observedAt": "2026-12-17T02:59:22.638946+00:00",
+  "pr": 254,
+  "testedHead": "f7bceeb3924caa8d174b2f1c057080977cde690d",
+  "merge": "d46410736b51f3d1f37adb4afd1ac13d041e26f9",
+  "deployRun": 49963627709,
+  "release": {
+    "version": "1.0.0",
+    "commitHash": "d46410736b51f3d1f37adb4afd1ac13d041e26f9",
+    "buildTimestamp": "2026-12-17T02:58:14.639Z",
+    "deploymentTimestamp": "2026-12-17T02:58:14Z"
+  },
+  "assets": [
+    {
+      "path": "/assets/company-footer.mjs",
+      "bytes": 4230,
+      "sha256": "d5252122b3dfca1ccf5e888e1f361fb8856b2da01727af38a8b231f0f3cf257b",
+      "matchesTestedSource": true
+    },
+    {
+      "path": "/assets/company-footer.css",
+      "bytes": 2701,
+      "sha256": "91c3c57c23497cccb6df602e40d7c03e29b5b03ed51d42aefdf07cd09877e7fc",
+      "matchesTestedSource": true
+    },
+    {
+      "path": "/assets/company-search.mjs",
+      "bytes": 3206,
+      "sha256": "e345dd8e1c1244d3ec926513d482469f06bb191642c2c3b5a97d6d9ac2e550a2",
+      "matchesTestedSource": true
+    },
+    {
+      "path": "/assets/brand-orbit-preview.mjs",
+      "bytes": 9694,
+      "sha256": "95c8ab7c7f84d39ca820a9b8b906cbad590a4746155094ce76b8d45af1ea5bb9",
+      "matchesTestedSource": true
+    },
+    {
+      "path": "/assets/catalog-cinema-stage.mjs",
+      "bytes": 6051,
+      "sha256": "e2644ed21866422fea6d7e4e59fcaff450968bcddb03ca7fa4247a0d18d675be",
+      "matchesTestedSource": true
+    },
+    {
+      "path": "/assets/film-campaigns/product-adigungta2027-hamburg-native.mp4",
+      "bytes": 1692231,
+      "sha256": "c4934d56d7f5ffa646bbabf930639289bc0df3d9d8a3619f6b3b23f0ad26f3ae",
+      "matchesTestedSource": true
+    },
+    {
+      "path": "/assets/film-campaigns/brand-trading-five-products-native.mp4",
+      "bytes": 830819,
+      "sha256": "3d9f3e80a9f81a879932516ae6db20c359df3613183057b104d0c64e2fb32ddf",
+      "matchesTestedSource": true
+    }
+  ],
+  "browserNote": "Chromium compatibility flag used for environment HTTPS interception; curl separately verified normal CA trust.",
+  "originalHomeSourceSha256": "14a45b4ff7c9baff353058817ab00a41dbbcee6301a41424a4c622ecef846911",
+  "browserChecks": {
+    "COMPANY_SEARCH_RESULTS": {
+      "checks": [
+        {
+          "width": 1600,
+          "brandFilter": true,
+          "clear": true,
+          "noResults": true,
+          "enterSelection": true,
+          "escapeFocus": true,
+          "canonicalSiteSearch": true
+        },
+        {
+          "width": 390,
+          "brandFilter": true,
+          "clear": true,
+          "noResults": true,
+          "enterSelection": true,
+          "escapeFocus": true,
+          "canonicalSiteSearch": true
+        }
+      ],
+      "errors": [],
+      "allFiveBrandSearches": true,
+      "passed": true
+    },
+    "COMPANY_FOOTER_RESULTS": {
+      "routes": [
+        {
+          "route": "/hephzibahbehulah",
+          "width": 1600,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/brands",
+          "width": 1600,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/brands/elektroniker",
+          "width": 1600,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/brands/trading",
+          "width": 1600,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/brands/ai",
+          "width": 1600,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/brands/evangelist",
+          "width": 1600,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/brands/politics",
+          "width": 1600,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/products",
+          "width": 1600,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/films",
+          "width": 1600,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/about",
+          "width": 1600,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/contact",
+          "width": 1600,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/ai-agent",
+          "width": 1600,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/profile-tools",
+          "width": 1600,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/account",
+          "width": 1600,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/hephzibahbehulah",
+          "width": 390,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/brands",
+          "width": 390,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/brands/elektroniker",
+          "width": 390,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/brands/trading",
+          "width": 390,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/brands/ai",
+          "width": 390,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/brands/evangelist",
+          "width": 390,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/brands/politics",
+          "width": 390,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/products",
+          "width": 390,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/films",
+          "width": 390,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/about",
+          "width": 390,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/contact",
+          "width": 390,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/ai-agent",
+          "width": 390,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/profile-tools",
+          "width": 390,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        },
+        {
+          "route": "/account",
+          "width": 390,
+          "links": 15,
+          "nowrap": true,
+          "overflow": false,
+          "focusTooltip": true
+        }
+      ],
+      "errors": [],
+      "rootMinimal": true,
+      "passed": true
+    },
+    "GTA_CATALOG_FILM_RESULTS": {
+      "films": [
+        {
+          "id": "product-adigungta2027",
+          "viewport": 1600,
+          "width": 1280,
+          "height": 720,
+          "duration": 30,
+          "controls": true,
+          "time": 0.32579
+        },
+        {
+          "id": "brand-trading-five-products",
+          "viewport": 1600,
+          "width": 1280,
+          "height": 720,
+          "duration": 30,
+          "controls": true,
+          "time": 0.325373
+        },
+        {
+          "id": "product-adigungta2027",
+          "viewport": 390,
+          "width": 1280,
+          "height": 720,
+          "duration": 30,
+          "controls": true,
+          "time": 0.322529
+        },
+        {
+          "id": "brand-trading-five-products",
+          "viewport": 390,
+          "width": 1280,
+          "height": 720,
+          "duration": 30,
+          "controls": true,
+          "time": 0.322426
+        }
+      ],
+      "errors": [],
+      "tradingProducts": 5,
+      "passed": true
+    }
+  }
+}
