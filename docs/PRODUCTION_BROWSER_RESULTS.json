@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "time": 0.6591,
+    "muted": true
+  },
+  "nature": true,
+  "entered": "https://hephzibahbehulah.com/?entered=1",
+  "originalHero": 1,
+  "errors": [],
+  "browserNote": "Environment certificate interception required ignoreHTTPSErrors; curl verified HTTPS normally."
+}
