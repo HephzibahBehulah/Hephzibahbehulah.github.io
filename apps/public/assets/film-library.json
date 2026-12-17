@@ -3598,6 +3598,130 @@
           }
         ]
       }
+    },
+    {
+      "id": "product-adiguneplanai-voltage-drop",
+      "productId": "product-adiguneplanai",
+      "title": "adigunEplanAI · Supplied voltage-drop conditions",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/eplan-native-voltage-drop.mp4",
+      "poster": "/assets/film-campaigns/eplan-native-voltage-drop.jpg",
+      "captions": "/assets/film-campaigns/eplan-native-voltage-drop.en.vtt",
+      "duration": 20.005986,
+      "story": [
+        "Use explicit synthetic single-phase source assumptions and a chosen 3 percent voltage-drop limit.",
+        "At 20 metres one-way, the native result is 10 V drop and the supplied limit is not met.",
+        "Change the actual one-way route length to 10 metres.",
+        "The native result becomes 5 V drop and meets the chosen limit. This is not a verified engineering design or installation approval.",
+        "Download the actual calculation JSON. Source assumptions are user declarations, not independently verified manufacturer data."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adiguneplanai.hephzibahbehulah.com/#studio",
+      "source": "https://adiguneplanai.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "17586a1f72ea4dbe47309ec7da26074873fb5e55f5ba1765055c6362b6bf5be3",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 3.029,
+            "text": "Use explicit synthetic single-phase source assumptions and a chosen 3 percent voltage-drop limit."
+          },
+          {
+            "start": 3.029,
+            "end": 8.191,
+            "text": "At 20 metres one-way, the native result is 10 V drop and the supplied limit is not met."
+          },
+          {
+            "start": 8.191,
+            "end": 11.383,
+            "text": "Change the actual one-way route length to 10 metres."
+          },
+          {
+            "start": 11.383,
+            "end": 16.501,
+            "text": "The native result becomes 5 V drop and meets the chosen limit. This is not a verified engineering design or installation approval."
+          },
+          {
+            "start": 16.501,
+            "end": 20.006,
+            "text": "Download the actual calculation JSON. Source assumptions are user declarations, not independently verified manufacturer data."
+          }
+        ]
+      }
+    },
+    {
+      "id": "product-adigunsimulator-lowpass",
+      "productId": "product-adigunsimulator",
+      "title": "AdigunSimulator · Ideal low-pass cutoff comparison",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/simulator-native-lowpass-cutoff.mp4",
+      "poster": "/assets/film-campaigns/simulator-native-lowpass-cutoff.jpg",
+      "captions": "/assets/film-campaigns/simulator-native-lowpass-cutoff.en.vtt",
+      "duration": 26.819002,
+      "story": [
+        "Open the actual editable RC low-pass example in native schematic view.",
+        "Run the ideal first-order frequency-response model with 1 kilohm and 100 microfarads: cutoff about 1.5915 Hz.",
+        "Change the real resistor property to 2 kilohms. No hardware is connected.",
+        "Recalculate natively: cutoff falls to about 0.79577 Hz.",
+        "Read the actual model limits: ideal frequency-domain response, not time-domain/general SPICE or measured hardware.",
+        "Download the actual native simulation report for the edited project."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigunsimulator.hephzibahbehulah.com/",
+      "source": "https://adigunsimulator.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "e1b5bd837bd35d3e306506ec37033d802cb12ef96b9e7430d95e591850ac0064",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 700
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 5.743,
+            "text": "Open the actual editable RC low-pass example in native schematic view."
+          },
+          {
+            "start": 5.743,
+            "end": 11.945,
+            "text": "Run the ideal first-order frequency-response model with 1 kilohm and 100 microfarads: cutoff about 1.5915 Hz."
+          },
+          {
+            "start": 11.945,
+            "end": 15.334,
+            "text": "Change the real resistor property to 2 kilohms. No hardware is connected."
+          },
+          {
+            "start": 15.334,
+            "end": 19.525,
+            "text": "Recalculate natively: cutoff falls to about 0.79577 Hz."
+          },
+          {
+            "start": 19.525,
+            "end": 23.317,
+            "text": "Read the actual model limits: ideal frequency-domain response, not time-domain/general SPICE or measured hardware."
+          },
+          {
+            "start": 23.317,
+            "end": 26.819,
+            "text": "Download the actual native simulation report for the edited project."
+          }
+        ]
+      }
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."

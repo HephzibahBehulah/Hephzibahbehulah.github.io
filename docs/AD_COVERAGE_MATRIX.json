@@ -1,6 +1,6 @@
 {
   "publishedProducts": 23,
-  "publishedFilms": 59,
+  "publishedFilms": 61,
   "excludedRepositories": [
     "AdigunControl",
     "hallo",
@@ -69,7 +69,8 @@
         }
       ],
       "nextCandidate": "Reopen an exported synthetic native drawing in a fresh workspace and inspect persistence",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adiguneplanai-voltage-drop"
     },
     {
       "product": "AdigunSimulator",
@@ -91,7 +92,8 @@
         }
       ],
       "nextCandidate": "Create a second synthetic component-value experiment and compare native solved measurements",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adigunsimulator-lowpass"
     },
     {
       "product": "AdigunLightDesign",
@@ -717,10 +719,10 @@
     }
   ],
   "preparedAdditionalBrandFilms": 0,
-  "targetFilmsAfterBatch": 59,
+  "targetFilmsAfterBatch": 61,
   "lastCompletedAdditionalBrandFilms": 4,
   "preparedAdditionalProductFilms": 0,
-  "baselinePublishedFilms": 57,
+  "baselinePublishedFilms": 59,
   "lastCompletedAdditionalProductFilms": 2,
   "publicationState": "Release candidate; verify production before claiming this wave live",
   "completedFreshAdditionalProducts": [
@@ -738,7 +740,9 @@
     "Adigun FreeDocEditor",
     "AdigunMultiEditor",
     "AdigunCyberSpace",
-    "AdigunDrawSheet"
+    "AdigunDrawSheet",
+    "adigunEplanAI",
+    "AdigunSimulator"
   ],
-  "remainingFreshAdditionalProducts": 8
+  "remainingFreshAdditionalProducts": 6
 }

@@ -1,0 +1,62 @@
+{
+  "films": [
+    {
+      "id": "product-adiguneplanai-voltage-drop",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 20.005986,
+      "time": 0.301982,
+      "controls": true,
+      "src": "/assets/film-campaigns/eplan-native-voltage-drop.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunsimulator-lowpass",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 26.819002,
+      "time": 0.302018,
+      "controls": true,
+      "src": "/assets/film-campaigns/simulator-native-lowpass-cutoff.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adiguneplanai-voltage-drop",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 20.005986,
+      "time": 0.278518,
+      "controls": true,
+      "src": "/assets/film-campaigns/eplan-native-voltage-drop.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunsimulator-lowpass",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 26.819002,
+      "time": 0.273383,
+      "controls": true,
+      "src": "/assets/film-campaigns/simulator-native-lowpass-cutoff.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

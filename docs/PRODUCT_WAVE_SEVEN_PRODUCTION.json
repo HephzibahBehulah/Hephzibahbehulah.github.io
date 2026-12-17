@@ -1,0 +1,97 @@
+{
+  "observedAt": "2026-12-17T05:39:23.868447+00:00",
+  "release": {
+    "version": "1.0.0",
+    "commitHash": "f6f76a136346681235253f1bbc2bee66dd83ac39",
+    "buildTimestamp": "2026-12-17T05:38:22.299Z",
+    "deploymentTimestamp": "2026-12-17T05:38:22Z"
+  },
+  "assets": [
+    {
+      "id": "product-adiguncyberspace-firewall-evidence",
+      "src": "/assets/film-campaigns/cyberspace-native-firewall-evidence.mp4",
+      "bytes": 530111,
+      "sha256": "3679bf84fb5fb9ddcd90c219a6c0dfc5e505d9e26de3e1ef11617853c05df98f",
+      "normalCATrust": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "product-adigundrawsheet-mermaid",
+      "src": "/assets/film-campaigns/drawsheet-native-authored-mermaid.mp4",
+      "bytes": 883332,
+      "sha256": "0f1a29366c81b2a3c31d1d4b9f68375dc9413308ef7c5e205305eed848f9979c",
+      "normalCATrust": true,
+      "contentType": "video/mp4"
+    }
+  ],
+  "pr": 265,
+  "testedHead": "6eac5bbdce0f4d677a26ac6ba4e3201f6731c489",
+  "merge": "f6f76a136346681235253f1bbc2bee66dd83ac39",
+  "deployRun": 49985237072,
+  "browserOrigin": "https://hephzibahbehulah.com",
+  "browser": {
+    "films": [
+      {
+        "id": "product-adiguncyberspace-firewall-evidence",
+        "viewport": 1600,
+        "width": 1280,
+        "height": 720,
+        "duration": 16.680998,
+        "time": 0.313977,
+        "controls": true,
+        "src": "/assets/film-campaigns/cyberspace-native-firewall-evidence.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigundrawsheet-mermaid",
+        "viewport": 1600,
+        "width": 1280,
+        "height": 720,
+        "duration": 23.24,
+        "time": 0.319271,
+        "controls": true,
+        "src": "/assets/film-campaigns/drawsheet-native-authored-mermaid.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adiguncyberspace-firewall-evidence",
+        "viewport": 390,
+        "width": 1280,
+        "height": 720,
+        "duration": 16.680998,
+        "time": 0.317545,
+        "controls": true,
+        "src": "/assets/film-campaigns/cyberspace-native-firewall-evidence.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigundrawsheet-mermaid",
+        "viewport": 390,
+        "width": 1280,
+        "height": 720,
+        "duration": 23.24,
+        "time": 0.289805,
+        "controls": true,
+        "src": "/assets/film-campaigns/drawsheet-native-authored-mermaid.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      }
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "publishedProducts": 23,
+  "publishedFilms": 59,
+  "homepageSourceSha256": "14a45b4ff7c9baff353058817ab00a41dbbcee6301a41424a4c622ecef846911"
+}

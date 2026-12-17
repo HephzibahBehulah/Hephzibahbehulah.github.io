@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.743
+Open the actual editable RC low-pass example in native schematic view.
+
+00:00:05.743 --> 00:00:11.945
+Run the ideal first-order frequency-response model with 1 kilohm and 100 microfarads: cutoff about 1.5915 Hz.
+
+00:00:11.945 --> 00:00:15.334
+Change the real resistor property to 2 kilohms. No hardware is connected.
+
+00:00:15.334 --> 00:00:19.525
+Recalculate natively: cutoff falls to about 0.79577 Hz.
+
+00:00:19.525 --> 00:00:23.317
+Read the actual model limits: ideal frequency-domain response, not time-domain/general SPICE or measured hardware.
+
+00:00:23.317 --> 00:00:26.819
+Download the actual native simulation report for the edited project.
