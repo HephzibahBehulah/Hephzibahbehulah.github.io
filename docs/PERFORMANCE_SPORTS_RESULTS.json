@@ -1,0 +1,28 @@
+{
+  "films": [
+    {
+      "src": "http://127.0.0.1:8792/assets/entrance/football-stadium.mp4",
+      "width": 1920,
+      "height": 1080,
+      "muted": true,
+      "duration": 7.566667,
+      "time": 0.2706,
+      "id": "stadium",
+      "mobileOverflow": false,
+      "timeAdvances": true
+    },
+    {
+      "src": "http://127.0.0.1:8792/assets/entrance/drummer-stage.mp4",
+      "width": 1920,
+      "height": 1080,
+      "muted": true,
+      "duration": 12.012,
+      "time": 0.2422,
+      "id": "drummer",
+      "mobileOverflow": false,
+      "timeAdvances": true
+    }
+  ],
+  "entry": true,
+  "passed": true
+}
