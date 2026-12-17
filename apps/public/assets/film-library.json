@@ -3492,6 +3492,112 @@
           }
         ]
       }
+    },
+    {
+      "id": "product-adiguncyberspace-firewall-evidence",
+      "productId": "product-adiguncyberspace",
+      "title": "AdigunCyberSpace · Fictional first-match firewall investigation",
+      "brand": "AI",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/cyberspace-native-firewall-evidence.mp4",
+      "poster": "/assets/film-campaigns/cyberspace-native-firewall-evidence.jpg",
+      "captions": "/assets/film-campaigns/cyberspace-native-firewall-evidence.en.vtt",
+      "duration": 16.680998,
+      "story": [
+        "Read one fictional case: ALLOW TCP port 80 precedes DENY ALL. No external traffic or firewall is changed.",
+        "Choose the native first-match decision and preserve the intended allow-list plus final deny rule.",
+        "Validate the actual investigation: two checks pass with native explanations for this case.",
+        "Download the actual native report. Seeded case families are not independently authored remote machines."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adiguncyberspace.hephzibahbehulah.com/",
+      "source": "https://adiguncyberspace.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "3679bf84fb5fb9ddcd90c219a6c0dfc5e505d9e26de3e1ef11617853c05df98f",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 4.564,
+            "text": "Read one fictional case: ALLOW TCP port 80 precedes DENY ALL. No external traffic or firewall is changed."
+          },
+          {
+            "start": 4.564,
+            "end": 8.138,
+            "text": "Choose the native first-match decision and preserve the intended allow-list plus final deny rule."
+          },
+          {
+            "start": 8.138,
+            "end": 13.679,
+            "text": "Validate the actual investigation: two checks pass with native explanations for this case."
+          },
+          {
+            "start": 13.679,
+            "end": 16.681,
+            "text": "Download the actual native report. Seeded case families are not independently authored remote machines."
+          }
+        ]
+      }
+    },
+    {
+      "id": "product-adigundrawsheet-mermaid",
+      "productId": "product-adigundrawsheet",
+      "title": "AdigunDrawSheet · Authored Mermaid to editable workflow",
+      "brand": "Trading",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/drawsheet-native-authored-mermaid.mp4",
+      "poster": "/assets/film-campaigns/drawsheet-native-authored-mermaid.jpg",
+      "captions": "/assets/film-campaigns/drawsheet-native-authored-mermaid.en.vtt",
+      "duration": 23.24,
+      "story": [
+        "Start with a genuine empty native diagram in a fresh browser workspace.",
+        "Author a simple three-node Mermaid flow through the native Insert menu. No AI service is used.",
+        "The actual basic-flowchart parser creates three editable shapes and two connectors.",
+        "Edit Review to Peer review through the native text dialog; both connectors remain. No owner diagram is opened."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigundrawsheet.hephzibahbehulah.com/",
+      "source": "https://adigundrawsheet.hephzibahbehulah.com/workspace/",
+      "sourceKind": "verified-recording",
+      "sha256": "0f1a29366c81b2a3c31d1d4b9f68375dc9413308ef7c5e205305eed848f9979c",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 6.26,
+            "text": "Start with a genuine empty native diagram in a fresh browser workspace."
+          },
+          {
+            "start": 6.26,
+            "end": 10.013,
+            "text": "Author a simple three-node Mermaid flow through the native Insert menu. No AI service is used."
+          },
+          {
+            "start": 10.013,
+            "end": 18.239,
+            "text": "The actual basic-flowchart parser creates three editable shapes and two connectors."
+          },
+          {
+            "start": 18.239,
+            "end": 23.24,
+            "text": "Edit Review to Peer review through the native text dialog; both connectors remain. No owner diagram is opened."
+          }
+        ]
+      }
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."

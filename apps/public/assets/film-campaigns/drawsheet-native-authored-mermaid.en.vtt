@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.260
+Start with a genuine empty native diagram in a fresh browser workspace.
+
+00:00:06.260 --> 00:00:10.013
+Author a simple three-node Mermaid flow through the native Insert menu. No AI service is used.
+
+00:00:10.013 --> 00:00:18.239
+The actual basic-flowchart parser creates three editable shapes and two connectors.
+
+00:00:18.239 --> 00:00:23.240
+Edit Review to Peer review through the native text dialog; both connectors remain. No owner diagram is opened.

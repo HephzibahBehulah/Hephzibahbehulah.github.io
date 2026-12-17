@@ -1,0 +1,97 @@
+{
+  "observedAt": "2026-12-17T05:25:59.006798+00:00",
+  "release": {
+    "version": "1.0.0",
+    "commitHash": "e15612c09bd564decc23750312cdaf3aa87838a7",
+    "buildTimestamp": "2026-12-17T05:24:59.547Z",
+    "deploymentTimestamp": "2026-12-17T05:24:59Z"
+  },
+  "assets": [
+    {
+      "id": "product-adigunfreedoceditor-slides",
+      "src": "/assets/film-campaigns/freedoc-native-authored-slides.mp4",
+      "bytes": 495067,
+      "sha256": "56984e49601ae1fb04b2a24826e883f7ce5810cfbb2150b89547700b47a043cb",
+      "normalCATrust": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "product-adigunmultieditor-rc-transient",
+      "src": "/assets/film-campaigns/multieditor-native-rc-transient.mp4",
+      "bytes": 1074219,
+      "sha256": "728a742678ba1ffa303a45f6d3614bf8c4f397067a31f2ed168e15647f69e504",
+      "normalCATrust": true,
+      "contentType": "video/mp4"
+    }
+  ],
+  "pr": 264,
+  "testedHead": "72e8789310d1ce2e12c5e4d31812c1424c8a7df8",
+  "merge": "e15612c09bd564decc23750312cdaf3aa87838a7",
+  "deployRun": 49983425889,
+  "browserOrigin": "https://hephzibahbehulah.com",
+  "browser": {
+    "films": [
+      {
+        "id": "product-adigunfreedoceditor-slides",
+        "viewport": 1600,
+        "width": 1280,
+        "height": 720,
+        "duration": 20.580998,
+        "time": 0.310859,
+        "controls": true,
+        "src": "/assets/film-campaigns/freedoc-native-authored-slides.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigunmultieditor-rc-transient",
+        "viewport": 1600,
+        "width": 1280,
+        "height": 720,
+        "duration": 18.501995,
+        "time": 0.278468,
+        "controls": true,
+        "src": "/assets/film-campaigns/multieditor-native-rc-transient.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigunfreedoceditor-slides",
+        "viewport": 390,
+        "width": 1280,
+        "height": 720,
+        "duration": 20.580998,
+        "time": 0.305189,
+        "controls": true,
+        "src": "/assets/film-campaigns/freedoc-native-authored-slides.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigunmultieditor-rc-transient",
+        "viewport": 390,
+        "width": 1280,
+        "height": 720,
+        "duration": 18.501995,
+        "time": 0.290156,
+        "controls": true,
+        "src": "/assets/film-campaigns/multieditor-native-rc-transient.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      }
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "publishedProducts": 23,
+  "publishedFilms": 57,
+  "homepageSourceSha256": "14a45b4ff7c9baff353058817ab00a41dbbcee6301a41424a4c622ecef846911"
+}

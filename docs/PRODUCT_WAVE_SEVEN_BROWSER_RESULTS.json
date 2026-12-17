@@ -1,0 +1,62 @@
+{
+  "films": [
+    {
+      "id": "product-adiguncyberspace-firewall-evidence",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 16.680998,
+      "time": 0.287438,
+      "controls": true,
+      "src": "/assets/film-campaigns/cyberspace-native-firewall-evidence.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigundrawsheet-mermaid",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 23.24,
+      "time": 0.306754,
+      "controls": true,
+      "src": "/assets/film-campaigns/drawsheet-native-authored-mermaid.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adiguncyberspace-firewall-evidence",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 16.680998,
+      "time": 0.278022,
+      "controls": true,
+      "src": "/assets/film-campaigns/cyberspace-native-firewall-evidence.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigundrawsheet-mermaid",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 23.24,
+      "time": 0.291242,
+      "controls": true,
+      "src": "/assets/film-campaigns/drawsheet-native-authored-mermaid.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

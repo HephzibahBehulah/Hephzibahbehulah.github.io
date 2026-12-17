@@ -1,0 +1,132 @@
+{
+  "captures": [
+    {
+      "slug": "adiguncyberspace",
+      "productId": "product-adiguncyberspace",
+      "sourceURL": "https://adiguncyberspace.hephzibahbehulah.com/",
+      "startedAt": "2026-12-17T05:29:49.574Z",
+      "actions": [
+        {
+          "label": "native-fictional-rule-evidence",
+          "at": "2026-12-17T05:29:54.231Z"
+        },
+        {
+          "label": "native-first-match-and-narrow-policy-answers",
+          "at": "2026-12-17T05:29:58.795Z"
+        },
+        {
+          "label": "native-explained-validation",
+          "at": "2026-12-17T05:30:02.369Z"
+        },
+        {
+          "label": "actual-native-report-export",
+          "at": "2026-12-17T05:30:07.910Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T05:30:10.912Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T05:29:54.036Z",
+        "x": 1260,
+        "y": 700,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "case": "systems/1",
+        "family": "Firewall first-match ordering",
+        "evidence": [
+          "01 ALLOW TCP destination-port=80",
+          "02 DENY ALL"
+        ],
+        "answers": [
+          "ALLOW",
+          "The intended allow-list and a final deny rule"
+        ],
+        "nativeReport": {
+          "id": "security-families-v2/systems/1",
+          "title": "Firewall first-match ordering",
+          "studio": "systems",
+          "family": "firewall-first-match",
+          "caseNumber": 1,
+          "status": "passed",
+          "attempted": 2,
+          "correct": 2,
+          "total": 2,
+          "answers": [
+            "ALLOW",
+            "The intended allow-list and a final deny rule"
+          ],
+          "at": "2026-12-17T05:30:02.318Z"
+        },
+        "download": {
+          "name": "cyberspace-investigation-report.json",
+          "bytes": 357,
+          "sha256": "990d21d115c3c6e6aca17b0dd59d3d32e50831efd475523dd81cd40c20c37ec2"
+        },
+        "scope": "Original fictional browser evidence model and documentation traffic only; no external scanner, network target or actual firewall change. Seeded case families are not independently authored remote machines. Fresh native guest lease; no private accounts/evidence."
+      },
+      "finalURL": "https://adiguncyberspace.hephzibahbehulah.com/#studio/systems",
+      "passed": true,
+      "raw": "work/product_wave_seven/page@9e0ecbe54842fe8e6d4385551da0d108.webm",
+      "rawBirthTime": "2026-12-17T05:29:51.427Z"
+    },
+    {
+      "slug": "adigundrawsheet",
+      "productId": "product-adigundrawsheet",
+      "sourceURL": "https://adigundrawsheet.hephzibahbehulah.com/workspace/",
+      "startedAt": "2026-12-17T05:33:36.160Z",
+      "actions": [
+        {
+          "label": "native-empty-diagram",
+          "at": "2026-12-17T05:34:25.358Z"
+        },
+        {
+          "label": "authored-basic-mermaid-flow",
+          "at": "2026-12-17T05:34:31.618Z"
+        },
+        {
+          "label": "native-editable-conversion",
+          "at": "2026-12-17T05:34:35.371Z"
+        },
+        {
+          "label": "native-label-edit-retains-connectors",
+          "at": "2026-12-17T05:34:43.597Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T05:34:48.598Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T05:34:25.183Z",
+        "x": 1260,
+        "y": 700,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "authoredSource": "flowchart LR\n A[Draft] --> B{Review}\n B -->|Approved| C(Publish)",
+        "nodes": 3,
+        "connectors": 2,
+        "editedLabel": {
+          "from": "Review",
+          "to": "Peer review"
+        },
+        "scope": "Native basic Mermaid flowchart parser and editable diagram, not AI generation or full-language compliance. Insert submenu selected through its native keyboard navigation. Fresh blank browser workspace; no owner diagram/file/account, state or clock patch."
+      },
+      "finalURL": "https://adigundrawsheet.hephzibahbehulah.com/workspace/",
+      "passed": true,
+      "raw": "work/product_wave_seven/page@3fa935d22885ce7dbbdd658a09ecf3c7.webm",
+      "rawBirthTime": "2026-12-17T05:33:56.619Z"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}
