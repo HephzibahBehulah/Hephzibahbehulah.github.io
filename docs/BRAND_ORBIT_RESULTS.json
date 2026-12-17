@@ -1,0 +1,41 @@
+{
+  "brands": [
+    {
+      "brand": "elektroniker",
+      "count": 13,
+      "allExistingHrefsPreserved": true,
+      "visibleVideoAdvances": true,
+      "mobileOverflow": false
+    },
+    {
+      "brand": "trading",
+      "count": 4,
+      "allExistingHrefsPreserved": true,
+      "visibleVideoAdvances": true,
+      "mobileOverflow": false
+    },
+    {
+      "brand": "ai",
+      "count": 3,
+      "allExistingHrefsPreserved": true,
+      "visibleVideoAdvances": true,
+      "mobileOverflow": false
+    },
+    {
+      "brand": "evangelist",
+      "count": 2,
+      "allExistingHrefsPreserved": true,
+      "visibleVideoAdvances": true,
+      "mobileOverflow": false
+    },
+    {
+      "brand": "politics",
+      "count": 0,
+      "allExistingHrefsPreserved": true,
+      "visibleVideoAdvances": true,
+      "mobileOverflow": false
+    }
+  ],
+  "errors": [],
+  "passed": true
+}
