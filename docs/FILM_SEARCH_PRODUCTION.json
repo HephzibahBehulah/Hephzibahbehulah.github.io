@@ -1,0 +1,38 @@
+{
+  "observedAt": "2026-12-17T03:03:42.755364+00:00",
+  "pr": 255,
+  "testedHead": "5cc29ff3b52e117b5eed69759969ad52e41b6079",
+  "merge": "fc73ae120d26176f63a57a31de8aeeb0efed0a6c",
+  "deployRun": 49964186152,
+  "release": {
+    "version": "1.0.0",
+    "commitHash": "fc73ae120d26176f63a57a31de8aeeb0efed0a6c",
+    "buildTimestamp": "2026-12-17T03:02:28.466Z",
+    "deploymentTimestamp": "2026-12-17T03:02:28Z"
+  },
+  "browser": {
+    "checks": [
+      {
+        "width": 1600,
+        "queryFocused": true,
+        "enterFiltersActualFilm": true,
+        "reset40": true,
+        "noResults": true,
+        "escapeFocus": true
+      },
+      {
+        "width": 390,
+        "queryFocused": true,
+        "enterFiltersActualFilm": true,
+        "reset40": true,
+        "noResults": true,
+        "escapeFocus": true
+      }
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "browserOrigin": "https://hephzibahbehulah.com",
+  "normalCaHttps": true,
+  "moduleSha256": "cf48a1947ab9ee21331c08f41fbeab4aa99463de6f6a497875dbe9faf39e2b1e"
+}
