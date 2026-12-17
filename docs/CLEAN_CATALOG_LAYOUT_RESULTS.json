@@ -1,0 +1,118 @@
+{
+  "checks": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "footer": {
+        "top": 1012,
+        "bottom": 1072,
+        "height": 60
+      },
+      "centers": [
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105
+      ],
+      "scroll": 1080,
+      "overflow": false,
+      "productSearch": true,
+      "brandFilter": true,
+      "clear": true,
+      "spark": true,
+      "launchCampaignLinks": 46,
+      "missionPickerRemoved": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "footer": {
+        "top": 700,
+        "bottom": 760,
+        "height": 60
+      },
+      "centers": [
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105
+      ],
+      "scroll": 768,
+      "overflow": false,
+      "productSearch": true,
+      "brandFilter": true,
+      "clear": true,
+      "spark": true,
+      "launchCampaignLinks": 46,
+      "missionPickerRemoved": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "footer": {
+        "top": 652,
+        "bottom": 712,
+        "height": 60
+      },
+      "centers": [
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105
+      ],
+      "scroll": 720,
+      "overflow": false,
+      "productSearch": true,
+      "brandFilter": true,
+      "clear": true,
+      "spark": true,
+      "launchCampaignLinks": 46,
+      "missionPickerRemoved": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "footer": {
+        "top": 776,
+        "bottom": 836,
+        "height": 60
+      },
+      "centers": [
+        152,
+        152,
+        152,
+        152,
+        152,
+        152,
+        152,
+        152,
+        152
+      ],
+      "scroll": 844,
+      "overflow": false,
+      "productSearch": true,
+      "brandFilter": true,
+      "clear": true,
+      "spark": true,
+      "launchCampaignLinks": 46,
+      "missionPickerRemoved": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}
