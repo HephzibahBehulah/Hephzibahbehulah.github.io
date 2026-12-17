@@ -22,7 +22,7 @@ document.addEventListener('pointermove',e=>{if(paused||reduced.matches)return;do
 setInterval(()=>{if(!paused&&!document.hidden)select(index+1,false)},9000);
 // Real licensed city footage; the photograph remains underneath on any failure.
 const video=document.createElement('video');video.className='entrance-video';video.src='/assets/entrance/city-wide.mp4';video.poster='/assets/entrance/city-aerial.jpg';video.muted=true;video.loop=true;video.playsInline=true;video.preload='metadata';$('.photos').prepend(video);
-function syncVideo(){if(paused||reduced.matches||document.hidden||document.body.dataset.theme==='cinema'){video.pause();return;}video.play().catch(()=>video.classList.add('failed'));}
+function syncVideo(){if(paused||reduced.matches||document.hidden||document.body.dataset.theme==='cinema'){video.pause();return;}const selectedSource=video.src;video.play().then(()=>video.classList.remove('failed')).catch(error=>{if(error.name!=='AbortError'&&video.src===selectedSource)video.classList.add('failed')});}
 video.addEventListener('error',()=>video.classList.add('failed'));document.addEventListener('visibilitychange',syncVideo);$('#motion').addEventListener('click',syncVideo);reduced.addEventListener('change',syncVideo);new MutationObserver(syncVideo).observe(document.body,{attributes:true,attributeFilter:['data-theme']});syncVideo();
 
 const cinemaHost=document.createElement('div');cinemaHost.className='cinema-stage';document.querySelector('.entrance').prepend(cinemaHost);let director,loadVersion=0;
