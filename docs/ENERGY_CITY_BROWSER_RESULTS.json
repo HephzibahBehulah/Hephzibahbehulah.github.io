@@ -1,0 +1,12 @@
+{
+  "media": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 12,
+    "time": 0.2366,
+    "muted": true,
+    "src": "http://127.0.0.1:8792/assets/entrance/energy-city-artwork.mp4"
+  },
+  "entry": true,
+  "passed": true
+}
