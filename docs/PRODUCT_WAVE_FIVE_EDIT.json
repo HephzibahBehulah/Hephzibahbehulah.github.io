@@ -1,0 +1,126 @@
+[
+  {
+    "id": "product-adigunmachinelearning-classification",
+    "raw": "work/product_wave_five/page@5e6621f05b4f35f324e9af13a0e7daf7.webm",
+    "rawSha256": "e66a8e3210a630dc9902e0fa5b449fb425687794805579e7fc730cdb60d3eab9",
+    "rawShots": [
+      {
+        "start": 1.408,
+        "duration": 21.487
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Decoded magenta editorial preroll slate removed from published media",
+    "syncSlateLastFrame": 30,
+    "syncSlateFirstClearSeconds": 1.24,
+    "outputSha256": "c44d7c3523746a0572b55bbfc5a99bc1325929fa1bf509cbc600ddcb618e8d2f",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "21.486984",
+        "size": "874172"
+      }
+    },
+    "observed": {
+      "dataset": "Explicit invented native classification example, 120 rows/input and context features/Alpha Beta Gamma classes",
+      "training": 84,
+      "heldOut": 36,
+      "seed": 17,
+      "model": "Logistic / softmax",
+      "limitations": "Iteration limit reached; convergence not established. Synthetic split metrics do not establish real-world validity or calibrated confidence.",
+      "newRows": [
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          12,
+          0
+        ]
+      ],
+      "predictions": [
+        "Alpha",
+        "Beta",
+        "Gamma"
+      ],
+      "nativePredictionTable": "Features\tPrediction\n0 / 0\tAlpha\n6 / 6\tBeta\n12 / 0\tGamma",
+      "privacy": "Fresh context, explicitly invented data, local model; no owner files/account/voice or model service"
+    }
+  },
+  {
+    "id": "product-adiguncabinlighting-dinner-timeline",
+    "raw": "work/product_wave_five/page@b8e6d26a6389857233d5f197f5750c2f.webm",
+    "rawSha256": "787c176bda594a26235396d726a3d293592619185cda1464ed10391cdbc463fe",
+    "rawShots": [
+      {
+        "start": 10.899,
+        "duration": 19.485
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Decoded magenta editorial preroll slate removed from published media",
+    "syncSlateLastFrame": 267,
+    "syncSlateFirstClearSeconds": 10.72,
+    "outputSha256": "035dba2b0ef8bc1236505a3c1983fb5bdab8ce103d62b293272d588952d0a18b",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "19.484989",
+        "size": "625882"
+      }
+    },
+    "observed": {
+      "scene": "Dinner",
+      "zone": "Window daylight",
+      "mode": "2D reference map, dimension-based authored simulation only",
+      "durationSeconds": 30,
+      "scrubbedNativeTimeline": [
+        {
+          "seconds": 0,
+          "effectiveRGBW": "0 / 0 / 0 / 0"
+        },
+        {
+          "seconds": 15,
+          "effectiveRGBW": "10 / 3 / 5 / 7"
+        },
+        {
+          "seconds": 30,
+          "effectiveRGBW": "19 / 6 / 10 / 14"
+        }
+      ],
+      "actualPlaybackAdvancedSeconds": 3.9,
+      "pauseStable": true,
+      "scope": "Native UI timeline seeking is shown explicitly; no time-lapse or clock patch. Offline preview only, no physical output or hardware path; capture is1280\u00d7720, not4K."
+    }
+  }
+]

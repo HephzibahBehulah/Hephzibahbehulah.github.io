@@ -1,6 +1,6 @@
 {
   "publishedProducts": 23,
-  "publishedFilms": 53,
+  "publishedFilms": 55,
   "excludedRepositories": [
     "AdigunControl",
     "hallo",
@@ -135,7 +135,8 @@
         }
       ],
       "nextCandidate": "Design a separately named synthetic cabin scene and verify its local export/reopen path",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adiguncabinlighting-dinner-timeline"
     },
     {
       "product": "AdigunElectroCAD",
@@ -486,7 +487,8 @@
         }
       ],
       "nextCandidate": "Compare documented synthetic noise cases with the same model and inspect held-out results",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adigunmachinelearning-classification"
     },
     {
       "product": "AdigunDrawSheet",
@@ -711,10 +713,10 @@
     }
   ],
   "preparedAdditionalBrandFilms": 0,
-  "targetFilmsAfterBatch": 53,
+  "targetFilmsAfterBatch": 55,
   "lastCompletedAdditionalBrandFilms": 4,
   "preparedAdditionalProductFilms": 0,
-  "baselinePublishedFilms": 51,
+  "baselinePublishedFilms": 53,
   "lastCompletedAdditionalProductFilms": 2,
   "publicationState": "Release candidate; verify production before claiming this wave live",
   "completedFreshAdditionalProducts": [
@@ -726,7 +728,9 @@
     "AdigunTokenCalculator",
     "AdigunBible",
     "Adigun GamesBank",
-    "AdigunIoT"
+    "AdigunIoT",
+    "AdigunMachineLearning",
+    "AdigunCabinLighting"
   ],
-  "remainingFreshAdditionalProducts": 14
+  "remainingFreshAdditionalProducts": 12
 }
