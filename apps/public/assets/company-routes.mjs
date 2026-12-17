@@ -1,6 +1,7 @@
 // Public addresses and asset filenames are intentionally separate.
 export const publicPages = Object.freeze({
   '/': '/index.html',
+  '/hephzibahbehulah': '/index.html',
   '/brands': '/brands.html',
   '/brands/elektroniker': '/brand-elektroniker.html',
   '/brands/trading': '/brand-trading.html',
@@ -18,6 +19,8 @@ export const publicPages = Object.freeze({
 const aliases = new Map(Object.entries(publicPages).flatMap(([route, asset]) => [
   [route, route], [asset, route], [asset.slice(0, -5), route],
 ]));
+aliases.set('/index.html','/');
+aliases.set('/index','/');
 aliases.set('/ai', '/ai-agent');
 aliases.set('/ai.html', '/ai-agent');
 aliases.set('/account', '/account');
