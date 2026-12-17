@@ -1,0 +1,8 @@
+{
+  "entry": true,
+  "legacyRedirect": true,
+  "hash": true,
+  "mobileOverflow": false,
+  "assets": true,
+  "passed": true
+}
