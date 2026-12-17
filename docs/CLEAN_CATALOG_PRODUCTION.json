@@ -1,0 +1,159 @@
+{
+  "observedAt": "2026-12-17T03:45:54.122422+00:00",
+  "pr": 258,
+  "testedHead": "adae9069da7da390811801bb316ca954081601f2",
+  "merge": "8df1e80887fcf278f845fe3ae0bbc1b6e7c1639f",
+  "deployRun": 49970031886,
+  "release": {
+    "version": "1.0.0",
+    "commitHash": "8df1e80887fcf278f845fe3ae0bbc1b6e7c1639f",
+    "buildTimestamp": "2026-12-17T03:44:24.777Z",
+    "deploymentTimestamp": "2026-12-17T03:44:25Z"
+  },
+  "browserOrigin": "https://hephzibahbehulah.com",
+  "browser": {
+    "checks": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "footer": {
+          "top": 1012,
+          "bottom": 1072,
+          "height": 60
+        },
+        "centers": [
+          105,
+          105,
+          105,
+          105,
+          105,
+          105,
+          105,
+          105,
+          105
+        ],
+        "scroll": 1080,
+        "overflow": false,
+        "productSearch": true,
+        "brandFilter": true,
+        "clear": true,
+        "spark": true,
+        "launchCampaignLinks": 46,
+        "missionPickerRemoved": true
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "footer": {
+          "top": 700,
+          "bottom": 760,
+          "height": 60
+        },
+        "centers": [
+          105,
+          105,
+          105,
+          105,
+          105,
+          105,
+          105,
+          105,
+          105
+        ],
+        "scroll": 768,
+        "overflow": false,
+        "productSearch": true,
+        "brandFilter": true,
+        "clear": true,
+        "spark": true,
+        "launchCampaignLinks": 46,
+        "missionPickerRemoved": true
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "footer": {
+          "top": 652,
+          "bottom": 712,
+          "height": 60
+        },
+        "centers": [
+          105,
+          105,
+          105,
+          105,
+          105,
+          105,
+          105,
+          105,
+          105
+        ],
+        "scroll": 720,
+        "overflow": false,
+        "productSearch": true,
+        "brandFilter": true,
+        "clear": true,
+        "spark": true,
+        "launchCampaignLinks": 46,
+        "missionPickerRemoved": true
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "footer": {
+          "top": 776,
+          "bottom": 836,
+          "height": 60
+        },
+        "centers": [
+          152,
+          152,
+          152,
+          152,
+          152,
+          152,
+          152,
+          152,
+          152
+        ],
+        "scroll": 844,
+        "overflow": false,
+        "productSearch": true,
+        "brandFilter": true,
+        "clear": true,
+        "spark": true,
+        "launchCampaignLinks": 46,
+        "missionPickerRemoved": true
+      }
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "files": [
+    {
+      "path": "/assets/catalog-cinema-stage.mjs",
+      "bytes": 8025,
+      "sha256": "ed884db21308d3bcb09713e5b07dad29e5a411ab6efe9448b4fcfe8dcfffb61d",
+      "normalCaHttps": true
+    },
+    {
+      "path": "/assets/product-discovery.js",
+      "bytes": 12496,
+      "sha256": "a84ee05aa3d444b5d22679a9e536e0ed95f56f5264c48b011357139b3265a763",
+      "normalCaHttps": true
+    },
+    {
+      "path": "/assets/brand-orbit-preview.mjs",
+      "bytes": 9597,
+      "sha256": "2640f9ba73d1990f79c1a4d8544b4c2a72d912df75c93a6861be5fcdc4fba966",
+      "normalCaHttps": true
+    },
+    {
+      "path": "/assets/brand-orbit-preview.css",
+      "bytes": 15368,
+      "sha256": "e5a7f3733ff5ef0e2ab876bf0d7007172f357fb29e7286301babaa89462fd2bf",
+      "normalCaHttps": true
+    }
+  ],
+  "publicSourcePickerRemoved": true
+}

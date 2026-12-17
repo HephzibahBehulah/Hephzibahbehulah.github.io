@@ -1,0 +1,80 @@
+[
+  {
+    "id": "product-adigunoscilloscope-waveforms",
+    "raw": "work/product-wave-one/page@1ec0d762482c5a4c2dff82f13d35fdcd.webm",
+    "rawSha256": "cfc21b35a3ad8663ef0d7317b89fa052c00a028ae73c1a6682be2261a7f9b476",
+    "rawStart": 0.2999999523162842,
+    "rawDuration": 22.269999980926514,
+    "continuousOriginalSpeed": true,
+    "fullViewport": true,
+    "outputSha256": "f4884359a22aae2caa4a199e885b0e984685507e59769c3bdb047313003553e1",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "22.280000",
+        "size": "902078"
+      }
+    },
+    "observed": {
+      "sourceFrequency": 1000,
+      "peakAmplitude": 2,
+      "squareRms": 2,
+      "triangleRms": 1.155,
+      "samplesShown": true
+    }
+  },
+  {
+    "id": "product-adigunpowerlab-three-phase",
+    "raw": "work/product-wave-one/page@d496bc1e5b47556df82e7c5297762818.webm",
+    "rawSha256": "5d315b2469ebf5f6d0ba07489fe7b32452a97b679b83ece9c693bd73bfafcdb7",
+    "rawStart": 2.684999942779541,
+    "rawDuration": 19.581000089645386,
+    "continuousOriginalSpeed": true,
+    "fullViewport": true,
+    "outputSha256": "bb7ce75cd1faf4930824e7882f0fd91d8f1e105c87b6cde48a57e4fb2dee559e",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "19.600000",
+        "size": "655027"
+      }
+    },
+    "observed": {
+      "electricalInputKW": 10,
+      "lineVoltage": 400,
+      "cases": [
+        {
+          "displacementPF": 0.8,
+          "currentA": 18.042196
+        },
+        {
+          "displacementPF": 1,
+          "currentA": 14.433757
+        }
+      ],
+      "model": "Balanced sinusoidal three-phase educational estimate, not installation approval"
+    }
+  }
+]

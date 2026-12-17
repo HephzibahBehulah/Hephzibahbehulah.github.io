@@ -1,0 +1,62 @@
+{
+  "films": [
+    {
+      "id": "product-adigunoscilloscope-waveforms",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 22.28,
+      "time": 0.311354,
+      "controls": true,
+      "src": "/assets/film-campaigns/oscilloscope-native-waveform-comparison.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunpowerlab-three-phase",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 19.6,
+      "time": 0.278112,
+      "controls": true,
+      "src": "/assets/film-campaigns/powerlab-native-three-phase-current.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunoscilloscope-waveforms",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 22.28,
+      "time": 0.275888,
+      "controls": true,
+      "src": "/assets/film-campaigns/oscilloscope-native-waveform-comparison.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunpowerlab-three-phase",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 19.6,
+      "time": 0.263065,
+      "controls": true,
+      "src": "/assets/film-campaigns/powerlab-native-three-phase-current.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

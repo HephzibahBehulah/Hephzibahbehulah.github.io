@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.095
+Open the real T04 worksheet. Enter 10 kW, 400 V and displacement power factor 0.8.
+
+00:00:06.095 --> 00:00:12.580
+The balanced sinusoidal model calculates 18.042196 A.
+
+00:00:12.580 --> 00:00:19.600
+Change only power factor to 1. The native estimate becomes 14.433757 A. Educational estimate, not installation approval.

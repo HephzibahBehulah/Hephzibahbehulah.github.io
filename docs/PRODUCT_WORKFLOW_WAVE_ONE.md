@@ -1,0 +1,13 @@
+# Additional native product workflows — first wave
+
+Two fresh public-workspace recordings add distinct functional tasks, while every original film/hash remains available. Target library count is 46; products remain 23.
+
+AdigunOscilloscope compares synthetic Sine, Square and Triangle waveforms at the same 1 kHz source frequency and 2 V peak amplitude. Native finite-window RMS readouts are 1.414 V, 2 V and 1.155 V; sampled-point controls and the application's simulated/finite-window notes remain visible. The sampled frequency estimator is not presented as an exact source-frequency measurement. This is different from the existing timebase/aliasing film.
+
+AdigunPowerLab uses the actual T04 balanced sinusoidal three-phase worksheet, distinct from the existing Ohm's-law film. With 10 kW electrical input and 400 V line-to-line voltage, the native model calculates 18.042196 A at displacement power factor 0.8 and 14.433757 A at unity power factor. Native assumptions and the educational-estimate/not-installation-approval note remain visible. No real equipment, live measurements or certification is claimed.
+
+Both captures use fresh isolated browser contexts with synthetic/default local projects, no owner recent files/accounts/documents/voice reference, no cloud saves, no clock or application-state patches. Cursor annotation follows real pointer movement. The edits are continuous original-speed source intervals: only initial page loading is removed, with no viewport crop. Original project instrumental is editorial audio, not product sound, and only plays after deliberate native Play.
+
+Reproduce with PLAYWRIGHT_BROWSERS_PATH=/workspace/playwright-runtime node scripts/record-native-wave-one.cjs, then python3 scripts/edit-native-wave-one.py. PRODUCT_CAPTURE_ONLY can retry one capture without losing the other successful source. Raw source remains under ignored work/product-wave-one; capture timestamps, native observations, raw hashes, exact intervals and probes are recorded in PRODUCT_WAVE_ONE_CAPTURE.json and PRODUCT_WAVE_ONE_EDIT.json. Browser tests verify both exact sources decode/play 1280×720 on desktop/phone, native controls, no automatic audio, footer visibility and no document scroll.
+
+The remaining candidate tasks in AD_COVERAGE_MATRIX.json still require native verification and fresh recordings; this is an incremental wave, not a claim that all 23 new tasks are finished. Four named repository exclusions and pending FIFA launch/classification remain unchanged. CLEAN_CATALOG_PRODUCTION.json preserves actual public PR 258 four-size toolbar/footer/search/Spark acceptance.

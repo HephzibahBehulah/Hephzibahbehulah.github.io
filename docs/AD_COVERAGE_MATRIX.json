@@ -1,6 +1,6 @@
 {
   "publishedProducts": 23,
-  "publishedFilms": 44,
+  "publishedFilms": 46,
   "excludedRepositories": [
     "AdigunControl",
     "hallo",
@@ -165,10 +165,20 @@
             "Return to the free educational landing."
           ],
           "sourceKind": "verified-recording"
+        },
+        {
+          "id": "product-adigunpowerlab-three-phase",
+          "source": "/assets/film-campaigns/powerlab-native-three-phase-current.mp4",
+          "story": [
+            "Open the real T04 worksheet. Enter 10 kW, 400 V and displacement power factor 0.8.",
+            "The balanced sinusoidal model calculates 18.042196 A.",
+            "Change only power factor to 1. The native estimate becomes 14.433757 A. Educational estimate, not installation approval."
+          ],
+          "sourceKind": "verified-recording"
         }
       ],
       "nextCandidate": "A different existing worksheet with two input cases and its real formula trail",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Additional fresh native waveform/three-phase comparison included in this release"
     },
     {
       "product": "AdigunAiAutoCad",
@@ -250,10 +260,21 @@
             "Restore the 1 kHz experiment. Open Tools and download the actual sample CSV."
           ],
           "sourceKind": "verified-recording"
+        },
+        {
+          "id": "product-adigunoscilloscope-waveforms",
+          "source": "/assets/film-campaigns/oscilloscope-native-waveform-comparison.mp4",
+          "story": [
+            "A synthetic 1 kHz source at 2 V peak. Inspect its sampled sine wave.",
+            "Select Square. The native sampled RMS reads 2 V.",
+            "Select Triangle. The native sampled RMS reads 1.155 V.",
+            "Show the actual sample points. A finite simulated window, not hardware."
+          ],
+          "sourceKind": "verified-recording"
         }
       ],
       "nextCandidate": "Compare two synthetic waveform shapes at the same sample rate, with native CSV inspection",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Additional fresh native waveform/three-phase comparison included in this release"
     },
     {
       "product": "Adigun FreeDocEditor",
@@ -649,6 +670,10 @@
     }
   ],
   "preparedAdditionalBrandFilms": 0,
-  "targetFilmsAfterBatch": 44,
-  "lastCompletedAdditionalBrandFilms": 4
+  "targetFilmsAfterBatch": 46,
+  "lastCompletedAdditionalBrandFilms": 4,
+  "preparedAdditionalProductFilms": 0,
+  "baselinePublishedFilms": 44,
+  "lastCompletedAdditionalProductFilms": 2,
+  "publicationState": "Release candidate; verify production before claiming this wave live"
 }
