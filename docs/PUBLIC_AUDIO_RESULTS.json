@@ -1,0 +1,25 @@
+{
+  "tracks": [
+    {
+      "src": "https://hephzibahbehulah.com/assets/entrance/five-worlds-score.mp3",
+      "time": 0.224438,
+      "duration": 40,
+      "status": 200,
+      "type": "audio/mpeg",
+      "bytes": 641610,
+      "stop": true,
+      "timeAdvances": true
+    },
+    {
+      "src": "https://hephzibahbehulah.com/assets/entrance/instrumental.mp3",
+      "time": 0.243064,
+      "duration": 115.0171,
+      "status": 200,
+      "type": "audio/mpeg",
+      "bytes": 4600684,
+      "stop": true,
+      "timeAdvances": true
+    }
+  ],
+  "passed": true
+}

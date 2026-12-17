@@ -1,0 +1,20 @@
+{
+  "video": {
+    "time": 1.1927,
+    "pointer": "none",
+    "readyState": 4,
+    "width": 1920,
+    "framesBefore": 30,
+    "framesAfter": 40,
+    "display": "inline",
+    "visibility": "visible",
+    "opacity": "1",
+    "fallback": false
+  },
+  "topic": true,
+  "details": true,
+  "navigation": true,
+  "mobileOverflow": false,
+  "introIsolated": true,
+  "passed": true
+}
