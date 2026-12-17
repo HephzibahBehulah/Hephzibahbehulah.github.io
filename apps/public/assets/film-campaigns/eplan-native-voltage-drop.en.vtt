@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.029
+Use explicit synthetic single-phase source assumptions and a chosen 3 percent voltage-drop limit.
+
+00:00:03.029 --> 00:00:08.191
+At 20 metres one-way, the native result is 10 V drop and the supplied limit is not met.
+
+00:00:08.191 --> 00:00:11.383
+Change the actual one-way route length to 10 metres.
+
+00:00:11.383 --> 00:00:16.501
+The native result becomes 5 V drop and meets the chosen limit. This is not a verified engineering design or installation approval.
+
+00:00:16.501 --> 00:00:20.006
+Download the actual calculation JSON. Source assumptions are user declarations, not independently verified manufacturer data.

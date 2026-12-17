@@ -1,0 +1,153 @@
+{
+  "captures": [
+    {
+      "slug": "adiguneplanai",
+      "productId": "product-adiguneplanai",
+      "sourceURL": "https://adiguneplanai.hephzibahbehulah.com/",
+      "startedAt": "2026-12-17T05:43:10.594Z",
+      "actions": [
+        {
+          "label": "native-supplied-voltage-drop-assumptions",
+          "at": "2026-12-17T05:43:29.976Z"
+        },
+        {
+          "label": "native-twenty-metre-result",
+          "at": "2026-12-17T05:43:33.005Z"
+        },
+        {
+          "label": "native-ten-metre-input",
+          "at": "2026-12-17T05:43:38.167Z"
+        },
+        {
+          "label": "native-ten-metre-limited-check",
+          "at": "2026-12-17T05:43:41.359Z"
+        },
+        {
+          "label": "actual-native-calculation-export",
+          "at": "2026-12-17T05:43:46.477Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T05:43:49.982Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T05:43:29.807Z",
+        "x": 1260,
+        "y": 700,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "method": "Steady-state voltage drop",
+        "phases": "Single-phase",
+        "sourceVolts": 230,
+        "currentAmps": 10,
+        "resistanceOhmsPerMetre": 0.025,
+        "reactanceOhmsPerMetre": 0,
+        "powerFactor": 1,
+        "suppliedLimitFraction": 0.03,
+        "cases": [
+          {
+            "oneWayMetres": 20,
+            "voltageDrop": 10,
+            "suppliedConditionMet": false
+          },
+          {
+            "oneWayMetres": 10,
+            "voltageDrop": 5,
+            "suppliedConditionMet": true
+          }
+        ],
+        "download": {
+          "name": "voltage-drop.json",
+          "bytes": 1790,
+          "sha256": "126298aa29d4f643ebfa94f79ea92110ff54428cbda207b2dcd480a9587f45d9"
+        },
+        "scope": "Original synthetic source assumptions, not independently verified manufacturer data. Limited voltage-drop check only, no cable ampacity, construction, protection or installation approval. Fresh context; no owner project or model service."
+      },
+      "finalURL": "https://adiguneplanai.hephzibahbehulah.com/#studio",
+      "passed": true,
+      "raw": "work/product_wave_eight/page@42cde8c70b2a17ea3bacc782acff35d9.webm",
+      "rawBirthTime": "2026-12-17T05:43:16.587Z"
+    },
+    {
+      "slug": "adigunsimulator",
+      "productId": "product-adigunsimulator",
+      "sourceURL": "https://adigunsimulator.hephzibahbehulah.com/",
+      "viewport": {
+        "width": 1280,
+        "height": 700
+      },
+      "startedAt": "2026-12-17T05:53:40.821Z",
+      "actions": [
+        {
+          "label": "native-editable-lowpass-schematic",
+          "at": "2026-12-17T05:53:51.263Z"
+        },
+        {
+          "label": "native-one-kilohm-cutoff",
+          "at": "2026-12-17T05:53:57.006Z"
+        },
+        {
+          "label": "native-two-kilohm-resistor-edit",
+          "at": "2026-12-17T05:54:03.208Z"
+        },
+        {
+          "label": "native-recalculated-cutoff",
+          "at": "2026-12-17T05:54:06.597Z"
+        },
+        {
+          "label": "native-frequency-model-limits",
+          "at": "2026-12-17T05:54:10.788Z"
+        },
+        {
+          "label": "actual-native-simulation-report-export",
+          "at": "2026-12-17T05:54:14.580Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T05:54:18.082Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T05:53:51.088Z",
+        "x": 1260,
+        "y": 680,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "nativeExample": "1 kΩ / 100 µF RC Low-Pass Filter",
+        "capacitanceFarads": 0.0001,
+        "cases": [
+          {
+            "resistanceOhms": 1000,
+            "displayedCutoffHz": 1.5915
+          },
+          {
+            "resistanceOhms": 2000,
+            "displayedCutoffHz": 0.79577
+          }
+        ],
+        "reportedCutoffHz": 0.7957747154594768,
+        "download": {
+          "name": "1-k-100-f-rc-low-pass-filter-report.json",
+          "bytes": 2745,
+          "sha256": "4fe91d4daa899b94b05347ba0c6c9cc69fb5eb633af38581e79634b9ca892a0f"
+        },
+        "scope": "Native ideal first-order sinusoidal steady-state frequency response at relative cutoff points, not time-domain/general SPICE/physical measurements or manufacturing verification. Resistor changed through actual properties in a fresh native context; no owner file, AI service, app-state or clock patch."
+      },
+      "finalURL": "https://adigunsimulator.hephzibahbehulah.com/#studio",
+      "passed": true,
+      "raw": "work/product_wave_eight/page@d33dfbb71552258919356b1c3ccd4ab7.webm",
+      "rawBirthTime": "2026-12-17T05:53:43.864Z"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

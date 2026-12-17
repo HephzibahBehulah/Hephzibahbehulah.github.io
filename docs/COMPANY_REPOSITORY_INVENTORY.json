@@ -17,7 +17,19 @@
     },
     {
       "repository": "AdigunGTA2027",
-      "state": "Published and catalogued; owner assigns Trading (README commit004fbad1505c7436c237c430309e071fe2ed7f15)"
+      "state": "Published and catalogued; owner assigns Trading (README commit004fbad1505c7436c237c430309e071fe2ed7f15)",
+      "currentVerifiedRuntime": {
+        "games": 5,
+        "boundedCityPilots": 5,
+        "scope": "Original approximate fictional arcade scenarios; Hannover geography remains source-only, not a sixth playable pilot",
+        "publicReleasePR": 29,
+        "merge": "67332a891af0d42fce0f4f5cd53197766a680ee5",
+        "pagesRun": 49985053777,
+        "newGameURL": "https://adigungta2027.hephzibahbehulah.com/salvage.html",
+        "evidence": "Parent public release audit verified all120 game files, keyboard/touch wins and wildlife failure; historical ad claims remain tied to their recorded version",
+        "evidenceCommit": "7388c00a0005708646f2d523e200e04e238008ce",
+        "finalEvidencePagesRun": 49986540122
+      }
     },
     {
       "repository": "hallo",
