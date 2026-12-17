@@ -1,11 +1,11 @@
 {
   "video": {
-    "time": 0.8824,
+    "time": 1.1927,
     "pointer": "none",
     "readyState": 4,
     "width": 1920,
-    "framesBefore": 19,
-    "framesAfter": 31,
+    "framesBefore": 30,
+    "framesAfter": 40,
     "display": "inline",
     "visibility": "visible",
     "opacity": "1",
