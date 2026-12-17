@@ -1,6 +1,6 @@
 {
   "publishedProducts": 23,
-  "publishedFilms": 49,
+  "publishedFilms": 51,
   "excludedRepositories": [
     "AdigunControl",
     "hallo",
@@ -256,7 +256,8 @@
         }
       ],
       "nextCandidate": "A different existing calculator from the verified library, with two meaningful input cases",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adiguntokencalculator-sensor-scaling"
     },
     {
       "product": "AdigunOscilloscope",
@@ -411,7 +412,8 @@
         }
       ],
       "nextCandidate": "A different native book/chapter navigation and deliberate reading preference task",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adigunbible-chapter-search"
     },
     {
       "product": "Adigun-AiBible",
@@ -707,18 +709,20 @@
     }
   ],
   "preparedAdditionalBrandFilms": 0,
-  "targetFilmsAfterBatch": 49,
+  "targetFilmsAfterBatch": 51,
   "lastCompletedAdditionalBrandFilms": 4,
   "preparedAdditionalProductFilms": 0,
-  "baselinePublishedFilms": 46,
-  "lastCompletedAdditionalProductFilms": 3,
+  "baselinePublishedFilms": 49,
+  "lastCompletedAdditionalProductFilms": 2,
   "publicationState": "Release candidate; verify production before claiming this wave live",
   "completedFreshAdditionalProducts": [
     "AdigunOscilloscope",
     "AdigunPowerLab",
     "AdigunSPs",
     "Adigun-AiBible",
-    "AdigunGTA2027"
+    "AdigunGTA2027",
+    "AdigunTokenCalculator",
+    "AdigunBible"
   ],
-  "remainingFreshAdditionalProducts": 18
+  "remainingFreshAdditionalProducts": 16
 }

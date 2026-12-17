@@ -1,0 +1,123 @@
+{
+  "captures": [
+    {
+      "slug": "adigunbible",
+      "productId": "product-adigunbible",
+      "sourceURL": "https://adigunbible.hephzibahbehulah.com/",
+      "startedAt": "2026-12-17T04:51:50.059Z",
+      "actions": [
+        {
+          "label": "native-edition-genesis-one",
+          "at": "2026-12-17T04:52:03.774Z"
+        },
+        {
+          "label": "native-chapter-word-filter",
+          "at": "2026-12-17T04:52:09.975Z"
+        },
+        {
+          "label": "clear-restores-chapter",
+          "at": "2026-12-17T04:52:16.191Z"
+        },
+        {
+          "label": "native-next-chapter",
+          "at": "2026-12-17T04:52:21.499Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T04:52:27.000Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T04:52:03.608Z",
+        "x": 1260,
+        "y": 700,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "edition": "Native Adigun Edition multilingual/Gen-Z wording, not World English Bible",
+        "chapter": "Genesis 1",
+        "initialVerses": 31,
+        "query": "light",
+        "visibleMatches": 3,
+        "clearedVerses": 31,
+        "nextChapter": "Genesis 2",
+        "nextVerses": 25,
+        "privacy": "Fresh anonymous native guest trial; no private notes, accounts or uploaded voice"
+      },
+      "finalURL": "https://adigunbible.hephzibahbehulah.com/reader/",
+      "passed": true,
+      "raw": "work/product_wave_three/page@6427d783a527a728d59b8d7a9b424c94.webm",
+      "rawBirthTime": "2026-12-17T04:51:58.871Z"
+    },
+    {
+      "slug": "adiguntokencalculator",
+      "productId": "product-adiguntokencalculator",
+      "sourceURL": "https://adiguntokencalculator.hephzibahbehulah.com/",
+      "startedAt": "2026-12-17T04:53:10.088Z",
+      "actions": [
+        {
+          "label": "native-scaling-tool",
+          "at": "2026-12-17T04:53:13.665Z"
+        },
+        {
+          "label": "midpoint",
+          "at": "2026-12-17T04:53:16.266Z"
+        },
+        {
+          "label": "full-scale",
+          "at": "2026-12-17T04:53:21.768Z"
+        },
+        {
+          "label": "below-range-extrapolation",
+          "at": "2026-12-17T04:53:27.263Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T04:53:32.464Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T04:53:13.500Z",
+        "x": 1260,
+        "y": 700,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "range": [
+          0,
+          10
+        ],
+        "cases": [
+          {
+            "currentMilliamps": 12,
+            "sensorValue": 5,
+            "measuredSpanPercent": 50
+          },
+          {
+            "currentMilliamps": 20,
+            "sensorValue": 10,
+            "measuredSpanPercent": 100
+          },
+          {
+            "currentMilliamps": 3,
+            "sensorValue": -0.625,
+            "measuredSpanPercent": -6.25
+          }
+        ],
+        "scope": "Native educational linear sensor scaling; below-range extrapolation is not a hardware fault diagnosis. No hardware connected."
+      },
+      "finalURL": "https://adiguntokencalculator.hephzibahbehulah.com/#/current-loop-scaling",
+      "passed": true,
+      "raw": "work/product_wave_three/page@b82d550d09ff03cbaeef923608fc529e.webm",
+      "rawBirthTime": "2026-12-17T04:53:11.917Z"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

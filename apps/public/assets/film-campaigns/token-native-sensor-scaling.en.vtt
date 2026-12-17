@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.601
+Open the native educational sensor-scaling calculator.
+
+00:00:02.601 --> 00:00:08.103
+A 12 mA reading gives 5 units and 50 percent of the configured 0–10 span.
+
+00:00:08.103 --> 00:00:13.598
+At 20 mA the same configured range yields 10 units and 100 percent.
+
+00:00:13.598 --> 00:00:18.799
+Below range, 3 mA extrapolates to −0.625 units. This is not hardware fault diagnosis.

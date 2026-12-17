@@ -1,0 +1,109 @@
+[
+  {
+    "id": "product-adigunbible-chapter-search",
+    "raw": "work/product_wave_three/page@6427d783a527a728d59b8d7a9b424c94.webm",
+    "rawSha256": "6a3e2a58d0b81797e15e8f5aede7b8a61254073e207ce55206c957b1c8e6fdb8",
+    "rawShots": [
+      {
+        "start": 9.366,
+        "duration": 23.226
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Decoded magenta editorial preroll slate removed from published media",
+    "syncSlateLastFrame": 229,
+    "syncSlateFirstClearSeconds": 9.2,
+    "outputSha256": "5ebe781f1c4d22e93a3a00032aeb5d18496b4012e20c0b72c2899ef2dfbd9fd6",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "23.225986",
+        "size": "949815"
+      }
+    },
+    "observed": {
+      "edition": "Native Adigun Edition multilingual/Gen-Z wording, not World English Bible",
+      "chapter": "Genesis 1",
+      "initialVerses": 31,
+      "query": "light",
+      "visibleMatches": 3,
+      "clearedVerses": 31,
+      "nextChapter": "Genesis 2",
+      "nextVerses": 25,
+      "privacy": "Fresh anonymous native guest trial; no private notes, accounts or uploaded voice"
+    }
+  },
+  {
+    "id": "product-adiguntokencalculator-sensor-scaling",
+    "raw": "work/product_wave_three/page@b82d550d09ff03cbaeef923608fc529e.webm",
+    "rawSha256": "7613f745cc4be40bf0c74cc9c856c7c195eae7ffbe608cc441e25e5c5b462216",
+    "rawShots": [
+      {
+        "start": 2.085,
+        "duration": 18.799
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Decoded magenta editorial preroll slate removed from published media",
+    "syncSlateLastFrame": 47,
+    "syncSlateFirstClearSeconds": 1.92,
+    "outputSha256": "3ee4ad11eb3ca34a0407b288239664e0a539eb3f31e355c0bf643a8b3ab25ce4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "18.799002",
+        "size": "460141"
+      }
+    },
+    "observed": {
+      "range": [
+        0,
+        10
+      ],
+      "cases": [
+        {
+          "currentMilliamps": 12,
+          "sensorValue": 5,
+          "measuredSpanPercent": 50
+        },
+        {
+          "currentMilliamps": 20,
+          "sensorValue": 10,
+          "measuredSpanPercent": 100
+        },
+        {
+          "currentMilliamps": 3,
+          "sensorValue": -0.625,
+          "measuredSpanPercent": -6.25
+        }
+      ],
+      "scope": "Native educational linear sensor scaling; below-range extrapolation is not a hardware fault diagnosis. No hardware connected."
+    }
+  }
+]

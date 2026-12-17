@@ -1,0 +1,126 @@
+{
+  "observedAt": "2026-12-17T04:33:22.828149+00:00",
+  "pr": 260,
+  "testedHead": "d8dad53573330963dab8fc1c6fef1dd2d2a93f53",
+  "merge": "1c5ef487f03072d6b0b88786c6ed006f46dd8d08",
+  "deployRun": 49976339090,
+  "release": {
+    "version": "1.0.0",
+    "commitHash": "1c5ef487f03072d6b0b88786c6ed006f46dd8d08",
+    "buildTimestamp": "2026-12-17T04:31:57.099Z",
+    "deploymentTimestamp": "2026-12-17T04:31:57Z"
+  },
+  "browserOrigin": "https://hephzibahbehulah.com",
+  "browser": {
+    "films": [
+      {
+        "id": "product-adigunsps-structured-text-or",
+        "viewport": 1600,
+        "width": 1280,
+        "height": 720,
+        "duration": 25.84,
+        "time": 0.290722,
+        "controls": true,
+        "src": "/assets/film-campaigns/sps-native-structured-text-or.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigunaibible-concordance",
+        "viewport": 1600,
+        "width": 1280,
+        "height": 720,
+        "duration": 22.738005,
+        "time": 0.278878,
+        "controls": true,
+        "src": "/assets/film-campaigns/aibible-native-source-concordance.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigungta2027-drawbridge",
+        "viewport": 1600,
+        "width": 1280,
+        "height": 720,
+        "duration": 28.676009,
+        "time": 0.278946,
+        "controls": true,
+        "src": "/assets/film-campaigns/gta-drawbridge-native-trial.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigunsps-structured-text-or",
+        "viewport": 390,
+        "width": 1280,
+        "height": 720,
+        "duration": 25.84,
+        "time": 0.266663,
+        "controls": true,
+        "src": "/assets/film-campaigns/sps-native-structured-text-or.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigunaibible-concordance",
+        "viewport": 390,
+        "width": 1280,
+        "height": 720,
+        "duration": 22.738005,
+        "time": 0.281962,
+        "controls": true,
+        "src": "/assets/film-campaigns/aibible-native-source-concordance.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigungta2027-drawbridge",
+        "viewport": 390,
+        "width": 1280,
+        "height": 720,
+        "duration": 28.676009,
+        "time": 0.262029,
+        "controls": true,
+        "src": "/assets/film-campaigns/gta-drawbridge-native-trial.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      }
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "files": [
+    {
+      "path": "/assets/film-campaigns/sps-native-structured-text-or.mp4",
+      "bytes": 813065,
+      "sha256": "dafcad7b590f24634372a0e5b58bde878f427f9b2ad61b5fdb3a9bf1611e9972",
+      "normalCaHttps": true
+    },
+    {
+      "path": "/assets/film-campaigns/aibible-native-source-concordance.mp4",
+      "bytes": 861705,
+      "sha256": "78ca8f4fa30a92e7408d36be7d8e4f88dfb3831a9403f9efdb295247f76da624",
+      "normalCaHttps": true
+    },
+    {
+      "path": "/assets/film-campaigns/gta-drawbridge-native-trial.mp4",
+      "bytes": 2104364,
+      "sha256": "0f7b06ad940ffd00b750cb54a52e14feeb4bdceb15ef7e705f6f9e215273ddac",
+      "normalCaHttps": true
+    }
+  ],
+  "films": 49,
+  "products": 23
+}

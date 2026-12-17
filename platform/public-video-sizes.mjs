@@ -2,6 +2,7 @@
 export const publicVideoSizes = Object.freeze({
   "/assets/film-campaigns/aibible-native-source-concordance.mp4": 861705,
   "/assets/film-campaigns/autocad-native-studio.mp4": 1424655,
+  "/assets/film-campaigns/bible-native-chapter-search.mp4": 949815,
   "/assets/film-campaigns/brand-ai-native-83bb3239412b.mp4": 527976,
   "/assets/film-campaigns/brand-ai-v2.mp4": 950383,
   "/assets/film-campaigns/brand-ai-workflow-montage.mp4": 586675,
@@ -70,5 +71,6 @@ export const publicVideoSizes = Object.freeze({
   "/assets/film-campaigns/simulator-native-studio-18ccb67f96c0.mp4": 1739073,
   "/assets/film-campaigns/spice-native-97a277a847c7.mp4": 577485,
   "/assets/film-campaigns/sps-native-structured-text-or.mp4": 813065,
-  "/assets/film-campaigns/token-count-72805f7887f3.mp4": 282122
+  "/assets/film-campaigns/token-count-72805f7887f3.mp4": 282122,
+  "/assets/film-campaigns/token-native-sensor-scaling.mp4": 460141
 });
