@@ -1,0 +1,62 @@
+{
+  "films": [
+    {
+      "id": "product-adigungamesbank-world-football",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 33.234014,
+      "time": 0.302851,
+      "controls": true,
+      "src": "/assets/film-campaigns/gamesbank-native-world-football.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adiguniot-sensor-sensitivity",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 22.710023,
+      "time": 0.302208,
+      "controls": true,
+      "src": "/assets/film-campaigns/iot-native-sensor-sensitivity.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigungamesbank-world-football",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 33.234014,
+      "time": 0.307154,
+      "controls": true,
+      "src": "/assets/film-campaigns/gamesbank-native-world-football.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adiguniot-sensor-sensitivity",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 22.710023,
+      "time": 0.29607,
+      "controls": true,
+      "src": "/assets/film-campaigns/iot-native-sensor-sensitivity.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

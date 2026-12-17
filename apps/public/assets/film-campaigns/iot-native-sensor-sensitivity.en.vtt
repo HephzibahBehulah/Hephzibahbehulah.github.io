@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.044
+Open the actual local Sensor Sensitivity Desk, a simulated learning activity.
+
+00:00:03.044 --> 00:00:08.955
+A rise from 120 to 180 mV across 20 degrees gives 3 mV per degree.
+
+00:00:08.955 --> 00:00:14.569
+A fall from 200 to 150 mV across 10 degrees gives negative 5 mV per degree.
+
+00:00:14.569 --> 00:00:19.654
+A 20 mV rise across 40 degrees gives 0.5 mV per degree.
+
+00:00:19.654 --> 00:00:22.710
+Replay the native exercises. No physical sensor or external telemetry is connected.

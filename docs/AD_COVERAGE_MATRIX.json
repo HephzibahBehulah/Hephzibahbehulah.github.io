@@ -1,6 +1,6 @@
 {
   "publishedProducts": 23,
-  "publishedFilms": 51,
+  "publishedFilms": 53,
   "excludedRepositories": [
     "AdigunControl",
     "hallo",
@@ -380,7 +380,8 @@
         }
       ],
       "nextCandidate": "A different original standalone scenario with real controls and an honestly observed result",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adigungamesbank-world-football"
     },
     {
       "product": "AdigunBible",
@@ -582,7 +583,8 @@
         }
       ],
       "nextCandidate": "A different verified educational desk, with original synthetic inputs and native observed output",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adiguniot-sensor-sensitivity"
     },
     {
       "product": "AdigunSpice",
@@ -709,10 +711,10 @@
     }
   ],
   "preparedAdditionalBrandFilms": 0,
-  "targetFilmsAfterBatch": 51,
+  "targetFilmsAfterBatch": 53,
   "lastCompletedAdditionalBrandFilms": 4,
   "preparedAdditionalProductFilms": 0,
-  "baselinePublishedFilms": 49,
+  "baselinePublishedFilms": 51,
   "lastCompletedAdditionalProductFilms": 2,
   "publicationState": "Release candidate; verify production before claiming this wave live",
   "completedFreshAdditionalProducts": [
@@ -722,7 +724,9 @@
     "Adigun-AiBible",
     "AdigunGTA2027",
     "AdigunTokenCalculator",
-    "AdigunBible"
+    "AdigunBible",
+    "Adigun GamesBank",
+    "AdigunIoT"
   ],
-  "remainingFreshAdditionalProducts": 16
+  "remainingFreshAdditionalProducts": 14
 }

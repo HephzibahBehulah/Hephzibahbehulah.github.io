@@ -1,0 +1,97 @@
+{
+  "observedAt": "2026-12-17T04:56:36.812655+00:00",
+  "release": {
+    "version": "1.0.0",
+    "commitHash": "a5be607a42737cadca0131228e6d68c7c0e3251b",
+    "buildTimestamp": "2026-12-17T04:56:01.550Z",
+    "deploymentTimestamp": "2026-12-17T04:56:01Z"
+  },
+  "assets": [
+    {
+      "id": "product-adiguntokencalculator-sensor-scaling",
+      "src": "/assets/film-campaigns/token-native-sensor-scaling.mp4",
+      "bytes": 460141,
+      "sha256": "3ee4ad11eb3ca34a0407b288239664e0a539eb3f31e355c0bf643a8b3ab25ce4",
+      "normalCATrust": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "product-adigunbible-chapter-search",
+      "src": "/assets/film-campaigns/bible-native-chapter-search.mp4",
+      "bytes": 949815,
+      "sha256": "5ebe781f1c4d22e93a3a00032aeb5d18496b4012e20c0b72c2899ef2dfbd9fd6",
+      "normalCATrust": true,
+      "contentType": "video/mp4"
+    }
+  ],
+  "pr": 261,
+  "testedHead": "dcea7b9b5147fd7003e1f2e664897477ec3f5d27",
+  "merge": "a5be607a42737cadca0131228e6d68c7c0e3251b",
+  "deployRun": 49979509987,
+  "browserOrigin": "https://hephzibahbehulah.com",
+  "browser": {
+    "films": [
+      {
+        "id": "product-adiguntokencalculator-sensor-scaling",
+        "viewport": 1600,
+        "width": 1280,
+        "height": 720,
+        "duration": 18.799002,
+        "time": 0.297053,
+        "controls": true,
+        "src": "/assets/film-campaigns/token-native-sensor-scaling.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigunbible-chapter-search",
+        "viewport": 1600,
+        "width": 1280,
+        "height": 720,
+        "duration": 23.225986,
+        "time": 0.28254,
+        "controls": true,
+        "src": "/assets/film-campaigns/bible-native-chapter-search.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adiguntokencalculator-sensor-scaling",
+        "viewport": 390,
+        "width": 1280,
+        "height": 720,
+        "duration": 18.799002,
+        "time": 0.268624,
+        "controls": true,
+        "src": "/assets/film-campaigns/token-native-sensor-scaling.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      },
+      {
+        "id": "product-adigunbible-chapter-search",
+        "viewport": 390,
+        "width": 1280,
+        "height": 720,
+        "duration": 23.225986,
+        "time": 0.29594,
+        "controls": true,
+        "src": "/assets/film-campaigns/bible-native-chapter-search.mp4",
+        "timeAdvances": true,
+        "noAutomaticAudio": true,
+        "footerInView": true,
+        "noDocumentScroll": true
+      }
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "publishedProducts": 23,
+  "publishedFilms": 51,
+  "homepageSourceSha256": "14a45b4ff7c9baff353058817ab00a41dbbcee6301a41424a4c622ecef846911"
+}

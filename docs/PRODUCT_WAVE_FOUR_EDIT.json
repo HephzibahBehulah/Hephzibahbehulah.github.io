@@ -1,0 +1,100 @@
+[
+  {
+    "id": "product-adigungamesbank-world-football",
+    "raw": "work/product_wave_four/page@8d36c3fa7fd7354c7e36c8c51af1457e.webm",
+    "rawSha256": "8179c5e7f2deeaba8b1b8bef9d58c4c879161757fc58390ecf79a9c0113234db",
+    "rawShots": [
+      {
+        "start": 7.71,
+        "duration": 33.234
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Decoded magenta editorial preroll slate removed from published media",
+    "syncSlateLastFrame": 187,
+    "syncSlateFirstClearSeconds": 7.52,
+    "outputSha256": "4a69cca52e577f4957365fbaba13f71e81c1f6e1d36569f54ffb34fb11b50f97",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "33.234014",
+        "size": "1342463"
+      }
+    },
+    "observed": {
+      "passes": 1,
+      "shots": 1,
+      "homeScore": "0",
+      "awayScore": "0",
+      "scope": "World Football within AdigunGamesBank, not pending AdigunFIFA2027. Original approximate football simulation, not full IFAB compliance. No goal or match win is claimed.",
+      "method": "Fresh public session, native kickoff/movement/pass/shot/pause only; no clock/state/storage patch."
+    }
+  },
+  {
+    "id": "product-adiguniot-sensor-sensitivity",
+    "raw": "work/product_wave_four/page@babe61c035dec3ce56a402b337a542af.webm",
+    "rawSha256": "618757d2cfd8f8ee9d4ad2c97027d7efb74287fd938fc00074559a6e1e06e106",
+    "rawShots": [
+      {
+        "start": 5.417,
+        "duration": 22.71
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Decoded magenta editorial preroll slate removed from published media",
+    "syncSlateLastFrame": 130,
+    "syncSlateFirstClearSeconds": 5.24,
+    "outputSha256": "8c3d5b190a55b81e54a47ecf5ebeb264e10d9aac48a0f37a2f378303e7ddca6c",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "22.710023",
+        "size": "632420"
+      }
+    },
+    "observed": {
+      "cases": [
+        {
+          "selected": "3",
+          "result": "60 mV \u00f7 20 \u00b0C = 3 mV/\u00b0C."
+        },
+        {
+          "selected": "-5",
+          "result": "-50 mV \u00f7 10 \u00b0C = -5 mV/\u00b0C."
+        },
+        {
+          "selected": "0.5",
+          "result": "20 mV \u00f7 40 \u00b0C = 0.5 mV/\u00b0C."
+        }
+      ],
+      "replay": true,
+      "scope": "Native local simulated learning activity; sensitivity is signed change in output divided by temperature change. No physical sensor, external telemetry or account data."
+    }
+  }
+]
