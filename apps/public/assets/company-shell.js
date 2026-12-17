@@ -1,3 +1,4 @@
+import('/assets/company-footer.mjs');
 (()=>{
  const header=document.querySelector('.cinema-header'),menu=header?.querySelector('#public-menu'),utilities=header?.querySelector('.cinema-utilities');if(!menu||!utilities)return;
  const language=utilities.querySelector('.site-language'),account=utilities.querySelector('.account-indicator'),theme=utilities.querySelector('.site-theme');

@@ -1,0 +1,231 @@
+{
+  "routes": [
+    {
+      "route": "/hephzibahbehulah",
+      "width": 1600,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/brands",
+      "width": 1600,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/brands/elektroniker",
+      "width": 1600,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/brands/trading",
+      "width": 1600,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/brands/ai",
+      "width": 1600,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/brands/evangelist",
+      "width": 1600,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/brands/politics",
+      "width": 1600,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/products",
+      "width": 1600,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/films",
+      "width": 1600,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/about",
+      "width": 1600,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/contact",
+      "width": 1600,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/ai-agent",
+      "width": 1600,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/profile-tools",
+      "width": 1600,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/account",
+      "width": 1600,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/hephzibahbehulah",
+      "width": 390,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/brands",
+      "width": 390,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/brands/elektroniker",
+      "width": 390,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/brands/trading",
+      "width": 390,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/brands/ai",
+      "width": 390,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/brands/evangelist",
+      "width": 390,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/brands/politics",
+      "width": 390,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/products",
+      "width": 390,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/films",
+      "width": 390,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/about",
+      "width": 390,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/contact",
+      "width": 390,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/ai-agent",
+      "width": 390,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/profile-tools",
+      "width": 390,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    },
+    {
+      "route": "/account",
+      "width": 390,
+      "links": 15,
+      "nowrap": true,
+      "overflow": false,
+      "focusTooltip": true
+    }
+  ],
+  "errors": [],
+  "rootMinimal": true,
+  "passed": true
+}
