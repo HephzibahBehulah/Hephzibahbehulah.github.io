@@ -1,3 +1,4 @@
+import {mediaCatalog,musicCatalog} from '../apps/public/assets/media-catalog.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -19,7 +20,7 @@ if(!destination.startsWith(root+path.sep))throw Error('HB_PLATFORM_ASSETS_DIR mu
 const lock=JSON.parse(fs.readFileSync(path.join(root,'platform/source-lock.json'),'utf8'));
 verifyMainAssets(root);
 if(fs.existsSync(destination))throw Error('Use a fresh output directory; refusing to overwrite an existing build.');
-const extensions=new Set(['.html','.css','.js','.mjs','.json','.csv','.svg','.png','.jpg','.jpeg','.gif','.webp','.mp4','.webm','.vtt','.ico','.woff','.woff2','.ttf','.webmanifest','.wasm','.zip','.py','.txt']);
+const extensions=new Set(['.html','.css','.js','.mjs','.json','.csv','.svg','.png','.jpg','.jpeg','.gif','.webp','.mp4','.mp3','.webm','.vtt','.ico','.woff','.woff2','.ttf','.webmanifest','.wasm','.zip','.py','.txt']);
 function copy(from,to,{main=false,cyberApp=false,excludeSourceLibrary=false}={}){
  for(const entry of fs.readdirSync(from,{withFileTypes:true})){
   if(excludeSourceLibrary&&entry.name==='source-library.json')continue;
@@ -64,6 +65,7 @@ const themeCoverage=injectSitewideTheme(destination);
 generateSeo(destination);
 for(const file of ['robots.txt','sitemap.xml'])if(!fs.existsSync(path.join(destination,file)))throw Error('Required SEO release asset is missing: '+file);
 for(const file of ['sitemap.xml'])if(!/<loc>https:\/\//.test(fs.readFileSync(path.join(destination,file),'utf8')))throw Error('Generated sitemap has no public routes: '+file);
+for(const item of [...mediaCatalog,...musicCatalog]){if(!item.src)continue;const asset=path.join(destination,item.src.replace(/^\//,''));if(!fs.existsSync(asset)||fs.statSync(asset).size===0)throw Error('Catalog media missing from built release: '+item.src);}
 stampRelease(destination,commitHash);
 function inventory(dir){for(const entry of fs.readdirSync(dir,{withFileTypes:true})){const file=path.join(dir,entry.name);if(entry.isDirectory())inventory(file);else manifest.assets[path.relative(destination,file).replaceAll('\\','/')]=crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');}}
 inventory(destination);fs.writeFileSync(path.join(destination,'release-manifest.json'),JSON.stringify(manifest,null,2));
