@@ -119,6 +119,17 @@
       "captureAlt": "Complete actual Adigun GamesBank native Studio and working product controls."
     },
     {
+      "repository": "HephzibahBehulahHQ/AdigunGTA2027",
+      "name": "AdigunGTA2027",
+      "description": "Original browser city-driving pilot with a bounded Hamburg chapter, separate city courier pilots and original standalone scenarios.",
+      "division": "Trading",
+      "status": "published",
+      "url": "https://adigungta2027.hephzibahbehulah.com/",
+      "publicChangedAt": "2026-12-17T02:38:36.247Z",
+      "capture": "assets/film-campaigns/product-adigungta2027-hamburg-native.jpg",
+      "captureAlt": "Complete actual AdigunGTA2027 native Hamburg chapter viewport, captured from the public browser game."
+    },
+    {
       "repository": "HephzibahBehulahHQ/adiguniot",
       "name": "AdigunIoT",
       "description": "Browse the AdigunIoT portfolio and open interactive engineering and learning projects.",
@@ -233,17 +244,6 @@
       "status": "published",
       "url": "https://adiguntokencalculator.hephzibahbehulah.com/",
       "publicChangedAt": "2026-12-16T06:51:57.916Z"
-    },
-    {
-      "repository": "HephzibahBehulahHQ/AdigunGTA2027",
-      "name": "AdigunGTA2027",
-      "description": "Original browser city-driving pilot with a bounded Hamburg chapter, separate city courier pilots and original standalone scenarios.",
-      "division": "Trading",
-      "status": "published",
-      "url": "https://adigungta2027.hephzibahbehulah.com/",
-      "publicChangedAt": "2026-12-17T02:38:36.247Z",
-      "capture": "assets/film-campaigns/product-adigungta2027-hamburg-native.jpg",
-      "captureAlt": "Complete actual AdigunGTA2027 native Hamburg chapter viewport, captured from the public browser game."
     }
   ]
 }
