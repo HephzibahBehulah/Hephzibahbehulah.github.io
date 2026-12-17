@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.231
+Use Dinner on the native 2D reference map, an offline authored simulation without hardware.
+
+00:00:04.231 --> 00:00:08.477
+Seek the actual 30-second scene timeline to its midpoint and inspect effective RGBW output.
+
+00:00:08.477 --> 00:00:12.897
+Seek the native endpoint; this is UI timeline seeking, not a time-lapse or clock patch.
+
+00:00:12.897 --> 00:00:16.976
+Return to the start and play the actual preview in real time.
+
+00:00:16.976 --> 00:00:19.485
+Pause the preview: its native timeline stays fixed. The recording is 720p, not a 4K capture.

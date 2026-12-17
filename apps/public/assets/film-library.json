@@ -3262,6 +3262,118 @@
           }
         ]
       }
+    },
+    {
+      "id": "product-adigunmachinelearning-classification",
+      "productId": "product-adigunmachinelearning",
+      "title": "AdigunMachineLearning · Local synthetic classification",
+      "brand": "AI",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/machinelearning-native-classification.mp4",
+      "poster": "/assets/film-campaigns/machinelearning-native-classification.jpg",
+      "captions": "/assets/film-campaigns/machinelearning-native-classification.en.vtt",
+      "duration": 21.486984,
+      "story": [
+        "Choose the explicitly invented classification example, with 120 rows and two numeric features.",
+        "Fit the native local softmax model on 84 training rows; inspect 36 held-out rows.",
+        "The native iteration limit was reached; convergence was not established. Synthetic scores do not prove real-world accuracy.",
+        "Predict three invented new rows with the fitted model: Alpha, Beta and Gamma. No retraining or upload."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigunmachinelearning.hephzibahbehulah.com/",
+      "source": "https://adigunmachinelearning.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "c44d7c3523746a0572b55bbfc5a99bc1325929fa1bf509cbc600ddcb618e8d2f",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 3.995,
+            "text": "Choose the explicitly invented classification example, with 120 rows and two numeric features."
+          },
+          {
+            "start": 3.995,
+            "end": 7.523,
+            "text": "Fit the native local softmax model on 84 training rows; inspect 36 held-out rows."
+          },
+          {
+            "start": 7.523,
+            "end": 12.485,
+            "text": "The native iteration limit was reached; convergence was not established. Synthetic scores do not prove real-world accuracy."
+          },
+          {
+            "start": 12.485,
+            "end": 21.487,
+            "text": "Predict three invented new rows with the fitted model: Alpha, Beta and Gamma. No retraining or upload."
+          }
+        ]
+      }
+    },
+    {
+      "id": "product-adiguncabinlighting-dinner-timeline",
+      "productId": "product-adiguncabinlighting",
+      "title": "AdigunCabinLighting · Dinner transition timeline",
+      "brand": "Elektroniker",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/cabin-native-dinner-timeline.mp4",
+      "poster": "/assets/film-campaigns/cabin-native-dinner-timeline.jpg",
+      "captions": "/assets/film-campaigns/cabin-native-dinner-timeline.en.vtt",
+      "duration": 19.484989,
+      "story": [
+        "Use Dinner on the native 2D reference map, an offline authored simulation without hardware.",
+        "Seek the actual 30-second scene timeline to its midpoint and inspect effective RGBW output.",
+        "Seek the native endpoint; this is UI timeline seeking, not a time-lapse or clock patch.",
+        "Return to the start and play the actual preview in real time.",
+        "Pause the preview: its native timeline stays fixed. The recording is 720p, not a 4K capture."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adiguncabinlighting.hephzibahbehulah.com/studio",
+      "source": "https://adiguncabinlighting.hephzibahbehulah.com/studio",
+      "sourceKind": "verified-recording",
+      "sha256": "035dba2b0ef8bc1236505a3c1983fb5bdab8ce103d62b293272d588952d0a18b",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 4.231,
+            "text": "Use Dinner on the native 2D reference map, an offline authored simulation without hardware."
+          },
+          {
+            "start": 4.231,
+            "end": 8.477,
+            "text": "Seek the actual 30-second scene timeline to its midpoint and inspect effective RGBW output."
+          },
+          {
+            "start": 8.477,
+            "end": 12.897,
+            "text": "Seek the native endpoint; this is UI timeline seeking, not a time-lapse or clock patch."
+          },
+          {
+            "start": 12.897,
+            "end": 16.976,
+            "text": "Return to the start and play the actual preview in real time."
+          },
+          {
+            "start": 16.976,
+            "end": 19.485,
+            "text": "Pause the preview: its native timeline stays fixed. The recording is 720p, not a 4K capture."
+          }
+        ]
+      }
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."

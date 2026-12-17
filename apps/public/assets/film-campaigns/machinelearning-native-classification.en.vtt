@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.995
+Choose the explicitly invented classification example, with 120 rows and two numeric features.
+
+00:00:03.995 --> 00:00:07.523
+Fit the native local softmax model on 84 training rows; inspect 36 held-out rows.
+
+00:00:07.523 --> 00:00:12.485
+The native iteration limit was reached; convergence was not established. Synthetic scores do not prove real-world accuracy.
+
+00:00:12.485 --> 00:00:21.487
+Predict three invented new rows with the fitted model: Alpha, Beta and Gamma. No retraining or upload.
