@@ -1,0 +1,37 @@
+[
+  {
+    "film": "product-adigunfreedoceditor",
+    "source": "/assets/film-campaigns/freedoceditor-native-workflow.mp4",
+    "start": 4.239,
+    "duration": 6,
+    "sha256": "01ed6dccb0ceb8fbe5ca91e8bfb47f25eeb7e5590924035a5b56cecb99e4bbc7"
+  },
+  {
+    "film": "product-adigungamesbank",
+    "source": "/assets/film-campaigns/market-duel-session-0f6ce79be533.mp4",
+    "start": 14,
+    "duration": 6,
+    "sha256": "0f6ce79be533cdc2302aa78d6bf36b750d5f6c187e30d09180777f6415b5130b"
+  },
+  {
+    "film": "product-adigundrawsheet",
+    "source": "/assets/film-campaigns/drawsheet-native-workflow.mp4",
+    "start": 31.286,
+    "duration": 6,
+    "sha256": "827ed11768d833a1d92284cc674ecc325bc8e35074e5d9f2094a4b06f4c9aa28"
+  },
+  {
+    "film": "product-adiguniot",
+    "source": "/assets/film-campaigns/iot-native-076ff12c283c.mp4",
+    "start": 4.8,
+    "duration": 6,
+    "sha256": "076ff12c283cdccfdbcbd43ff2301bea34ca4547538c5a937d16268f1d5774b4"
+  },
+  {
+    "film": "product-adigungta2027",
+    "source": "/assets/film-campaigns/product-adigungta2027-hamburg-native.mp4",
+    "start": 8,
+    "duration": 6,
+    "sha256": "c4934d56d7f5ffa646bbabf930639289bc0df3d9d8a3619f6b3b23f0ad26f3ae"
+  }
+]

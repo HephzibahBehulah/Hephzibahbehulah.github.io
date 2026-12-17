@@ -1,0 +1,25 @@
+{
+  "checks": [
+    {
+      "width": 1600,
+      "brandFilter": true,
+      "clear": true,
+      "noResults": true,
+      "enterSelection": true,
+      "escapeFocus": true,
+      "canonicalSiteSearch": true
+    },
+    {
+      "width": 390,
+      "brandFilter": true,
+      "clear": true,
+      "noResults": true,
+      "enterSelection": true,
+      "escapeFocus": true,
+      "canonicalSiteSearch": true
+    }
+  ],
+  "errors": [],
+  "allFiveBrandSearches": true,
+  "passed": true
+}

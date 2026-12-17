@@ -1,13 +1,13 @@
 {
   "errors": [],
   "products": {
-    "count": 22,
+    "count": 23,
     "searchReset": true,
-    "links": 44,
+    "links": 46,
     "inlinePreviewRetainsActions": true
   },
   "films": {
-    "count": 38,
+    "count": 40,
     "hash": true,
     "nativePlayback": true
   },
