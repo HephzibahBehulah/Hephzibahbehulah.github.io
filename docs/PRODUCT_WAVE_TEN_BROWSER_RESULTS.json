@@ -1,0 +1,62 @@
+{
+  "films": [
+    {
+      "id": "product-adigunspice-highpass",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 21.887982,
+      "time": 0.334064,
+      "controls": true,
+      "src": "/assets/film-campaigns/spice-native-highpass-ac.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunelectrocad-overload",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 24.506984,
+      "time": 0.315925,
+      "controls": true,
+      "src": "/assets/film-campaigns/electrocad-native-overload-trip.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunspice-highpass",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 21.887982,
+      "time": 0.344106,
+      "controls": true,
+      "src": "/assets/film-campaigns/spice-native-highpass-ac.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunelectrocad-overload",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 24.506984,
+      "time": 0.294988,
+      "controls": true,
+      "src": "/assets/film-campaigns/electrocad-native-overload-trip.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

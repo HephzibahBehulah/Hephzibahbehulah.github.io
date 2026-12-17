@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.221
+Inspect the actual public RC high-pass example: 1 kohm and 1 microfarad. Pause the live simulation before the separate analysis.
+
+00:00:03.221 --> 00:00:10.114
+Select the native AC sweep from the real Analysis menu.
+
+00:00:10.114 --> 00:00:15.431
+The actual 1 Hz to 1 MHz sweep reports minus 3 dB at 160 Hz, close to the ideal 159.15 Hz corner. This is a model, not measured hardware.
+
+00:00:15.431 --> 00:00:18.885
+Keep the real computed sweep as a native reference trace.
+
+00:00:18.885 --> 00:00:21.888
+Download the actual analysis plot as a PNG.
