@@ -1,6 +1,6 @@
 {
   "publishedProducts": 23,
-  "publishedFilms": 40,
+  "publishedFilms": 44,
   "excludedRepositories": [
     "AdigunControl",
     "hallo",
@@ -612,7 +612,7 @@
         "brand-elektroniker",
         "brand-elektroniker-neutral-experiment"
       ],
-      "nextState": "Prepared and browser-tested; awaiting this batch publication"
+      "nextState": "Additional native workflow montage published in PR257"
     },
     {
       "brand": "Trading",
@@ -629,7 +629,7 @@
       "existingFilms": [
         "brand-ai"
       ],
-      "nextState": "Prepared and browser-tested; awaiting this batch publication"
+      "nextState": "Additional native workflow montage published in PR257"
     },
     {
       "brand": "Evangelist",
@@ -637,7 +637,7 @@
       "existingFilms": [
         "brand-evangelist"
       ],
-      "nextState": "Prepared and browser-tested; awaiting this batch publication"
+      "nextState": "Additional native workflow montage published in PR257"
     },
     {
       "brand": "Politics",
@@ -645,9 +645,10 @@
       "existingFilms": [
         "brand-politics"
       ],
-      "nextState": "Prepared and browser-tested; awaiting this batch publication"
+      "nextState": "Original neutral fictional civic animation published in PR257; no published products"
     }
   ],
-  "preparedAdditionalBrandFilms": 4,
-  "targetFilmsAfterBatch": 44
+  "preparedAdditionalBrandFilms": 0,
+  "targetFilmsAfterBatch": 44,
+  "lastCompletedAdditionalBrandFilms": 4
 }

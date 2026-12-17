@@ -28,7 +28,7 @@ test('learning missions reference real categories and do not invent tasks for co
 
 test('new automated listings use the existing honest description-only fallback',()=>{
  const script=read('apps/public/assets/product-discovery.js');
- assert.ok(script.includes('headline: product.name, pitch: product.desc, skills: [], steps: [], missions: []'));
+ assert.ok(script.includes('headline: product.name, pitch: product.desc, skills: []'));
  assert.ok(script.includes("get('/assets/approved-products.json')"));
 });
 

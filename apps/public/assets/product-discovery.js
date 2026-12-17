@@ -6,7 +6,6 @@
   const form = document.getElementById('catalog-filters');
   const fields = form.elements;
   const result = document.getElementById('catalog-results');
-  const dialog = document.getElementById('discoveryDialog');
   const key = name => name.toLowerCase().replace(/[^a-z0-9]/g, '');
   const brands = [
     { id: 'Elektroniker', icon: '⚡', colour: '#22d3ee', slug: 'elektroniker' },
@@ -15,7 +14,7 @@
     { id: 'Evangelist', icon: '✝️', colour: '#dfbd73', slug: 'evangelist' },
     { id: 'Politics', icon: '🏛️', colour: '#f9a56d', slug: 'politics' }
   ];
-  let products = [], discovery = { products: {}, missions: [] }, films = [], ready = false;
+  let products = [], discovery = { products: {} }, films = [], ready = false;
   const make = (tag, text, className) => {
     const node = document.createElement(tag);
     if (text !== undefined) node.textContent = text;
@@ -29,7 +28,7 @@
     line.setAttribute('d', kind === 'play' ? 'M5 3 13 8 5 13Z' : 'M3 13 13 3M3 3h10v10'); line.setAttribute('fill', kind === 'play' ? 'currentColor' : 'none'); line.setAttribute('stroke', 'currentColor'); line.setAttribute('stroke-width', '1.5'); icon.append(line); return icon;
   };
   const meta = product => {
-    const info = discovery.products[key(product.name)] || { headline: product.name, pitch: product.desc, skills: [], steps: [], missions: [] };
+    const info = discovery.products[key(product.name)] || { headline: product.name, pitch: product.desc, skills: [] };
     return { ...info, ...(info.locales?.[document.documentElement.lang] || {}) };
   };
   const productBrands = product => [product.division, ...(product.relatedDivisions || [])];
@@ -44,19 +43,19 @@
     const params = new URLSearchParams(location.search);
     fields.q.value = params.get('q') || '';
     fields.brand.value = brands.some(brand => brand.id === params.get('brand')) ? params.get('brand') : '';
-    fields.mission.value = discovery.missions.some(item => item.id === params.get('mission')) ? params.get('mission') : '';
     fields.availability.value = ['ready', 'soon'].includes(params.get('availability')) ? params.get('availability') : '';
   }
   function writeURL(replace = false) {
     const url = new URL(location.href);
-    for (const name of ['q', 'brand', 'mission', 'availability']) {
+    for (const name of ['q', 'brand', 'availability']) {
       const value = fields[name].value.trim();
       if (value) url.searchParams.set(name, value); else url.searchParams.delete(name);
     }
+    url.searchParams.delete('mission');
     if (url.href !== location.href) history[replace ? 'replaceState' : 'pushState'](null, '', url.pathname + url.search + url.hash);
   }
   function reset() {
-    for (const name of ['q', 'brand', 'mission', 'availability']) fields[name].value = '';
+    for (const name of ['q', 'brand', 'availability']) fields[name].value = '';
     writeURL(); render();
   }
   function preview(product, container, film) {
@@ -101,10 +100,6 @@
     body.append(make('h3', product.name), make('p', info.headline, 'discovery-card-headline'), make('p', info.pitch || product.desc || 'More details are coming soon.', 'discovery-card-pitch'));
     const skills = make('div', undefined, 'discovery-skills'); skills.setAttribute('aria-label', 'Explore these topics');
     skills.append(...info.skills.map(skill => make('span', skill))); body.append(skills);
-    if (url && info.steps.length) {
-      const details = make('details'), summary = make('summary', 'Your first mission'), list = make('ol');
-      list.append(...info.steps.map(step => make('li', step))); details.append(summary, list); body.append(details);
-    }
     const actions = make('div', undefined, 'discovery-card-actions');
     const launch = make('a', url ? 'Open workspace' : (info.brandLabel || 'Explore brand'), 'discovery-launch');
     launch.href = url || (brand ? '/brands/' + brand.slug : '/brands'); launch.append(graphic()); actions.append(launch);
@@ -120,25 +115,23 @@
     const matches = products.filter(product => {
       const info = meta(product);
       if (fields.brand.value && !productBrands(product).includes(fields.brand.value)) return false;
-      if (fields.mission.value && !info.missions.includes(fields.mission.value)) return false;
       if (fields.availability.value && (fields.availability.value === 'ready') !== Boolean(destination(product))) return false;
       const text = [product.name, product.desc, product.division, info.headline, info.pitch, ...info.skills].join(' ').toLowerCase();
       return terms.every(term => text.includes(term));
     });
     pause(); grid.replaceChildren(...matches.map(card));
-    for (const button of document.querySelectorAll('[data-discovery-brand]')) button.setAttribute('aria-pressed', String(button.dataset.discoveryBrand === fields.brand.value));
-    for (const button of document.querySelectorAll('[data-discovery-mission]')) button.setAttribute('aria-pressed', String(button.dataset.discoveryMission === fields.mission.value));
-    result.textContent = matches.length + (matches.length === 1 ? ' product' : ' products') + ' · ' + (fields.mission.value ? discovery.missions.find(item => item.id === fields.mission.value).title : 'Your next idea starts here');
+    result.textContent = matches.length + (matches.length === 1 ? ' product' : ' products');
     document.getElementById('discoveryEmpty').hidden = matches.length > 0;
     const brand = brands.find(item => item.id === fields.brand.value);
     const link = document.getElementById('discoveryBrandLink'); link.hidden = !brand;
     if (brand) { link.href = '/brands/' + brand.slug; link.textContent = 'Explore ' + brand.id + ' ↗'; }
-    document.getElementById('discoveryEmptyText').textContent = brand && !products.some(p => productBrands(p).includes(brand.id)) ? 'New product experiences are on the horizon for ' + brand.id + '. Explore the brand, or try another world.' : 'Try another mission or clear the filters.';
+    document.getElementById('discoveryEmptyText').textContent = brand && !products.some(p => productBrands(p).includes(brand.id)) ? 'New product experiences are on the horizon for ' + brand.id + '. Explore the brand, or try another world.' : 'Try another search or clear the filters.';
   }
   new MutationObserver(() => { if (ready) render(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   form.addEventListener('submit', event => { event.preventDefault(); if (!ready) return; writeURL(); render(); });
   let searchTimer;
   fields.q.addEventListener('input', () => { clearTimeout(searchTimer); searchTimer = setTimeout(() => { if (ready) { writeURL(true); render(); } }, 180); });
+  fields.brand.addEventListener('change', () => { writeURL(); render(); });
   fields.availability.addEventListener('change', () => { writeURL(); render(); });
   for (const id of ['discoveryReset', 'discoveryEmptyReset']) document.getElementById(id).addEventListener('click', reset);
   window.addEventListener('popstate', () => { if (ready) { readURL(); render(); } });
@@ -157,20 +150,10 @@
   voltage.addEventListener('input', calculate); resistance.addEventListener('input', calculate); calculate();
   document.getElementById('sparkFind').addEventListener('click', () => {
     if (!ready) return;
-    fields.mission.value = 'build'; fields.brand.value = ''; fields.q.value = ''; fields.availability.value = 'ready'; writeURL(); render();
+    fields.brand.value = 'Elektroniker'; fields.q.value = ''; fields.availability.value = 'ready'; writeURL(); render();
+    document.querySelector('.spark-lab').closest('dialog')?.close();
     document.getElementById('explore-products').scrollIntoView({ block: 'start', behavior: 'instant' });
   });
-  document.getElementById('discoverySurprise').addEventListener('click', () => {
-    const choices = products.filter(product => destination(product) && meta(product).steps.length);
-    if (!choices.length) return;
-    const product = choices[Math.floor(Math.random() * choices.length)], info = meta(product);
-    document.getElementById('discoveryDialogTitle').textContent = product.name;
-    document.getElementById('discoveryDialogPitch').textContent = info.pitch;
-    document.getElementById('discoveryDialogSteps').replaceChildren(...info.steps.map(step => make('li', step)));
-    document.getElementById('discoveryDialogLaunch').href = destination(product);
-    pause(); dialog.showModal();
-  });
-  document.getElementById('discoveryDialogClose').addEventListener('click', () => dialog.close());
   const get = path => fetch(path).then(response => { if (!response.ok) throw Error(path); return response.json(); });
   Promise.allSettled([get('/assets/product-discovery.json'), get('/assets/film-library.json'), get('/assets/approved-products.json')]).then(([content, filmData, approved]) => {
     if (!catalog?.products || content.status !== 'fulfilled') throw Error('catalog');
@@ -185,20 +168,10 @@
       }
     }
     products = [...merged.values()];
-    for (const mission of discovery.missions) {
-      const button = make('button', undefined, 'discovery-mission'); button.type = 'button'; button.dataset.discoveryMission = mission.id;
-      const icon = make('span', mission.icon); icon.setAttribute('aria-hidden', 'true'); button.append(icon, make('span', mission.title));
-      button.addEventListener('click', () => { fields.mission.value = fields.mission.value === mission.id ? '' : mission.id; writeURL(); render(); });
-      document.getElementById('discoveryMissions').append(button);
+    for (const brand of brands) {
+      const option = make('option', brand.icon + ' ' + brand.id); option.value = brand.id; fields.brand.append(option);
     }
-    for (const brand of [{ id: '', icon: '✦', title: 'All worlds' }, ...brands]) {
-      const button = make('button', undefined, 'discovery-brand'); button.type = 'button'; button.dataset.discoveryBrand = brand.id;
-      const count = brand.id ? products.filter(p => productBrands(p).includes(brand.id)).length : products.length;
-      button.append(make('span', brand.icon + ' ' + (brand.title || brand.id)), make('small', String(count)));
-      button.addEventListener('click', () => { fields.brand.value = brand.id; writeURL(); render(); }); document.getElementById('discoveryBrands').append(button);
-    }
-    ready = true; document.getElementById('discoveryTotal').textContent = products.length;
-    document.getElementById('discoverySurprise').disabled = false;
+    ready = true;
     readURL(); render();
   }).catch(() => {
     result.textContent = 'The product explorer could not load. Reload to try again, or browse the brands.';
