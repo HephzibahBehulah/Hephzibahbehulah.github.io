@@ -1,7 +1,15 @@
 {
   "video": {
-    "time": 0.7269,
-    "pointer": "none"
+    "time": 0.8824,
+    "pointer": "none",
+    "readyState": 4,
+    "width": 1920,
+    "framesBefore": 19,
+    "framesAfter": 31,
+    "display": "inline",
+    "visibility": "visible",
+    "opacity": "1",
+    "fallback": false
   },
   "topic": true,
   "details": true,
