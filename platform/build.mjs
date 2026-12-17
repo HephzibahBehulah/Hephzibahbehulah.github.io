@@ -19,7 +19,7 @@ if(!destination.startsWith(root+path.sep))throw Error('HB_PLATFORM_ASSETS_DIR mu
 const lock=JSON.parse(fs.readFileSync(path.join(root,'platform/source-lock.json'),'utf8'));
 verifyMainAssets(root);
 if(fs.existsSync(destination))throw Error('Use a fresh output directory; refusing to overwrite an existing build.');
-const extensions=new Set(['.html','.css','.js','.mjs','.json','.csv','.svg','.png','.jpg','.jpeg','.gif','.webp','.mp4','.webm','.vtt','.ico','.woff','.woff2','.ttf','.webmanifest','.wasm','.zip','.py','.txt']);
+const extensions=new Set(['.html','.css','.js','.mjs','.json','.csv','.svg','.png','.jpg','.jpeg','.gif','.webp','.mp4','.mp3','.webm','.vtt','.ico','.woff','.woff2','.ttf','.webmanifest','.wasm','.zip','.py','.txt']);
 function copy(from,to,{main=false,cyberApp=false,excludeSourceLibrary=false}={}){
  for(const entry of fs.readdirSync(from,{withFileTypes:true})){
   if(excludeSourceLibrary&&entry.name==='source-library.json')continue;
