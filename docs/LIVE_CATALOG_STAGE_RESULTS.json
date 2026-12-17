@@ -1,0 +1,16 @@
+{
+  "errors": [],
+  "products": {
+    "count": 22,
+    "searchReset": true,
+    "links": 44,
+    "inlinePreviewRetainsActions": true
+  },
+  "films": {
+    "count": 38,
+    "hash": true,
+    "nativePlayback": true
+  },
+  "homeIsolation": true,
+  "passed": true
+}
