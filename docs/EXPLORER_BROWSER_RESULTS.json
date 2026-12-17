@@ -1,8 +1,10 @@
 {
   "errors": [],
+  "tabKeyboardIsolated": true,
   "film": true,
   "products": true,
   "audioOptIn": true,
+  "backgroundKeyboard": true,
   "escapeFocus": true,
   "backdrop": true,
   "entry": true,
