@@ -97,3 +97,7 @@ platform-source/
 **/.cache/
 .dist-platform-*/
 work/
+
+# Pinned, licensed browser runtime dependencies must ship in a clean checkout.
+!apps/public/assets/vendor/three.module.min.js
+!apps/public/assets/vendor/three.core.min.js
