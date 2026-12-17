@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.533
+Inspect the actual selected LED Strip RGB 9 at Universe 1, start 59. Physical output is disabled.
+
+00:00:02.533 --> 00:00:05.201
+Request an overlapping start address of 55 through the real patch controls.
+
+00:00:05.201 --> 00:00:10.399
+The native patcher rejects the overlap with LED Strip RGB 8; the stored virtual patch remains at 59.
+
+00:00:10.399 --> 00:00:13.914
+Apply a valid start of 63 through the actual controls.
+
+00:00:13.914 --> 00:00:17.745
+The rendered virtual monitor now shows channels 63–66. No physical DMX is transmitted.
+
+00:00:17.745 --> 00:00:20.750
+Download the real fixture CSV containing the corrected patch.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.900
+Open a real native cabinet layout in a fresh browser CAD workspace.
+
+00:00:03.900 --> 00:00:08.253
+Place the native 30 by 72 mm relay sample at X −60, Y 0 and give it an original demo name.
+
+00:00:08.253 --> 00:00:11.560
+Use native Duplicate: the new copy initially moves 25 mm to the right.
+
+00:00:11.560 --> 00:00:14.726
+Independently position the second sample at X 60, Y 0; the first keeps its original coordinates.
+
+00:00:14.726 --> 00:00:19.344
+Inspect the actual native 100 percent view. These are mechanical samples, not electrical ratings.
+
+00:00:19.344 --> 00:00:22.344
+Download the native geometry JSON and verify both positions and sample dimensions.

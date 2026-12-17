@@ -1,0 +1,172 @@
+{
+  "captures": [
+    {
+      "slug": "adigunlightdesign",
+      "productId": "product-adigunlightdesign",
+      "sourceURL": "https://adigunlightdesign.hephzibahbehulah.com/#AdigunStudio",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "startedAt": "2026-12-17T06:10:46.507Z",
+      "actions": [
+        {
+          "label": "native-selected-fixture-patch",
+          "at": "2026-12-17T06:10:52.878Z"
+        },
+        {
+          "label": "native-overlapping-address-request",
+          "at": "2026-12-17T06:10:55.411Z"
+        },
+        {
+          "label": "native-overlap-rejected-original-patch-retained",
+          "at": "2026-12-17T06:10:58.079Z"
+        },
+        {
+          "label": "native-valid-address-remap",
+          "at": "2026-12-17T06:11:03.277Z"
+        },
+        {
+          "label": "native-virtual-channel-monitor",
+          "at": "2026-12-17T06:11:06.792Z"
+        },
+        {
+          "label": "actual-native-fixture-csv-export",
+          "at": "2026-12-17T06:11:10.623Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T06:11:13.628Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T06:10:52.714Z",
+        "x": 1260,
+        "y": 700,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "fixture": "LED Strip RGB 9",
+        "universe": 1,
+        "initialStart": 59,
+        "overlapRequest": 55,
+        "overlapRejected": true,
+        "originalPatchRetainedAt": 59,
+        "newRequestedStart": 63,
+        "newNativeStart": 63,
+        "virtualChannelRange": [
+          63,
+          66
+        ],
+        "physicalOutput": "disabled",
+        "exportedRow": {
+          "Fixture": "LED Strip RGB 9",
+          "Profile": "generic-led-strip-rgb",
+          "Mode": "rgb-4",
+          "Universe": "1",
+          "Start address": "63",
+          "Footprint": "4"
+        },
+        "download": {
+          "name": "studio-mood-patch.csv",
+          "bytes": 603,
+          "sha256": "9d0eda2bef9742814b1280b52aacd96bf2e9f4274ac721f7963e4d974174cbe3"
+        },
+        "scope": "One native virtual overlap-validation/remap workflow, not a physical DMX transmission, photometric calculation or hardware certification. Fresh default project, no owner files or AI service."
+      },
+      "finalURL": "https://adigunlightdesign.hephzibahbehulah.com/#AdigunStudio",
+      "passed": true,
+      "raw": "work/product_wave_nine/page@ba516f82ed9d4c7aa7a27e26c90a11da.webm",
+      "rawBirthTime": "2026-12-17T06:10:50.432Z"
+    },
+    {
+      "slug": "adigunpanelmaster",
+      "productId": "product-adigunpanelmaster",
+      "sourceURL": "https://adigunpanelmaster.hephzibahbehulah.com/#studio",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "startedAt": "2026-12-17T06:14:19.675Z",
+      "actions": [
+        {
+          "label": "native-cabinet-layout",
+          "at": "2026-12-17T06:14:26.458Z"
+        },
+        {
+          "label": "native-first-relay-position",
+          "at": "2026-12-17T06:14:30.358Z"
+        },
+        {
+          "label": "native-duplicate-offset",
+          "at": "2026-12-17T06:14:34.711Z"
+        },
+        {
+          "label": "native-two-relay-layout",
+          "at": "2026-12-17T06:14:38.018Z"
+        },
+        {
+          "label": "native-actual-size-detail",
+          "at": "2026-12-17T06:14:41.184Z"
+        },
+        {
+          "label": "actual-native-geometry-export",
+          "at": "2026-12-17T06:14:45.802Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T06:14:48.802Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T06:14:26.281Z",
+        "x": 1260,
+        "y": 700,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "part": "Native relay sample",
+        "nativeDuplicateOffsetMillimetres": 25,
+        "placed": [
+          {
+            "id": "Relay",
+            "name": "K-DEMO-A",
+            "x_mm": -60,
+            "y_mm": 0,
+            "width_mm": 30,
+            "height_mm": 72,
+            "rotation_deg": 0
+          },
+          {
+            "id": "Relay",
+            "name": "K-DEMO-B",
+            "x_mm": 60,
+            "y_mm": 0,
+            "width_mm": 30,
+            "height_mm": 72,
+            "rotation_deg": 0
+          }
+        ],
+        "view": "Native 2D fit followed by actual-size view at96 CSS pixels per inch; camera only, geometry unchanged",
+        "download": {
+          "name": "adigunpanelmaster-geometry.json",
+          "bytes": 2092,
+          "sha256": "13f8cfe551538ac508704a9e59ae46160331cf66f3053d3c2aca79873d5732ba"
+        },
+        "scope": "Original synthetic mechanical layout and native sample dimensions only; electrical models are separate. No electrical rating, installed hardware, fabrication approval, persistent-UUID or full3D-model claim. All changes through visible native controls; only runtime readiness was read, no engine command/state injection."
+      },
+      "finalURL": "https://adigunpanelmaster.hephzibahbehulah.com/#studio",
+      "passed": true,
+      "raw": "work/product_wave_nine/page@fb3826b8b24b470801f547ac51cee613.webm",
+      "rawBirthTime": "2026-12-17T06:14:22.332Z"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}
