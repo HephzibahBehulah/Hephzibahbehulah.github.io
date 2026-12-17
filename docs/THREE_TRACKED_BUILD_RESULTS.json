@@ -1,0 +1,20 @@
+{
+  "sourceCommit": "3d1d5deb15ef111faa449a784818c794ef83d3d8",
+  "freshGitArchive": true,
+  "platformTestsPassed": 196,
+  "builtFiles": [
+    {
+      "path": "assets/vendor/three.module.min.js",
+      "bytes": 338908,
+      "sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+      "matchesPinnedPackage": true
+    },
+    {
+      "path": "assets/vendor/three.core.min.js",
+      "bytes": 381124,
+      "sha256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+      "matchesPinnedPackage": true
+    }
+  ],
+  "passed": true
+}
