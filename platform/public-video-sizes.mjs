@@ -20,6 +20,8 @@ export const publicVideoSizes = Object.freeze({
   "/assets/film-campaigns/brand-trading-native-fe48ae16033f.mp4": 1762196,
   "/assets/film-campaigns/brand-trading-v2.mp4": 985520,
   "/assets/film-campaigns/cabin-native-dinner-timeline.mp4": 625882,
+  "/assets/film-campaigns/cyberspace-native-firewall-evidence.mp4": 530111,
+  "/assets/film-campaigns/drawsheet-native-authored-mermaid.mp4": 883332,
   "/assets/film-campaigns/drawsheet-native-workflow.mp4": 2947756,
   "/assets/film-campaigns/electplan-native-bf7fd50fd169.mp4": 2019641,
   "/assets/film-campaigns/electrocad-native-studio-dd8589c513dd.mp4": 1966911,

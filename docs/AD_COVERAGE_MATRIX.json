@@ -1,6 +1,6 @@
 {
   "publishedProducts": 23,
-  "publishedFilms": 57,
+  "publishedFilms": 59,
   "excludedRepositories": [
     "AdigunControl",
     "hallo",
@@ -468,7 +468,8 @@
         }
       ],
       "nextCandidate": "The original practice lab not featured in the identity/DNS/hash first film, using fictional fixtures",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adiguncyberspace-firewall-evidence"
     },
     {
       "product": "AdigunMachineLearning",
@@ -515,7 +516,8 @@
         }
       ],
       "nextCandidate": "Build a second small synthetic diagram with real connection editing and native export",
-      "nextState": "Planned; native feature and fresh synthetic task must be verified before recording"
+      "nextState": "Fresh native workflow recorded and verified; candidate pending production",
+      "additionalWorkflowFilm": "product-adigundrawsheet-mermaid"
     },
     {
       "product": "AdigunPanelMaster",
@@ -715,10 +717,10 @@
     }
   ],
   "preparedAdditionalBrandFilms": 0,
-  "targetFilmsAfterBatch": 57,
+  "targetFilmsAfterBatch": 59,
   "lastCompletedAdditionalBrandFilms": 4,
   "preparedAdditionalProductFilms": 0,
-  "baselinePublishedFilms": 55,
+  "baselinePublishedFilms": 57,
   "lastCompletedAdditionalProductFilms": 2,
   "publicationState": "Release candidate; verify production before claiming this wave live",
   "completedFreshAdditionalProducts": [
@@ -734,7 +736,9 @@
     "AdigunMachineLearning",
     "AdigunCabinLighting",
     "Adigun FreeDocEditor",
-    "AdigunMultiEditor"
+    "AdigunMultiEditor",
+    "AdigunCyberSpace",
+    "AdigunDrawSheet"
   ],
-  "remainingFreshAdditionalProducts": 10
+  "remainingFreshAdditionalProducts": 8
 }

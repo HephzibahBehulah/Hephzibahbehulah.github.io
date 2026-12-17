@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.564
+Read one fictional case: ALLOW TCP port 80 precedes DENY ALL. No external traffic or firewall is changed.
+
+00:00:04.564 --> 00:00:08.138
+Choose the native first-match decision and preserve the intended allow-list plus final deny rule.
+
+00:00:08.138 --> 00:00:13.679
+Validate the actual investigation: two checks pass with native explanations for this case.
+
+00:00:13.679 --> 00:00:16.681
+Download the actual native report. Seeded case families are not independently authored remote machines.

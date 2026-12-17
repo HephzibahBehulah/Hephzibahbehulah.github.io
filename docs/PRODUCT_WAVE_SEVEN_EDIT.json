@@ -1,0 +1,118 @@
+[
+  {
+    "id": "product-adiguncyberspace-firewall-evidence",
+    "raw": "work/product_wave_seven/page@9e0ecbe54842fe8e6d4385551da0d108.webm",
+    "rawSha256": "7c8ba4cb879171b9dcf483953dae4fae2a994eebb70003443ae2ce0c246f318b",
+    "rawShots": [
+      {
+        "start": 2.995,
+        "duration": 16.681
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Decoded magenta editorial preroll slate removed from published media",
+    "syncSlateLastFrame": 69,
+    "syncSlateFirstClearSeconds": 2.8,
+    "outputSha256": "3679bf84fb5fb9ddcd90c219a6c0dfc5e505d9e26de3e1ef11617853c05df98f",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "16.680998",
+        "size": "530111"
+      }
+    },
+    "observed": {
+      "case": "systems/1",
+      "family": "Firewall first-match ordering",
+      "evidence": [
+        "01 ALLOW TCP destination-port=80",
+        "02 DENY ALL"
+      ],
+      "answers": [
+        "ALLOW",
+        "The intended allow-list and a final deny rule"
+      ],
+      "nativeReport": {
+        "id": "security-families-v2/systems/1",
+        "title": "Firewall first-match ordering",
+        "studio": "systems",
+        "family": "firewall-first-match",
+        "caseNumber": 1,
+        "status": "passed",
+        "attempted": 2,
+        "correct": 2,
+        "total": 2,
+        "answers": [
+          "ALLOW",
+          "The intended allow-list and a final deny rule"
+        ],
+        "at": "2026-12-17T05:30:02.318Z"
+      },
+      "download": {
+        "name": "cyberspace-investigation-report.json",
+        "bytes": 357,
+        "sha256": "990d21d115c3c6e6aca17b0dd59d3d32e50831efd475523dd81cd40c20c37ec2"
+      },
+      "scope": "Original fictional browser evidence model and documentation traffic only; no external scanner, network target or actual firewall change. Seeded case families are not independently authored remote machines. Fresh native guest lease; no private accounts/evidence."
+    }
+  },
+  {
+    "id": "product-adigundrawsheet-mermaid",
+    "raw": "work/product_wave_seven/page@3fa935d22885ce7dbbdd658a09ecf3c7.webm",
+    "rawSha256": "2911cf8cb22f576cd69ae6f60330be01cda57d7a3d10ce6a683ad91573f1bd9a",
+    "rawShots": [
+      {
+        "start": 47.615,
+        "duration": 23.24
+      }
+    ],
+    "originalSpeed": true,
+    "continuous": true,
+    "fullViewport": true,
+    "alignment": "Decoded magenta editorial preroll slate removed from published media",
+    "syncSlateLastFrame": 1185,
+    "syncSlateFirstClearSeconds": 47.44,
+    "outputSha256": "0f1a29366c81b2a3c31d1d4b9f68375dc9413308ef7c5e205305eed848f9979c",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "23.240000",
+        "size": "883332"
+      }
+    },
+    "observed": {
+      "authoredSource": "flowchart LR\n A[Draft] --> B{Review}\n B -->|Approved| C(Publish)",
+      "nodes": 3,
+      "connectors": 2,
+      "editedLabel": {
+        "from": "Review",
+        "to": "Peer review"
+      },
+      "scope": "Native basic Mermaid flowchart parser and editable diagram, not AI generation or full-language compliance. Insert submenu selected through its native keyboard navigation. Fresh blank browser workspace; no owner diagram/file/account, state or clock patch."
+    }
+  }
+]
