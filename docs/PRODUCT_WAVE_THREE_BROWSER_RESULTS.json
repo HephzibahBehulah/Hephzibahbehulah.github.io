@@ -1,0 +1,62 @@
+{
+  "films": [
+    {
+      "id": "product-adiguntokencalculator-sensor-scaling",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 18.799002,
+      "time": 0.280006,
+      "controls": true,
+      "src": "/assets/film-campaigns/token-native-sensor-scaling.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunbible-chapter-search",
+      "viewport": 1600,
+      "width": 1280,
+      "height": 720,
+      "duration": 23.225986,
+      "time": 0.280419,
+      "controls": true,
+      "src": "/assets/film-campaigns/bible-native-chapter-search.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adiguntokencalculator-sensor-scaling",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 18.799002,
+      "time": 0.274276,
+      "controls": true,
+      "src": "/assets/film-campaigns/token-native-sensor-scaling.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    },
+    {
+      "id": "product-adigunbible-chapter-search",
+      "viewport": 390,
+      "width": 1280,
+      "height": 720,
+      "duration": 23.225986,
+      "time": 0.276982,
+      "controls": true,
+      "src": "/assets/film-campaigns/bible-native-chapter-search.mp4",
+      "timeAdvances": true,
+      "noAutomaticAudio": true,
+      "footerInView": true,
+      "noDocumentScroll": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

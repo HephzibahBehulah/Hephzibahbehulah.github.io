@@ -3038,6 +3038,112 @@
           }
         ]
       }
+    },
+    {
+      "id": "product-adigunbible-chapter-search",
+      "productId": "product-adigunbible",
+      "title": "AdigunBible · Chapter search and reading context",
+      "brand": "Evangelist",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/bible-native-chapter-search.mp4",
+      "poster": "/assets/film-campaigns/bible-native-chapter-search.jpg",
+      "captions": "/assets/film-campaigns/bible-native-chapter-search.en.vtt",
+      "duration": 23.225986,
+      "story": [
+        "Read Genesis 1 in the native multilingual Adigun Edition, not the World English Bible.",
+        "The chapter-local light filter displays three matching verses in this native edition.",
+        "Clear the search to restore all 31 Genesis 1 verses.",
+        "Use native Next to read Genesis 2 with its 25 verses."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adigunbible.hephzibahbehulah.com/",
+      "source": "https://adigunbible.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "5ebe781f1c4d22e93a3a00032aeb5d18496b4012e20c0b72c2899ef2dfbd9fd6",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 6.201,
+            "text": "Read Genesis 1 in the native multilingual Adigun Edition, not the World English Bible."
+          },
+          {
+            "start": 6.201,
+            "end": 12.417,
+            "text": "The chapter-local light filter displays three matching verses in this native edition."
+          },
+          {
+            "start": 12.417,
+            "end": 17.725,
+            "text": "Clear the search to restore all 31 Genesis 1 verses."
+          },
+          {
+            "start": 17.725,
+            "end": 23.226,
+            "text": "Use native Next to read Genesis 2 with its 25 verses."
+          }
+        ]
+      }
+    },
+    {
+      "id": "product-adiguntokencalculator-sensor-scaling",
+      "productId": "product-adiguntokencalculator",
+      "title": "AdigunTokenCalculator · 4–20 mA sensor scaling",
+      "brand": "AI",
+      "kind": "product",
+      "status": "available",
+      "src": "/assets/film-campaigns/token-native-sensor-scaling.mp4",
+      "poster": "/assets/film-campaigns/token-native-sensor-scaling.jpg",
+      "captions": "/assets/film-campaigns/token-native-sensor-scaling.en.vtt",
+      "duration": 18.799002,
+      "story": [
+        "Open the native educational sensor-scaling calculator.",
+        "A 12 mA reading gives 5 units and 50 percent of the configured 0–10 span.",
+        "At 20 mA the same configured range yields 10 units and 100 percent.",
+        "Below range, 3 mA extrapolates to −0.625 units. This is not hardware fault diagnosis."
+      ],
+      "description": "Fresh isolated public-app recording using native controls. Full viewport and original-speed edits; no owner files, imported game state, clock patches or fabricated results. Editorial original instrumental is not product sound. Native educational/arcade limits remain visible.",
+      "destination": "https://adiguntokencalculator.hephzibahbehulah.com/",
+      "source": "https://adiguntokencalculator.hephzibahbehulah.com/",
+      "sourceKind": "verified-recording",
+      "sha256": "3ee4ad11eb3ca34a0407b288239664e0a539eb3f31e355c0bf643a8b3ab25ce4",
+      "demonstration": {
+        "completed": true,
+        "visibleCursor": true,
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        },
+        "steps": [
+          {
+            "start": 0,
+            "end": 2.601,
+            "text": "Open the native educational sensor-scaling calculator."
+          },
+          {
+            "start": 2.601,
+            "end": 8.103,
+            "text": "A 12 mA reading gives 5 units and 50 percent of the configured 0–10 span."
+          },
+          {
+            "start": 8.103,
+            "end": 13.598,
+            "text": "At 20 mA the same configured range yields 10 units and 100 percent."
+          },
+          {
+            "start": 13.598,
+            "end": 18.799,
+            "text": "Below range, 3 mA extrapolates to −0.625 units. This is not hardware fault diagnosis."
+          }
+        ]
+      }
     }
   ],
   "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."
