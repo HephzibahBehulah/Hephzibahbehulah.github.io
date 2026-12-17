@@ -1,0 +1,231 @@
+{
+  "captures": [
+    {
+      "slug": "adigunfreedoceditor",
+      "productId": "product-adigunfreedoceditor",
+      "sourceURL": "https://adigunfreedoceditor.hephzibahbehulah.com/",
+      "startedAt": "2026-12-17T05:19:53.283Z",
+      "actions": [
+        {
+          "label": "native-blank-presentation",
+          "at": "2026-12-17T05:19:58.929Z"
+        },
+        {
+          "label": "authored-first-slide",
+          "at": "2026-12-17T05:20:00.530Z"
+        },
+        {
+          "label": "authored-second-slide",
+          "at": "2026-12-17T05:20:04.166Z"
+        },
+        {
+          "label": "native-present-first-slide",
+          "at": "2026-12-17T05:20:07.740Z"
+        },
+        {
+          "label": "native-present-second-slide",
+          "at": "2026-12-17T05:20:12.473Z"
+        },
+        {
+          "label": "native-return-to-editing",
+          "at": "2026-12-17T05:20:17.010Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T05:20:19.510Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T05:19:58.765Z",
+        "x": 1260,
+        "y": 700,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "slides": [
+          {
+            "title": "Workshop demo",
+            "content": "Synthetic example: 6 V / 300 ohms = 20 mA."
+          },
+          {
+            "title": "Model, inspect, verify",
+            "content": "Simulation is not installation approval."
+          }
+        ],
+        "nativePresentationNavigation": true,
+        "returnedToEditing": true,
+        "privacy": "Fresh anonymous native guest context; original synthetic text only, no owner recent documents or accounts; no cloud sharing, AI generation, export or upload claimed"
+      },
+      "finalURL": "https://adigunfreedoceditor.hephzibahbehulah.com/#studio",
+      "passed": true,
+      "raw": "work/product_wave_six/page@03ac98d78632e6c768dba75d75c916f9.webm",
+      "rawBirthTime": "2026-12-17T05:19:54.964Z"
+    },
+    {
+      "slug": "adigunmultieditor",
+      "productId": "product-adigunmultieditor",
+      "sourceURL": "https://adigunmultieditor.hephzibahbehulah.com/",
+      "startedAt": "2026-12-17T05:20:59.915Z",
+      "actions": [
+        {
+          "label": "native-synthetic-rc-project",
+          "at": "2026-12-17T05:21:11.668Z"
+        },
+        {
+          "label": "native-numerical-charge-result",
+          "at": "2026-12-17T05:21:15.353Z"
+        },
+        {
+          "label": "native-source-switch-off-configuration",
+          "at": "2026-12-17T05:21:20.966Z"
+        },
+        {
+          "label": "native-numerical-discharge-result",
+          "at": "2026-12-17T05:21:24.663Z"
+        },
+        {
+          "label": "capture-end",
+          "at": "2026-12-17T05:21:30.170Z"
+        }
+      ],
+      "errors": [],
+      "syncSlate": {
+        "removedAt": "2026-12-17T05:21:11.506Z",
+        "x": 1260,
+        "y": 700,
+        "width": 12,
+        "height": 12,
+        "color": "#ff00ff"
+      },
+      "observed": {
+        "fixture": "docs/fixtures/native-rc-charge.json",
+        "sourceVolts": 5,
+        "resistanceOhms": 1000,
+        "capacitanceFarads": 0.001,
+        "durationSeconds": 3,
+        "chargeSamples": [
+          [
+            0,
+            0
+          ],
+          [
+            0.25,
+            1.1
+          ],
+          [
+            0.5,
+            1.9579
+          ],
+          [
+            0.75,
+            2.6272
+          ],
+          [
+            1,
+            3.1492
+          ],
+          [
+            1.25,
+            3.5563
+          ],
+          [
+            1.5,
+            3.8739
+          ],
+          [
+            1.75,
+            4.1217
+          ],
+          [
+            2,
+            4.3149
+          ],
+          [
+            2.25,
+            4.4656
+          ],
+          [
+            2.5,
+            4.5832
+          ],
+          [
+            2.75,
+            4.6749
+          ],
+          [
+            3,
+            4.7464
+          ]
+        ],
+        "switchedSource": {
+          "timeSeconds": 1,
+          "afterVolts": 0,
+          "samples": [
+            [
+              0,
+              0
+            ],
+            [
+              0.25,
+              1.1
+            ],
+            [
+              0.5,
+              1.9579
+            ],
+            [
+              0.75,
+              2.6272
+            ],
+            [
+              1,
+              3.1492
+            ],
+            [
+              1.25,
+              2.4564
+            ],
+            [
+              1.5,
+              1.916
+            ],
+            [
+              1.75,
+              1.4945
+            ],
+            [
+              2,
+              1.1657
+            ],
+            [
+              2.25,
+              0.90927
+            ],
+            [
+              2.5,
+              0.70924
+            ],
+            [
+              2.75,
+              0.55321
+            ],
+            [
+              3,
+              0.43151
+            ]
+          ]
+        },
+        "scope": "Native numerical ideal RC transient exercise, not a physical voltage measurement or installation approval. Authored synthetic project opened through the actual Device file chooser; no injected app state or clock changes."
+      },
+      "finalURL": "https://adigunmultieditor.hephzibahbehulah.com/#studio",
+      "passed": true,
+      "raw": "work/product_wave_six/page@ac5bafcce696c89f7ff8af6bbe776540.webm",
+      "rawBirthTime": "2026-12-17T05:21:01.937Z"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

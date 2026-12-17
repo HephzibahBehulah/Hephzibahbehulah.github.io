@@ -1,0 +1,14 @@
+{
+  "observedAt": "2026-12-17T05:21:22.811949+00:00",
+  "repository": "https://github.com/HephzibahBehulahHQ/AdigunFIFA2027",
+  "workflowRun": "https://github.com/HephzibahBehulahHQ/AdigunFIFA2027/actions/runs/49977405446",
+  "job": "credentials",
+  "step": "Check configured Cloudflare account and zone access",
+  "error": "Cloudflare access check for zones/5b3f72e41ce15a811f56426bdc0281ed/workers/routes returned HTTP403",
+  "zoneId": "5b3f72e41ce15a811f56426bdc0281ed",
+  "publicReleaseURL": "https://adigunfifa2027.hephzibahbehulah.com/release.json",
+  "publicReleaseStatus": 404,
+  "division": "Unresolved; GTA owner Trading decision does not classify FIFA",
+  "catalogueActive": false,
+  "scope": "Read-only inspection only; no workflow trigger, access/secret modification, source edit or billing change. This current authorization blocker supersedes the older missing-secret diagnosis."
+}
