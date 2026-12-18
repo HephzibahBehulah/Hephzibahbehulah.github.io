@@ -25,6 +25,7 @@
   function productCard(product) {
     const card = document.createElement('article');
     card.dataset.product = product.name;
+    card.dataset.campaignStatus = product.campaignStatus || '';
     const thumbnail = product.capture || product.campaignArt;
     if (thumbnail) {
       const media = document.createElement('div'); media.className = 'catalog-product-media';
