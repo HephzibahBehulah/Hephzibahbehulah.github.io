@@ -32,10 +32,10 @@ test('explicit company brand assignments survive stale product metadata', () => 
   const entry = (slug, division) => ({...product, name:slug, repository:'HephzibahBehulahHQ/'+slug,
     division, url:'https://'+slug.toLowerCase()+'.hephzibahbehulah.com/'});
   const result = approvedProducts({version:1,products:[
-    entry('AdigunGamesBank','AI'), entry('AdigunMultiEditor','Trading'),
+    entry('AdigunGamesBank','AI'), entry('AdigunFIFA2027','AI'), entry('AdigunMultiEditor','Trading'),
     entry('AdigunNewTool','AI'), entry('AdigunOtherTool','Trading')
   ]});
-  assert.deepEqual(result.map(item=>item.division),['Trading','Elektroniker','AI','Trading']);
+  assert.deepEqual(result.map(item=>item.division),['Trading','Trading','Elektroniker','AI','Trading']);
 });
 
 test('company brand assignment does not publish invalid or unavailable entries', () => {

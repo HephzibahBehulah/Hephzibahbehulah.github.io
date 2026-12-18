@@ -1,0 +1,22 @@
+{
+  "product": "AdigunFIFA2027",
+  "brand": "Trading",
+  "brandEvidence": "Owner instruction: all games are under Trading.",
+  "source": "https://adigunfifa2027.hephzibahbehulah.com/",
+  "sourceCommit": "172932e16ebcdff3ab6dd1ff69ca0c139de739e4",
+  "verification": "Canonical HTTPS root, /football/, release.json and /api/football/health HTTP200; source markers match current product main. Production run50191649363 succeeded including actual public squads/gameplay.",
+  "poster": {
+    "path": "/assets/film-campaigns/product-adigunfifa2027-current-native.jpg",
+    "sha256": "d5b750f3fe3d225282b03871020e361340b493fa3c458ae95efa2bb16e6dc50c",
+    "width": 1280,
+    "height": 720,
+    "subject": "Actual current native Bournemouth/Arsenal development match, source-backed selection, human rigs/supporters and native controls.",
+    "capture": "Fresh Chromium viewport screenshot from actual public app. Chromium CA trust failed; a normal-CA curl transport fulfilled real public response status/headers/bytes. No API mocks, state injection, replacement backgrounds or credentials."
+  },
+  "campaign": {
+    "status": "unavailable",
+    "reason": "Current capture is genuine but measured only eight materially distinct frames in twelve seconds; rejected as a campaign. No video or fake Watch action is published. Old development archive is not used."
+  },
+  "limits": "Original browser development game, not FIFA/EA endorsement, licensed player likeness, AAA acceptance, photorealistic footage or production account service. Current native gameplay tests do not certify every football requirement.",
+  "independence": "Only copied screenshot/provenance inside corporate repo. Product launch is normal optional navigation; no runtime source or media dependency on FIFA repository/domain is required for corporate rendering."
+}

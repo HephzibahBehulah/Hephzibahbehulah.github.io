@@ -16,8 +16,22 @@ test('film library covers every product and brand and validates additional task 
  const products=library.films.filter(f=>f.kind==='product');
  const primary=products.filter(f=>!f.productId);
  for(const id of announcements)assert.ok(!primary.some(f=>key(f.title)===id),id+' has no fabricated native film before an application exists');
- assert.deepEqual(new Set(primary.map(f=>key(f.title))),names);
- assert.equal(primary.length,names.size);
+ const unavailable=library.unavailableProducts || [];
+ const unavailableNames=new Set(unavailable.map(p=>key(p.title)));
+ assert.deepEqual(new Set([...primary.map(f=>key(f.title)),...unavailableNames]),names);
+ assert.equal(primary.length+unavailable.length,names.size);
+ for(const entry of unavailable){
+  const product=context.window.HB_PHASE0_CATALOG.products.find(p=>key(p.name)===key(entry.title));
+  assert.ok(product,entry.title+' is a real catalogue product');
+  assert.equal(product.campaignStatus,'unavailable');
+  assert.equal(entry.status,'unavailable');
+  assert.ok(entry.reason && entry.reason===product.campaignReason);
+  assert.equal(entry.productId,'product-'+key(product.name));
+  assert.equal(entry.brand,product.division);assert.equal(entry.destination,product.workspaceUrl||product.url);
+  assert.ok(!primary.some(f=>key(f.title)===key(entry.title)),entry.title+' has no fabricated campaign');
+  for(const field of ['src','poster','captions','duration'])assert.equal(entry[field],undefined);
+ }
+ for(const product of context.window.HB_PHASE0_CATALOG.products.filter(p=>p.campaignStatus==='unavailable'))assert.ok(unavailableNames.has(key(product.name)));
  const primaryById=new Map(primary.map(f=>[f.id,f]));
  for(const film of products.filter(f=>f.productId)){
   const product=primaryById.get(film.productId);assert.ok(product,film.id+' references a real primary product');
