@@ -4108,5 +4108,15 @@
       }
     }
   ],
-  "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded."
+  "provenance": "Campaign films use repository-owned media. The four launched education walkthroughs record actual interactions with the live applications and a visible pointer. Their signals, datasets and cyber fixtures are educational/synthetic; no customer or administrator records were recorded.",
+  "unavailableProducts": [
+    {
+      "productId": "product-adigunfifa2027",
+      "title": "AdigunFIFA2027",
+      "brand": "Trading",
+      "status": "unavailable",
+      "destination": "https://adigunfifa2027.hephzibahbehulah.com/",
+      "reason": "A current native match is verified; an acceptable current campaign film is not yet available."
+    }
+  ]
 }

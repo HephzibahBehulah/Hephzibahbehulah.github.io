@@ -25,6 +25,7 @@
   function productCard(product) {
     const card = document.createElement('article');
     card.dataset.product = product.name;
+    card.dataset.campaignStatus = product.campaignStatus || '';
     const thumbnail = product.capture || product.campaignArt;
     if (thumbnail) {
       const media = document.createElement('div'); media.className = 'catalog-product-media';
@@ -61,7 +62,7 @@
     const filmLink = document.createElement('a');
     filmLink.href = '/films#product-' + product.name.toLowerCase().replace(/[^a-z0-9]/g, '');
     filmLink.textContent = 'Watch product campaign';
-    if (!product.approvedListing) card.append(filmLink);
+    if (!product.approvedListing && product.campaignStatus !== 'unavailable') card.append(filmLink);
 
     if (product.name === 'AdigunPowerLab') {
       const experiment = document.createElement('a');

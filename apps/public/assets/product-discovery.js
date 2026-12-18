@@ -75,6 +75,7 @@
     const brand = brands.find(item => item.id === product.division);
     const article = make('article', undefined, 'discovery-card' + (url ? '' : ' is-coming-soon'));
     article.dataset.product = product.name;
+    article.dataset.campaignStatus = product.campaignStatus || '';
     article.style.setProperty('--product-accent', brand?.colour || '#b7a0ff');
     const head = make('div', undefined, 'discovery-card-head');
     head.append(make('span', (brand?.icon || '✦') + ' ' + (brand?.id || 'Across the company'), 'discovery-card-brand'), make('span', url ? 'Open workspace' : (info.status || 'Coming soon'), 'discovery-card-status'));

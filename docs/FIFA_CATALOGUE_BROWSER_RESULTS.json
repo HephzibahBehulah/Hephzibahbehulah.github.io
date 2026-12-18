@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "receipt": [
+    {
+      "route": "/products?q=AdigunFIFA2027",
+      "width": 1280,
+      "fifaLaunch": true,
+      "noFakeFilmAction": true,
+      "posterLoaded": true
+    },
+    {
+      "route": "/brands/trading",
+      "width": 1280,
+      "fifaLaunch": true,
+      "noFakeFilmAction": true,
+      "posterLoaded": true
+    },
+    {
+      "route": "/films",
+      "width": 1280,
+      "existingFilms": 67,
+      "noFabricatedFifa": true
+    },
+    {
+      "route": "/products?q=AdigunFIFA2027",
+      "width": 390,
+      "fifaLaunch": true,
+      "noFakeFilmAction": true,
+      "posterLoaded": true
+    },
+    {
+      "route": "/brands/trading",
+      "width": 390,
+      "fifaLaunch": true,
+      "noFakeFilmAction": true,
+      "posterLoaded": true
+    },
+    {
+      "route": "/films",
+      "width": 390,
+      "existingFilms": 67,
+      "noFabricatedFifa": true
+    }
+  ]
+}

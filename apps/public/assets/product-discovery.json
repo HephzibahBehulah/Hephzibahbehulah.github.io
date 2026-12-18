@@ -575,6 +575,24 @@
         "Select the Hamburg chapter or a bounded city pilot.",
         "Read the native briefing and explore its documented controls."
       ]
+    },
+    "adigunfifa2027": {
+      "name": "AdigunFIFA2027",
+      "missions": [
+        "play"
+      ],
+      "headline": "Choose your squad. Take the pitch.",
+      "pitch": "Original browser football game with source-backed team selection, native 3D matches, local match continuation and a saved UEFA campaign.",
+      "skills": [
+        "Football controls",
+        "Team selection",
+        "Match decisions"
+      ],
+      "steps": [
+        "Open the independent football console.",
+        "Select source-backed teams and enter the native match.",
+        "Use the documented controls and continue a locally saved game."
+      ]
     }
   }
 }

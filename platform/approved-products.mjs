@@ -4,6 +4,7 @@ const divisions = new Set(['Elektroniker', 'Trading', 'AI', 'Evangelist', 'Polit
 const companyBrands = new Map([
   ['adigungamesbank', 'Trading'],
   ['adigungta2027', 'Trading'],
+  ['adigunfifa2027', 'Trading'],
   ['adigunmultieditor', 'Elektroniker'],
 ]);
 
